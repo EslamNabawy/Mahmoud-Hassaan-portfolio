@@ -4,6 +4,8 @@ A fast, self-contained portfolio for **Mahmoud Ahmed Hassaan** — Digital Marke
 
 Plain HTML, precompiled Tailwind CSS and vanilla JavaScript. No framework, no runtime CDN, no external requests: fonts, icons and imagery are all served from this folder.
 
+**Live:** https://eslamnabawy.github.io/Mahmoud-Hassaan-portfolio/ · **Repo:** https://github.com/EslamNabawy/Mahmoud-Hassaan-portfolio
+
 ---
 
 ## Pages
@@ -117,7 +119,9 @@ Use `npm run watch:css` while designing.
 
 ## Deploy
 
-Any static host works — Netlify, Vercel, Cloudflare Pages, GitHub Pages, S3. There is **no build step at deploy time**; the compiled CSS is committed.
+**GitHub Pages is already live:** every push to `main` publishes https://eslamnabawy.github.io/Mahmoud-Hassaan-portfolio/ (Pages → branch `main`, folder `/`, no build step).
+
+Any static host also works — Netlify, Vercel, Cloudflare Pages, S3. There is **no build step at deploy time**; the compiled CSS is committed.
 
 Upload only:
 
@@ -130,7 +134,7 @@ assets/            (excluding nothing inside assets)
 
 Do **not** upload `_source/`, `package.json`, `tailwind.config.js` or `README.md` if you want the smallest possible deploy. Excluding `_source/` is the important part (it is ~47 MB of archive).
 
-Before going live with a custom domain, replace the relative `og:image` paths with absolute URLs (for example `https://yourdomain.com/assets/images/og-cover.jpg`) so social platforms can fetch the card.
+Before going live with a custom domain, update the absolute `og:url` and `og:image` URLs in all three pages (they currently point at the GitHub Pages address).
 
 ---
 
