@@ -171,12 +171,12 @@
       if (p.images && p.images.length) {
         html += `<div class="flex flex-col gap-sm">
           <h3 class="font-title text-title-sm text-on-surface">Project Assets (Click to zoom)</h3>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">`;
+          <div class="columns-1 sm:columns-2 gap-md">`;
         p.images.forEach((img) => {
           html += `
             <button type="button" onclick="openLightbox('${img.src}', '${img.caption}')"
-                    class="group text-left bg-background border border-border-subtle rounded-md p-sm flex flex-col gap-xs hover:border-accent transition-colors">
-              <img src="${img.src}" alt="${img.caption}" class="w-full h-36 object-contain rounded-sm bg-surface" loading="lazy" />
+                    class="group mb-md w-full break-inside-avoid text-left bg-background border border-border-subtle rounded-md p-sm flex flex-col gap-xs hover:border-accent transition-colors">
+              <img src="${img.src}" alt="${img.caption}" class="w-full h-auto max-h-[62vh] object-contain rounded-sm bg-surface" loading="lazy" />
               <span class="font-mono text-mono-tag text-text-muted">${img.caption}</span>
             </button>`;
         });
