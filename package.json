@@ -1,0 +1,14 @@
+{
+  "name": "mahmoud-hassaan-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Static portfolio for Mahmoud Ahmed Hassaan — Digital Marketing Specialist, Content Creator & Media Buyer.",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i assets/css/tailwind.src.css -o assets/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i assets/css/tailwind.src.css -o assets/css/tailwind.css --watch",
+    "serve": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
