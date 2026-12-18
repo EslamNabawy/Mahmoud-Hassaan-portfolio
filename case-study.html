@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('mh-lang')==='ar'||/[?&]lang=ar(&|$)/.test(location.search)){var d=document.documentElement;d.lang='ar';d.dir='rtl';d.dataset.lang='ar';}}catch(e){}</script>
 <title>Nepit Restaurant &amp; Bakery — Case study · Mahmoud Hassaan</title>
 <meta name="description" content="Reels and funnel copywriting for Nepit Restaurant &amp; Bakery, a sourdough bakery and café at Gardenia City Mall.">
 <meta name="theme-color" content="#F6F4EF">
@@ -21,6 +22,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon-16.png">
 <link rel="apple-touch-icon" href="assets/images/logo/mh-logo-180.png">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/alexandria.css">
 <link rel="stylesheet" href="assets/css/case-study.css">
 </head>
 <body id="top">
@@ -42,6 +44,7 @@
     </nav>
 
     <div class="header-actions">
+      <button class="lang-toggle" type="button" data-lang-toggle translate="no" aria-label="Switch to Arabic" aria-pressed="false">ع</button>
       <a class="btn btn--secondary" href="assets/cv/Mahmoud_Hassaan_CV.pdf" download>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
         CV
@@ -62,6 +65,7 @@
     </ul>
     <div class="menu-cta">
       <a class="btn btn--secondary" href="assets/cv/Mahmoud_Hassaan_CV.pdf" download>Download CV</a>
+      <button class="btn btn--secondary menu-lang" type="button" data-lang-toggle translate="no" aria-label="Switch to Arabic" aria-pressed="false"><span class="lang-toggle-label">العربية</span></button>
     </div>
   </div>
 </header>
@@ -70,7 +74,7 @@
 
   <div class="container cs-tools">
     <a class="cs-back" href="index.html#work">
-      <span aria-hidden="true">←</span>
+      <span aria-hidden="true" class="flip-rtl">←</span>
       All work
     </a>
   </div>
@@ -161,7 +165,7 @@
         <div class="email-row">
           <a class="btn btn--primary" href="mailto:mahmoudhassaan910@gmail.com">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span>mahmoudhassaan910@gmail.com</span>
+            <span class="ltr-isolate">mahmoudhassaan910@gmail.com</span>
           </a>
           <button class="icon-btn" type="button" id="copy-email" data-email="mahmoudhassaan910@gmail.com" aria-label="Copy email address" title="Copy email address">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
@@ -174,14 +178,14 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 8L3 21l1.1-4.4A9 9 0 1 1 21 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.4 1-1v-1l-2-.7-.9.9c-1-.4-1.9-1.3-2.3-2.3l.9-.9-.7-2h-1c-.6 0-1 .4-1 1Z"/></svg>
             <span class="cs-btn-stack">
               <span class="cs-btn-label">WhatsApp</span>
-              <span class="cs-btn-value">+20 155 602 7091</span>
+              <span class="cs-btn-value ltr-isolate">+20 155 602 7091</span>
             </span>
           </a>
           <a class="btn btn--on-dark" href="tel:+201556027091">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c0-.6.4-1 1-1h3l2 4-2 2c.7 1.8 2.2 3.3 4 4l2-2 4 2v3c0 .6-.4 1-1 1A14 14 0 0 1 4 5Z"/></svg>
             <span class="cs-btn-stack">
               <span class="cs-btn-label">Call</span>
-              <span class="cs-btn-value">+20 155 602 7091</span>
+              <span class="cs-btn-value ltr-isolate">+20 155 602 7091</span>
             </span>
           </a>
         </div>
@@ -216,7 +220,9 @@
   </div>
 </dialog>
 
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/case-study.ar.js"></script>
 <script src="assets/js/case-study.js"></script>
 </body>
 </html>

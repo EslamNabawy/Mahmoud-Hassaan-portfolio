@@ -184,12 +184,12 @@
   padding: 8px 10px;
   pointer-events: none;
 }
-.cs-reel-badge { top: 10px; left: 10px; }
-.cs-reel-duration { bottom: 10px; left: 10px; letter-spacing: 0.02em; }
+.cs-reel-badge { top: 10px; inset-inline-start: 10px; }
+.cs-reel-duration { bottom: 10px; inset-inline-start: 10px; letter-spacing: 0.02em; }
 
 .cs-reel-zoom {
   position: absolute;
-  right: 10px;
+  inset-inline-end: 10px;
   bottom: 10px;
   display: grid;
   place-items: center;
@@ -284,7 +284,7 @@
   content: "";
   position: absolute;
   top: -2px;
-  left: 0;
+  inset-inline-start: 0;
   width: 44px;
   height: 2px;
   background: var(--orange);
@@ -331,7 +331,7 @@
 }
 .cs-slides li {
   position: relative;
-  padding-left: 16px;
+  padding-inline-start: 16px;
   font-size: 14px;
   line-height: 1.55;
   color: var(--navy);
@@ -339,7 +339,7 @@
 .cs-slides li::before {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.6em;
   width: 5px;
   height: 5px;
@@ -534,7 +534,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 2px;
-  text-align: left;
+  text-align: start;
   line-height: 1.2;
 }
 .cs-btn-label { font-size: 14px; font-weight: 600; }
@@ -650,4 +650,16 @@
   .cs-back:hover,
   .cs-pager-link:hover,
   .cs-reel-play:hover { transform: none; }
+}
+
+/* Arabic typography — Alexandria for all RTL text */
+[dir="rtl"] body {
+  font-family: "Alexandria", sans-serif;
+}
+[dir="rtl"] body,
+[dir="rtl"] :is(h1, h2, h3, h4, button, input) {
+  font-family: "Alexandria", sans-serif;
+}
+[dir="rtl"] body :where(:not(.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons)) {
+  font-family: "Alexandria", sans-serif;
 }

@@ -267,7 +267,7 @@
     }
   };
 
-  const FALLBACK = 'nepit';
+    const FALLBACK = 'nepit';
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const esc = (value) => String(value)
@@ -279,108 +279,189 @@
 
   const requested = new URLSearchParams(window.location.search).get('project');
   const key = requested && PROJECTS[requested] ? requested : FALLBACK;
-  const project = PROJECTS[key];
+  const base = PROJECTS[key];
 
-  if (!project) return;
+  if (!base) return;
 
-  /* --------------------------------------------------------
-     Page metadata
-     -------------------------------------------------------- */
-  document.title = `${project.title} — Case study · Mahmoud Hassaan`;
-  const metaDescription = $('meta[name="description"]');
-  if (metaDescription) {
-    metaDescription.setAttribute(
-      'content',
-      project.description || `Case study of ${project.title} by Mahmoud Hassaan.`
-    );
-  }
   document.body.dataset.project = key;
 
   if (requested !== key) {
     try {
       const url = new URL(window.location.href);
       url.searchParams.set('project', key);
-      window.history.replaceState(null, '', url);
+      history.replaceState(null, '', url);
     } catch (err) {
       /* file:// — ignore */
     }
   }
 
   /* --------------------------------------------------------
-     Opening — logo, label, title, meta, labelled facts
+     Language helpers — Arabic content lives in case-study.ar.js
      -------------------------------------------------------- */
-  const logo = $('#cs-logo');
-  if (logo) {
-    if (project.logo && project.logo.src) {
-      logo.src = project.logo.src;
-      logo.alt = project.logo.alt || '';
-      logo.addEventListener('error', () => logo.remove());
-    } else {
-      logo.remove();
+  const isAr = () => {
+    if (window.MH_I18N && typeof window.MH_I18N.lang === 'function') return window.MH_I18N.lang() === 'ar';
+    return document.documentElement.getAttribute('lang') === 'ar';
+  };
+
+  const getView = () => {
+    const ar = isAr() && typeof CASE_PROJECTS_AR !== 'undefined' ? CASE_PROJECTS_AR[key] : null;
+    const U = typeof CASE_UI_AR !== 'undefined' ? CASE_UI_AR : null;
+    if (!ar) return { p: base, U: null };
+
+    const mergeList = (enList, arList, fields) => (enList || []).map((item, i) => {
+      const merged = Object.assign({}, item);
+      const a = arList && arList[i] ? arList[i] : {};
+      fields.forEach((fld) => {
+        if (a[fld] !== undefined && a[fld] !== null) merged[fld] = a[fld];
+      });
+      return merged;
+    });
+
+    const mergeNav = (enEntry, arEntry) => {
+      if (!enEntry) return enEntry;
+      const a = arEntry || {};
+      return Object.assign({}, enEntry, {
+        kicker: a.kicker || enEntry.kicker,
+        title: a.title || enEntry.title,
+        meta: a.meta || enEntry.meta,
+        thumbAlt: a.thumbAlt || enEntry.thumbAlt
+      });
+    };
+
+    const g = base.gallery;
+    const gar = ar.gallery || {};
+    const f = base.funnel;
+    const far = ar.funnel || {};
+
+    const p = Object.assign({}, base, {
+      title: ar.title || base.title,
+      meta: ar.meta !== undefined ? ar.meta : base.meta,
+      label: ar.label !== undefined ? ar.label : base.label,
+      logo: base.logo ? Object.assign({}, base.logo, { alt: (ar.logo && ar.logo.alt) || base.logo.alt }) : base.logo,
+      role: ar.role || base.role,
+      deliverables: ar.deliverables || base.deliverables,
+      goal: ar.goal !== undefined ? ar.goal : base.goal,
+      audience: ar.audience !== undefined ? ar.audience : base.audience,
+      approach: ar.approach !== undefined ? ar.approach : base.approach,
+      reelsHeading: ar.reelsHeading || base.reelsHeading,
+      reels: mergeList(base.reels, ar.reels, ['title', 'desc', 'posterAlt']),
+      gallery: g ? {
+        heading: gar.heading || g.heading,
+        lede: gar.lede !== undefined ? gar.lede : g.lede,
+        items: mergeList(g.items, gar.items, ['alt', 'caption'])
+      } : g,
+      funnel: f ? {
+        heading: far.heading || f.heading,
+        lede: far.lede !== undefined ? far.lede : f.lede,
+        note: far.note !== undefined ? far.note : f.note,
+        steps: mergeList(f.steps, far.steps, ['step', 'format', 'title', 'copy', 'list', 'cta'])
+      } : f,
+      learning: ar.learning !== undefined ? ar.learning : base.learning,
+      deckLabel: ar.deckLabel !== undefined ? ar.deckLabel : base.deckLabel,
+      strategyPageLabel: ar.strategyPageLabel !== undefined ? ar.strategyPageLabel : base.strategyPageLabel,
+      prev: mergeNav(base.prev, ar.prev),
+      next: mergeNav(base.next, ar.next),
+      description: ar.description || base.description
+    });
+
+    return { p, U };
+  };
+
+  /* --------------------------------------------------------
+     Render — runs on load and again whenever the language changes
+     -------------------------------------------------------- */
+  function render() {
+    const { p: project, U } = getView();
+    const arabic = isAr() && U;
+
+    const plain = (value) => String(value).replace(/<br\s*\/?>/gi, ' ').replace(/<\/?bdi>/gi, '');
+    const rich = (value) => esc(value)
+      .replace(/&lt;bdi&gt;/g, '<bdi>')
+      .replace(/&lt;\/bdi&gt;/g, '</bdi>')
+      .replace(/&lt;br\s*\/?&gt;/g, '<br>');
+
+    /* Page metadata — mirrors the updated copy per language */
+    const pageTitle = arabic
+      ? `${project.title} — ${U.caseStudyTitle} · محمود حسان`
+      : `${project.title} — Case study · Mahmoud Hassaan`;
+    const pageDesc = project.description || (arabic
+      ? `دراسة حالة ${project.title} من محمود حسان.`
+      : `Case study of ${project.title} by Mahmoud Hassaan.`);
+    document.title = pageTitle;
+    const setMeta = (sel, content) => {
+      const el = $(sel);
+      if (el) el.setAttribute('content', content);
+    };
+    setMeta('meta[name="description"]', pageDesc);
+    setMeta('meta[property="og:title"]', pageTitle);
+    setMeta('meta[property="og:description"]', pageDesc);
+    setMeta('meta[name="twitter:title"]', pageTitle);
+    setMeta('meta[name="twitter:description"]', pageDesc);
+
+    /* Opening — logo, label, title, meta, labelled facts */
+    const logo = $('#cs-logo');
+    if (logo) {
+      if (project.logo && project.logo.src) {
+        logo.src = project.logo.src;
+        logo.alt = project.logo.alt || '';
+      }
     }
-  }
 
-  const label = $('#cs-label');
-  if (label) {
-    if (project.label) label.textContent = project.label;
-    else label.remove();
-  }
+    const label = $('#cs-label');
+    if (label && project.label) label.textContent = project.label;
 
-  $('#cs-title').textContent = project.title;
+    const title = $('#cs-title');
+    if (title) title.textContent = project.title;
 
-  const meta = $('#cs-meta');
-  if (meta) {
-    if (project.meta) meta.textContent = project.meta;
-    else meta.remove();
-  }
+    const meta = $('#cs-meta');
+    if (meta && project.meta) meta.textContent = project.meta;
 
-  const facts = [
-    ['Role', project.role],
-    ['Deliverables', project.deliverables],
-    ['Goal', project.goal],
-    ['Audience', project.audience],
-    ['Approach', project.approach]
-  ].filter(([, value]) => value && String(value).trim());
+    const factLabels = arabic
+      ? [U.role, U.deliverables, U.goal, U.audience, U.approach]
+      : ['Role', 'Deliverables', 'Goal', 'Audience', 'Approach'];
+    const facts = [
+      [factLabels[0], project.role],
+      [factLabels[1], project.deliverables],
+      [factLabels[2], project.goal],
+      [factLabels[3], project.audience],
+      [factLabels[4], project.approach]
+    ].filter(([, value]) => value && String(value).trim());
 
-  const factsList = $('#cs-facts');
-  if (factsList) {
-    if (facts.length) {
+    const factsList = $('#cs-facts');
+    if (factsList && facts.length) {
       factsList.innerHTML = facts.map(([term, value]) => `
         <div class="cs-fact">
           <dt>${esc(term)}</dt>
           <dd>${esc(value)}</dd>
         </div>`).join('');
-    } else {
-      factsList.remove();
     }
-  }
 
-  /* --------------------------------------------------------
-     Reels — poster-only reels enlarge; reels with a video
-     file play in place, one at a time.
-     -------------------------------------------------------- */
-  const iconPlay = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>';
-  const iconExpand = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h5v5"/><path d="M9 20H4v-5"/><path d="M20 4l-7 7"/><path d="M4 20l7-7"/></svg>';
+    /* Reels — poster-only reels enlarge; reels with a video file play in place */
+    const iconPlay = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>';
+    const iconExpand = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h5v5"/><path d="M9 20H4v-5"/><path d="M20 4l-7 7"/><path d="M4 20l7-7"/></svg>';
 
-  const reels = (project.reels || []).filter((reel) => reel.poster || reel.video);
-  const reelGrid = $('#cs-reel-grid');
-  const reelsSection = $('#cs-reels');
+    const reels = (project.reels || []).filter((reel) => reel.poster || reel.video);
+    const reelGrid = $('#cs-reel-grid');
+    const reelsSection = $('#cs-reels');
 
-  if (reelGrid && reelsSection) {
-    if (!reels.length) {
-      reelsSection.remove();
-    } else {
+    if (reelGrid && reelsSection && reels.length) {
       const heading = $('#cs-reels-title');
-      if (heading) heading.textContent = project.reelsHeading || 'The reels';
+      if (heading) heading.textContent = project.reelsHeading || (arabic ? U.defaultTheReels : 'The reels');
 
       const count = $('#cs-reels-count');
       if (count) {
-        count.textContent = `${reels.length} ${reels.length === 1 ? 'reel' : 'reels'}`;
+        count.textContent = arabic
+          ? `${reels.length} ${reels.length === 1 ? U.reel : U.reelsPlural}`
+          : `${reels.length} ${reels.length === 1 ? 'reel' : 'reels'}`;
       }
 
       reelGrid.innerHTML = reels.map((reel, index) => {
-        const badge = reel.kicker || `Reel ${String(index + 1).padStart(2, '0')}`;
+        const badge = arabic
+          ? (reel.kicker ? reel.kicker.replace(/^Reel\b/i, U.reelBadge) : `${U.reelBadge} ${String(index + 1).padStart(2, '0')}`)
+          : (reel.kicker || `Reel ${String(index + 1).padStart(2, '0')}`);
         const caption = `${badge} — ${reel.title}`;
+        const playLabel = arabic ? `${U.play} ${caption}` : `Play ${caption}`;
+        const zoomLabel = arabic ? `${U.enlarge} ${caption}${U.posterSuffix}` : `Enlarge ${caption} poster`;
         const inner = `
           ${reel.video
             ? `<video class="cs-reel-video" controls playsinline preload="metadata"
@@ -392,7 +473,7 @@
           <span class="cs-reel-badge">${esc(badge)}</span>
           ${reel.duration ? `<span class="cs-reel-duration">${esc(reel.duration)}</span>` : ''}
           ${reel.video
-            ? `<button class="cs-reel-play" type="button" aria-label="Play ${esc(caption)}">${iconPlay}</button>`
+            ? `<button class="cs-reel-play" type="button" aria-label="${esc(playLabel)}">${iconPlay}</button>`
             : `<span class="cs-reel-zoom" aria-hidden="true">${iconExpand}</span>`}`;
 
         return `
@@ -403,22 +484,13 @@
                          data-zoom-src="${esc(reel.poster)}"
                          data-zoom-alt="${esc(reel.posterAlt || caption)}"
                          data-zoom-cap="${esc(caption)}"
-                         aria-label="Enlarge ${esc(caption)} poster">${inner}</button>`}
+                         aria-label="${esc(zoomLabel)}">${inner}</button>`}
             <figcaption>
               <h3 class="cs-reel-title">${esc(reel.title)}</h3>
               ${reel.desc ? `<p class="cs-reel-desc">${esc(reel.desc)}</p>` : ''}
             </figcaption>
           </figure>`;
       }).join('');
-
-      reelGrid.addEventListener('click', (event) => {
-        const playButton = event.target.closest('.cs-reel-play');
-        if (!playButton) return;
-        const video = playButton.parentElement.querySelector('video');
-        if (!video) return;
-        playButton.hidden = true;
-        video.play();
-      });
 
       const videos = [...reelGrid.querySelectorAll('video')];
       videos.forEach((video) => {
@@ -434,180 +506,167 @@
           if (playButton) playButton.hidden = false;
         });
       });
+    } else if (reelsSection) {
+      reelsSection.remove();
     }
-  }
 
-  /* --------------------------------------------------------
-     Funnel posts
-     -------------------------------------------------------- */
-  const funnelSection = $('#cs-funnel');
-  const funnel = project.funnel;
-
-  if (funnelSection) {
-    const steps = (funnel && funnel.steps) || [];
-
-    if (!steps.length) {
+    /* Funnel posts */
+    const funnelSection = $('#cs-funnel');
+    const funnel = project.funnel;
+    if (funnelSection && !(funnel && funnel.steps && funnel.steps.length)) {
       funnelSection.remove();
-    } else {
-      $('#cs-funnel-title').textContent = funnel.heading || 'Awareness to sales';
+    } else if (funnelSection) {
+      const funnelTitle = $('#cs-funnel-title');
+      if (funnelTitle) funnelTitle.textContent = funnel.heading || (arabic ? U.defaultFunnelHeading : 'Awareness to sales');
 
       const lede = $('#cs-funnel-lede');
-      if (lede) {
-        if (funnel.lede) lede.textContent = funnel.lede;
-        else lede.remove();
-      }
+      if (lede && funnel.lede) lede.textContent = funnel.lede;
 
       const note = $('#cs-funnel-note');
-      if (note) {
-        if (funnel.note) note.textContent = funnel.note;
-        else note.remove();
+      if (note && funnel.note) note.textContent = funnel.note;
+
+      const stepsEl = $('#cs-steps');
+      if (stepsEl) {
+        stepsEl.innerHTML = funnel.steps.map((step, index) => `
+          <article class="cs-step">
+            <p class="cs-step-meta">
+              <span class="cs-step-no">${String(index + 1).padStart(2, '0')}</span>
+              <span class="cs-step-name">${esc(step.step)}</span>
+              ${step.format ? `<span class="cs-step-format">· ${esc(step.format)}</span>` : ''}
+            </p>
+            <h3>${esc(step.title)}</h3>
+            ${(step.copy || []).map((paragraph) => `<p class="cs-step-copy">${esc(paragraph)}</p>`).join('')}
+            ${step.list && step.list.length
+              ? `<ul class="cs-slides">${step.list.map((item) => `<li>${esc(item)}</li>`).join('')}</ul>`
+              : ''}
+            ${step.cta ? `<p class="cs-step-cta">${esc(step.cta)}</p>` : ''}
+          </article>`).join('');
       }
-
-      $('#cs-steps').innerHTML = steps.map((step, index) => `
-        <article class="cs-step">
-          <p class="cs-step-meta">
-            <span class="cs-step-no">${String(index + 1).padStart(2, '0')}</span>
-            <span class="cs-step-name">${esc(step.step)}</span>
-            ${step.format ? `<span class="cs-step-format">· ${esc(step.format)}</span>` : ''}
-          </p>
-          <h3>${esc(step.title)}</h3>
-          ${(step.copy || []).map((paragraph) => `<p class="cs-step-copy">${esc(paragraph)}</p>`).join('')}
-          ${step.list && step.list.length
-            ? `<ul class="cs-slides">${step.list.map((item) => `<li>${esc(item)}</li>`).join('')}</ul>`
-            : ''}
-          ${step.cta ? `<p class="cs-step-cta">${esc(step.cta)}</p>` : ''}
-        </article>`).join('');
     }
-  }
 
-  /* --------------------------------------------------------
-     Gallery — campaign work, click to enlarge
-     -------------------------------------------------------- */
-  const gallerySection = $('#cs-gallery');
-  const gallery = project.gallery;
-
-  if (gallerySection) {
+    /* Gallery — campaign work, click to enlarge */
+    const gallerySection = $('#cs-gallery');
+    const gallery = project.gallery;
     const items = (gallery && gallery.items || []).filter((item) => item.src);
-
-    if (!items.length) {
-      gallerySection.remove();
-    } else {
+    if (gallerySection && items.length) {
       const galleryTitle = $('#cs-gallery-title');
       if (galleryTitle && gallery.heading) galleryTitle.textContent = gallery.heading;
 
       const galleryLede = $('#cs-gallery-lede');
-      if (galleryLede) {
-        if (gallery.lede) galleryLede.textContent = gallery.lede;
-        else galleryLede.remove();
-      }
+      if (galleryLede && gallery.lede) galleryLede.textContent = gallery.lede;
 
       const grid = $('#cs-gallery-grid');
       if (grid) {
         grid.innerHTML = items.map((item, index) => {
-          const caption = item.caption || `Campaign image ${index + 1}`;
+          const caption = item.caption || (arabic ? `${U.campaignImage} ${index + 1}` : `Campaign image ${index + 1}`);
+          const captionPlain = plain(caption);
+          const enlargeLabel = arabic ? `${U.enlarge} ${captionPlain}` : `Enlarge ${captionPlain}`;
           return `
             <figure class="cs-gallery-item${item.wide ? ' cs-gallery-item--wide' : ''}">
               <button class="cs-gallery-media" type="button"
                       data-zoom-src="${esc(item.src)}"
-                      data-zoom-alt="${esc(item.alt || caption)}"
+                      data-zoom-alt="${esc(plain(item.alt || caption))}"
                       data-zoom-cap="${esc(caption)}"
-                      aria-label="Enlarge ${esc(caption)}">
+                      aria-label="${esc(enlargeLabel)}">
                 <img class="cs-gallery-backdrop" src="${esc(item.src)}" alt="" aria-hidden="true">
-                <img class="cs-gallery-img" src="${esc(item.src)}" alt="${esc(item.alt || caption)}" loading="lazy">
+                <img class="cs-gallery-img" src="${esc(item.src)}" alt="${esc(plain(item.alt || caption))}" loading="lazy">
               </button>
-              <figcaption class="cs-gallery-cap">${esc(caption)}</figcaption>
+              <figcaption class="cs-gallery-cap">${rich(caption)}</figcaption>
             </figure>`;
         }).join('');
         grid.dataset.count = String(items.length);
       }
-
       gallerySection.hidden = false;
     }
-  }
 
-  /* --------------------------------------------------------
-     Results — up to three figures. Hidden when not supplied.
-     -------------------------------------------------------- */
-  const resultsSection = $('#cs-results');
-  if (resultsSection) {
-    const figures = (project.results || []).filter((figure) => figure.value || figure.label);
-
-    if (!figures.length) {
-      resultsSection.remove();
-    } else {
-      const grid = $('#cs-figures');
-      if (grid) {
-        grid.innerHTML = figures.slice(0, 3).map((figure) => `
-          <div class="cs-figure">
-            ${figure.value ? `<p class="cs-figure-value">${esc(figure.value)}</p>` : ''}
-            ${figure.label ? `<p class="cs-figure-label">${esc(figure.label)}</p>` : ''}
-            ${figure.period || figure.source
-              ? `<p class="cs-figure-source">${esc([figure.period, figure.source].filter(Boolean).join(' · '))}</p>`
-              : ''}
-          </div>`).join('');
-      }
-
-      const learning = $('#cs-learning');
-      if (learning) {
-        if (project.learning) learning.textContent = project.learning;
-        else learning.remove();
-      }
-
-      resultsSection.hidden = false;
-    }
-  }
-
-  /* --------------------------------------------------------
-     Deck
-     -------------------------------------------------------- */
-  const deckSection = $('#cs-deck');
-  const deckLink = $('#cs-deck-link');
-  const strategyLink = $('#cs-strategy-link');
-  if (deckSection) {
-    if (project.deck && deckLink) {
-      deckLink.href = project.deck;
-      deckLink.textContent = project.deckLabel
-        ? project.deckLabel
-        : `View the ${project.title} strategy deck`;
-      deckSection.hidden = false;
-    } else if (deckLink) {
-      deckLink.remove();
-    }
-    if (strategyLink) {
-      if (project.strategyPage) {
-        strategyLink.href = project.strategyPage;
-        strategyLink.textContent = project.strategyPageLabel || 'Read the full written strategy';
-        strategyLink.hidden = false;
-        deckSection.hidden = false;
+    /* Results — up to three figures. Hidden when not supplied. */
+    const resultsSection = $('#cs-results');
+    if (resultsSection) {
+      const figures = (project.results || []).filter((figure) => figure.value || figure.label);
+      if (!figures.length) {
+        resultsSection.remove();
       } else {
-        strategyLink.remove();
+        const grid = $('#cs-figures');
+        if (grid) {
+          grid.innerHTML = figures.slice(0, 3).map((figure) => `
+            <div class="cs-figure">
+              ${figure.value ? `<p class="cs-figure-value">${esc(figure.value)}</p>` : ''}
+              ${figure.label ? `<p class="cs-figure-label">${esc(figure.label)}</p>` : ''}
+              ${figure.period || figure.source
+                ? `<p class="cs-figure-source">${esc([figure.period, figure.source].filter(Boolean).join(' · '))}</p>`
+                : ''}
+            </div>`).join('');
+        }
+        const learning = $('#cs-learning');
+        if (learning && project.learning) learning.textContent = project.learning;
+        resultsSection.hidden = false;
       }
     }
-    if (deckSection.hidden) deckSection.remove();
-  }
 
-  /* --------------------------------------------------------
-     Previous / next project
-     -------------------------------------------------------- */
-  const pager = $('#cs-pager');
-  if (pager) {
-    const entries = [
-      ['prev', project.prev],
-      ['next', project.next]
-    ].filter(([, entry]) => entry && entry.title && entry.href);
+    /* Deck */
+    const deckSection = $('#cs-deck');
+    const deckLink = $('#cs-deck-link');
+    const strategyLink = $('#cs-strategy-link');
+    if (deckSection) {
+      if (project.deck && deckLink) {
+        deckLink.href = project.deck;
+        deckLink.textContent = project.deckLabel
+          ? project.deckLabel
+          : (arabic ? `اعرض عرض استراتيجية ${project.title}` : `View the ${project.title} strategy deck`);
+        deckSection.hidden = false;
+      } else if (deckLink) {
+        deckLink.remove();
+      }
+      if (strategyLink) {
+        if (project.strategyPage) {
+          strategyLink.href = project.strategyPage;
+          strategyLink.textContent = project.strategyPageLabel || (arabic ? U.defaultStrategyLabel : 'Read the full written strategy');
+          strategyLink.hidden = false;
+          deckSection.hidden = false;
+        } else {
+          strategyLink.remove();
+        }
+      }
+      if (deckSection.hidden) deckSection.remove();
+    }
 
-    if (!entries.length) {
-      pager.remove();
-    } else {
-      pager.innerHTML = entries.map(([direction, entry]) => `
-        <a class="cs-pager-link cs-pager-link--${direction}" href="${esc(entry.href)}">
-          <span class="cs-pager-arrow" aria-hidden="true">${direction === 'prev' ? '&larr;' : '&rarr;'}</span>
-          <span class="cs-pager-text">
-            <span class="cs-pager-kicker">${esc(entry.kicker || (direction === 'prev' ? 'Previous project' : 'Next project'))}</span>
-            <span class="cs-pager-name">${esc(entry.title)}</span>
-            ${entry.meta ? `<span class="cs-pager-meta">${esc(entry.meta)}</span>` : ''}
-          </span>
-        </a>`).join('');
+    /* Previous / next project */
+    const pager = $('#cs-pager');
+    if (pager) {
+      const entries = [
+        ['prev', project.prev],
+        ['next', project.next]
+      ].filter(([, entry]) => entry && entry.title && entry.href);
+
+      if (!entries.length) {
+        pager.remove();
+      } else {
+        pager.innerHTML = entries.map(([direction, entry]) => `
+          <a class="cs-pager-link cs-pager-link--${direction}" href="${esc(entry.href)}">
+            <span class="cs-pager-arrow" aria-hidden="true">${direction === 'prev' ? '&larr;' : '&rarr;'}</span>
+            <span class="cs-pager-text">
+              <span class="cs-pager-kicker">${esc(entry.kicker || (direction === 'prev' ? (arabic ? U.previous : 'Previous project') : (arabic ? U.next : 'Next project')))}</span>
+              <span class="cs-pager-name">${esc(entry.title)}</span>
+              ${entry.meta ? `<span class="cs-pager-meta">${esc(entry.meta)}</span>` : ''}
+            </span>
+          </a>`).join('');
+      }
     }
   }
+
+  /* Reel video play buttons — delegated so it survives re-renders */
+  const reelGridHost = $('#cs-reel-grid');
+  if (reelGridHost) {
+    reelGridHost.addEventListener('click', (event) => {
+      const playButton = event.target.closest('.cs-reel-play');
+      if (!playButton) return;
+      const video = playButton.parentElement.querySelector('video');
+      if (!video) return;
+      playButton.hidden = true;
+      video.play();
+    });
+  }
+
+  document.addEventListener('mh:lang', render);
+  render();
 })();

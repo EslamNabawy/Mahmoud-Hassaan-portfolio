@@ -4,11 +4,15 @@
    Inline handlers call these as globals, so they are attached
    to `window` at init time.
    ============================================================ */
-/* global PROJECTS, SITE */
+/* global PROJECTS, SITE, PROJECTS_AR, SITE_AR */
 (function () {
   'use strict';
 
   const $ = (id) => document.getElementById(id);
+
+  const i18n = () => window.MH_I18N || null;
+  const isAr = () => !!(i18n() && i18n().lang() === 'ar');
+  const t = (key) => (i18n() ? i18n().t(key) : key);
 
   /* ---------------------------------------------------------
      Shared helpers
@@ -18,7 +22,9 @@
     const done = () => {
       const toast = $('copy-toast');
       if (!toast) return;
-      toast.textContent = message;
+      const msg = t(message);
+      if (/<(?:bdi|br)\b/i.test(msg)) toast.innerHTML = msg;
+      else toast.textContent = msg;
       toast.classList.remove('opacity-0');
       toast.classList.add('opacity-100');
       clearTimeout(toastTimer);
@@ -68,7 +74,7 @@
     const lightboxImg = $('lightbox-img');
     if (!lightbox || !lightboxImg) return;
     lightboxImg.src = src;
-    lightboxImg.alt = alt || 'Enlarged project asset';
+    lightboxImg.alt = alt || t('Enlarged project asset');
     lightbox.showModal();
   }
 
@@ -124,16 +130,40 @@
       if (panel) panel.classList.remove('hidden');
     }
 
-    function openProjectDrawer(key) {
-      const p = PROJECTS[key];
+    /* Saved view so an open drawer can be re-rendered on language switch */
+    let activeView = null;
+
+    /* Merge Arabic content over the English project record */
+    function projectData(key) {
+      const base = PROJECTS[key];
+      if (!base) return null;
+      const ar = isAr() && typeof PROJECTS_AR !== 'undefined' ? PROJECTS_AR[key] : null;
+      if (!ar) return base;
+      const images = (base.images || []).map((img, i) => Object.assign({}, img, {
+        caption: (ar.captions && ar.captions[i]) || img.caption
+      }));
+      return Object.assign({}, base, {
+        title: ar.title || base.title,
+        industry: ar.industry || base.industry,
+        overview: ar.overview || base.overview,
+        highlightsTitle: ar.highlightsTitle || base.highlightsTitle,
+        highlights: ar.highlights || base.highlights,
+        funnelTabs: ar.funnelTabs || base.funnelTabs,
+        images
+      });
+    }
+
+    function openProjectDrawer(key, reopen) {
+      const p = projectData(key);
       if (!p) return;
 
       // Every project with a written case study opens it straight away.
-      if (p.caseStudy) {
+      if (p.caseStudy && !reopen) {
         window.location.href = p.caseStudy;
         return;
       }
 
+      activeView = { type: 'project', key };
       drawerTitle.textContent = p.title;
       drawerIndustry.textContent = p.industry;
 
@@ -143,16 +173,16 @@
       if (p.caseStudy) {
         ctaButtons.push(`
           <a href="${p.caseStudy}"
-             class="inline-flex items-center gap-sm px-xl py-md rounded-full bg-accent text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform">
-            <span>Read Full Case Study</span>
-            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+             class="inline-flex items-center gap-sm px-xl py-md rounded-full bg-accent-strong text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform">
+            <span>${t('Read Full Case Study')}</span>
+            <span class="material-symbols-outlined text-title-sm flip-rtl" aria-hidden="true">arrow_forward</span>
           </a>`);
       }
       if (p.strategyUrl) {
         ctaButtons.push(`
           <a href="${p.strategyUrl}" target="_blank" rel="noopener noreferrer"
              class="inline-flex items-center gap-sm px-xl py-md rounded-full bg-primary text-on-primary font-label text-label-md hover:-translate-y-0.5 transition-transform">
-            <span>View Strategy Deck on Canva</span>
+            <span>${t('View Strategy Deck on Canva')}</span>
             <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
           </a>`);
       }
@@ -160,8 +190,8 @@
         ctaButtons.push(`
           <a href="${p.strategyPage}"
              class="inline-flex items-center gap-sm px-xl py-md rounded-full bg-accent-soft text-on-accent-soft border border-border-subtle font-label text-label-md hover:-translate-y-0.5 transition-transform">
-            <span>Read Full Written Strategy</span>
-            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+            <span>${t('Read Full Written Strategy')}</span>
+            <span class="material-symbols-outlined text-title-sm flip-rtl" aria-hidden="true">arrow_forward</span>
           </a>`);
       }
       if (ctaButtons.length) {
@@ -170,12 +200,13 @@
 
       if (p.images && p.images.length) {
         html += `<div class="flex flex-col gap-sm">
-          <h3 class="font-title text-title-sm text-on-surface">Project Assets (Click to zoom)</h3>
+          <h3 class="font-title text-title-sm text-on-surface">${t('Project Assets (Click to zoom)')}</h3>
           <div class="columns-1 sm:columns-2 gap-md">`;
         p.images.forEach((img) => {
+          const safeCaption = img.caption.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
           html += `
-            <button type="button" onclick="openLightbox('${img.src}', '${img.caption}')"
-                    class="group mb-md w-full break-inside-avoid text-left bg-background border border-border-subtle rounded-md p-sm flex flex-col gap-xs hover:border-accent transition-colors">
+            <button type="button" onclick="openLightbox('${img.src}', '${safeCaption}')"
+                    class="group mb-md w-full break-inside-avoid text-start bg-background border border-border-subtle rounded-md p-sm flex flex-col gap-xs hover:border-accent transition-colors">
               <img src="${img.src}" alt="${img.caption}" class="w-full h-auto max-h-[62vh] object-contain rounded-sm bg-surface" loading="lazy" />
               <span class="font-mono text-mono-tag text-text-muted">${img.caption}</span>
             </button>`;
@@ -196,7 +227,7 @@
         const keys = Object.keys(p.funnelTabs);
         html += `
           <div class="flex flex-col gap-md">
-            <h3 class="font-title text-title-sm text-on-surface">Copywriting &amp; Funnel Breakdown</h3>
+            <h3 class="font-title text-title-sm text-on-surface">${t('Copywriting & Funnel Breakdown')}</h3>
             <div role="tablist" class="inline-flex items-center gap-xs p-xs rounded-full bg-surface-alt self-start">
               ${keys.map((k, idx) => `
                 <button type="button" role="tab" aria-selected="${idx === 0}" onclick="switchDrawerTab(this, 'drawer-panel-${idx}')"
@@ -210,97 +241,160 @@
       }
 
       drawerBody.innerHTML = html;
-      drawer.showModal();
+      if (i18n()) i18n().translate(drawerBody);
+      if (!drawer.open) drawer.showModal();
     }
 
     function closeProjectDrawer() {
       drawer.close();
     }
 
-    function openResumeDrawer() {
-      drawerTitle.textContent = 'Mahmoud Ahmed Hassaan';
-      drawerIndustry.textContent = 'CURRICULUM VITAE · CAIRO, EGYPT';
+    function openResumeDrawer(reopen) {
+      if (!reopen) activeView = { type: 'resume' };
+      const ar = isAr() && typeof SITE_AR !== 'undefined' ? SITE_AR : null;
+      const s = ar ? {
+        title: ar.drawerTitle,
+        industry: ar.drawerIndustry,
+        portraitAlt: ar.portraitAlt,
+        roleLine: ar.roleLine,
+        locationLine: ar.locationLine,
+        downloadCv: ar.downloadCv,
+        profileTitle: ar.profileTitle,
+        profileSummary: ar.profileSummary,
+        capabilitiesTitle: ar.capabilitiesTitle,
+        cap1Label: ar.cap1Label,
+        cap1: ar.cap1,
+        cap2Label: ar.cap2Label,
+        cap2: ar.cap2,
+        cap3Label: ar.cap3Label,
+        cap3: ar.cap3,
+        educationTitle: ar.educationTitle,
+        edu1: ar.edu1,
+        edu2: ar.edu2,
+        edu3: ar.edu3,
+        languagesTitle: ar.languagesTitle,
+        langArabic: ar.langArabic,
+        langEnglish: ar.langEnglish,
+        canvaLabel: ar.canvaLabel,
+        linkedinLabel: ar.linkedinLabel
+      } : {
+        title: 'Mahmoud Ahmed Hassaan',
+        industry: 'CURRICULUM VITAE · CAIRO, EGYPT',
+        portraitAlt: 'Mahmoud Ahmed Hassaan portrait',
+        roleLine: 'Digital Marketing Specialist · Content Creator · Media Buyer',
+        locationLine: 'Ain Shams, Cairo · Open to full-time, on-site roles',
+        downloadCv: 'Download CV (PDF)',
+        profileTitle: 'Profile Summary',
+        profileSummary: 'Combines marketing strategy, creative content ideation, funnel copywriting, reel production, graphic design, and paid media buying (Meta, TikTok, Snapchat, LinkedIn) to turn attention into measurable sales.',
+        capabilitiesTitle: 'Core Capabilities',
+        cap1Label: 'Strategy & Research:',
+        cap1: '7Ps, SWOT, competitor analysis, buyer personas, positioning.',
+        cap2Label: 'Content & Video:',
+        cap2: 'Content calendars, Hook / Body / CTA copywriting, reel scripts, CapCut, Premiere Pro, After Effects, Photoshop, Illustrator.',
+        cap3Label: 'Paid Media Buying:',
+        cap3: 'Campaign objectives, audience targeting, budget planning, A/B testing & optimization.',
+        educationTitle: 'Education & Diplomas',
+        edu1: 'Digital Marketing & Business Diploma (Adham Hossam)',
+        edu2: 'B.A. Social Work — Helwan University',
+        edu3: 'Graphic Design & Motion Diploma',
+        languagesTitle: 'Languages',
+        langArabic: 'Arabic · Native',
+        langEnglish: 'English · Intermediate (C1 target)',
+        canvaLabel: 'Original Canva Portfolio',
+        linkedinLabel: 'LinkedIn'
+      };
+
+      drawerTitle.textContent = s.title;
+      drawerIndustry.textContent = s.industry;
 
       drawerBody.innerHTML = `
         <div class="flex items-center gap-md p-lg rounded-lg bg-background border border-border-subtle">
-          <img src="${SITE.portraitTransparent}" alt="Mahmoud Ahmed Hassaan portrait"
+          <img src="${SITE.portraitTransparent}" alt="${s.portraitAlt}"
                class="w-16 h-16 rounded-full object-cover object-top bg-surface-alt border border-border-subtle shrink-0" />
           <div class="flex flex-col gap-xs min-w-0">
-            <p class="font-title text-title-sm text-on-surface">Digital Marketing Specialist · Content Creator · Media Buyer</p>
-            <p class="font-body text-body-sm text-text-secondary">Ain Shams, Cairo · Open to full-time, on-site roles</p>
+            <p class="font-title text-title-sm text-on-surface">${s.roleLine}</p>
+            <p class="font-body text-body-sm text-text-secondary">${s.locationLine}</p>
           </div>
         </div>
 
         <div class="flex flex-wrap gap-sm">
-          <a href="${SITE.cv}" download class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-accent text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform">
+          <a href="${SITE.cv}" download class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-accent-strong text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform">
             <span class="material-symbols-outlined text-body-sm" aria-hidden="true">download</span>
-            <span>Download CV (PDF)</span>
+            <span>${s.downloadCv}</span>
           </a>
           <button type="button" onclick="copyText('mahmoudhassaan910@gmail.com', 'Email copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt hover:bg-accent-soft hover:text-on-accent-soft transition-colors">
             <span class="material-symbols-outlined text-body-sm" aria-hidden="true">mail</span>
-            <span>mahmoudhassaan910@gmail.com</span>
+            <bdi dir="ltr">mahmoudhassaan910@gmail.com</bdi>
           </button>
           <button type="button" onclick="copyText('+201556027091', 'Phone number copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt hover:bg-accent-soft hover:text-on-accent-soft transition-colors tabular-nums">
             <span class="material-symbols-outlined text-body-sm" aria-hidden="true">call</span>
-            <span>+20 155 602 7091</span>
+            <bdi dir="ltr">+20 155 602 7091</bdi>
           </button>
         </div>
 
         <div class="flex flex-col gap-xs">
-          <h3 class="font-title text-title-sm text-on-surface">Profile Summary</h3>
+          <h3 class="font-title text-title-sm text-on-surface">${s.profileTitle}</h3>
           <p class="font-body text-body-sm text-text-secondary">
-            Combines marketing strategy, creative content ideation, funnel copywriting, reel production, graphic design, and paid media buying (Meta, TikTok, Snapchat, LinkedIn) to turn attention into measurable sales.
+            ${s.profileSummary}
           </p>
         </div>
 
         <div class="flex flex-col gap-sm">
-          <h3 class="font-title text-title-sm text-on-surface">Core Capabilities</h3>
+          <h3 class="font-title text-title-sm text-on-surface">${s.capabilitiesTitle}</h3>
           <ul class="flex flex-col gap-xs">
-            <li class="p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface"><strong class="font-semibold">Strategy &amp; Research:</strong> 7Ps, SWOT, competitor analysis, buyer personas, positioning.</li>
-            <li class="p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface"><strong class="font-semibold">Content &amp; Video:</strong> Content calendars, Hook / Body / CTA copywriting, reel scripts, CapCut, Premiere Pro, After Effects, Photoshop, Illustrator.</li>
-            <li class="p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface"><strong class="font-semibold">Paid Media Buying:</strong> Campaign objectives, audience targeting, budget planning, A/B testing &amp; optimization.</li>
+            <li class="p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface"><strong class="font-semibold">${s.cap1Label}</strong> ${s.cap1}</li>
+            <li class="p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface"><strong class="font-semibold">${s.cap2Label}</strong> ${s.cap2}</li>
+            <li class="p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface"><strong class="font-semibold">${s.cap3Label}</strong> ${s.cap3}</li>
           </ul>
         </div>
 
         <div class="flex flex-col gap-sm">
-          <h3 class="font-title text-title-sm text-on-surface">Education &amp; Diplomas</h3>
+          <h3 class="font-title text-title-sm text-on-surface">${s.educationTitle}</h3>
           <ul class="flex flex-col gap-xs">
             <li class="flex items-center justify-between gap-sm p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface">
-              <span>Digital Marketing &amp; Business Diploma (Adham Hossam)</span>
+              <span>${s.edu1}</span>
               <span class="font-mono text-mono-tag text-text-muted tabular-nums shrink-0">2024</span>
             </li>
             <li class="flex items-center justify-between gap-sm p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface">
-              <span>B.A. Social Work — Helwan University</span>
+              <span>${s.edu2}</span>
               <span class="font-mono text-mono-tag text-text-muted tabular-nums shrink-0">2024</span>
             </li>
             <li class="flex items-center justify-between gap-sm p-md rounded-md bg-background border border-border-subtle font-body text-body-sm text-on-surface">
-              <span>Graphic Design &amp; Motion Diploma</span>
+              <span>${s.edu3}</span>
               <span class="font-mono text-mono-tag text-text-muted tabular-nums shrink-0">2021</span>
             </li>
           </ul>
         </div>
 
         <div class="flex flex-col gap-sm">
-          <h3 class="font-title text-title-sm text-on-surface">Languages</h3>
+          <h3 class="font-title text-title-sm text-on-surface">${s.languagesTitle}</h3>
           <div class="flex flex-wrap gap-sm">
-            <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">Arabic · Native</span>
-            <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">English · Intermediate (C1 target)</span>
+            <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">${s.langArabic}</span>
+            <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">${s.langEnglish}</span>
           </div>
         </div>
 
         <div class="flex flex-wrap items-center gap-sm pt-sm border-t border-border-subtle">
           <a href="${SITE.canvaPortfolio}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-primary text-on-primary font-label text-label-md hover:-translate-y-0.5 transition-transform">
-            <span>Original Canva Portfolio</span>
+            <span>${s.canvaLabel}</span>
             <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
           </a>
           <a href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-surface-alt text-on-surface-alt border border-border-subtle font-label text-label-md hover:bg-surface transition-colors">
-            <span>LinkedIn</span>
+            <span>${s.linkedinLabel}</span>
             <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
           </a>
         </div>
       `;
-      drawer.showModal();
+      if (i18n()) i18n().translate(drawerBody);
+      if (!drawer.open) drawer.showModal();
     }
+
+    /* Re-render the open drawer when the language changes */
+    document.addEventListener('mh:lang', () => {
+      if (!activeView || !drawer.open) return;
+      if (activeView.type === 'project') openProjectDrawer(activeView.key, true);
+      else openResumeDrawer(true);
+    });
 
     function filterMatrix(category, btn) {
       document.querySelectorAll('.matrix-tab').forEach((t) => {
@@ -374,12 +468,13 @@
             <span class="w-6 h-6 rounded-full bg-accent-soft text-on-accent-soft font-mono text-mono-tag flex items-center justify-center shrink-0">${num}</span>
             <span class="font-title text-title-sm text-on-surface">${objective}</span>
           </div>
-          ${field('Platforms', platforms)}
-          ${field('Content idea', idea)}
-          ${field('Hook / tone', hook, 'italic')}
-          ${field('Visual', visual)}
+          ${field(t('Platforms'), platforms)}
+          ${field(t('Content idea'), idea)}
+          ${field(t('Hook / tone'), hook, 'italic')}
+          ${field(t('Visual'), visual)}
         </article>`;
     }).join('');
+    document.addEventListener('mh:lang', initStackedTables);
   }
 
   /* ---------------------------------------------------------

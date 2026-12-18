@@ -71,6 +71,7 @@
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+  const t = (key) => (window.MH_I18N && typeof window.MH_I18N.t === 'function' ? window.MH_I18N.t(key) : key);
 
   /* --------------------------------------------------------
      Tabs — Ads | Reels | Copy & scripts
@@ -270,7 +271,7 @@
     if (!menuBtn || !mobileMenu) return;
     menuBtn.setAttribute('aria-expanded', String(open));
     mobileMenu.classList.toggle('is-open', open);
-    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menuBtn.setAttribute('aria-label', open ? t('Close menu') : t('Open menu'));
   };
 
   if (menuBtn && mobileMenu) {
@@ -288,6 +289,10 @@
       if (menuBtn.getAttribute('aria-expanded') !== 'true') return;
       if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
     });
+    document.addEventListener('mh:lang', () => {
+      const open = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-label', open ? t('Close menu') : t('Open menu'));
+    });
   }
 
   /* --------------------------------------------------------
@@ -296,11 +301,11 @@
   const copyBtn = $('#copy-email');
   const copyStatus = $('#copy-status');
 
-  const flash = (msg) => {
+  const flash = (html) => {
     if (!copyStatus) return;
-    copyStatus.textContent = msg;
+    copyStatus.innerHTML = html;
     window.clearTimeout(flash.timer);
-    flash.timer = window.setTimeout(() => { copyStatus.textContent = ''; }, 2400);
+    flash.timer = window.setTimeout(() => { copyStatus.innerHTML = ''; }, 2400);
   };
 
   if (copyBtn) {
@@ -308,9 +313,18 @@
       const email = copyBtn.getAttribute('data-email') || '';
       try {
         await navigator.clipboard.writeText(email);
-        flash('Email copied — ' + email);
+        const fullKey = 'Email copied — ' + email;
+        const full = t(fullKey);
+        const ar = window.MH_I18N && typeof window.MH_I18N.lang === 'function' && window.MH_I18N.lang() === 'ar';
+        if (ar && full !== fullKey) {
+          flash(full);
+        } else if (ar) {
+          flash(esc(t('Email copied —')) + ' <bdi dir="ltr">' + esc(email) + '</bdi>');
+        } else {
+          flash(esc('Email copied - ' + email));
+        }
       } catch (err) {
-        window.prompt('Copy the email address:', email);
+        window.prompt(t('Copy the email address:'), email);
       }
     });
   }

@@ -3,6 +3,7 @@ module.exports = {
   content: [
     './index.html',
     './sakan-strategy.html',
+    './case-study.html',
     './assets/js/**/*.js',
   ],
   theme: {
@@ -17,7 +18,8 @@ module.exports = {
         'primary': '#1E293B',
         'on-primary': '#FFFFFF',
         'accent': '#E85D04',
-        'on-accent': '#161B26',
+        'accent-strong': '#C2410C',
+        'on-accent': '#FFFFFF',
         'accent-soft': '#FFF1E6',
         'on-accent-soft': '#9A3412',
         'text-secondary': '#4B5563',

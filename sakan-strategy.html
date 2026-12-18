@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>try{if(localStorage.getItem('mh-lang')==='ar'||/[?&]lang=ar(&|$)/.test(location.search)){var d=document.documentElement;d.lang='ar';d.dir='rtl';d.dataset.lang='ar';}}catch(e){}</script>
   <title>Sakan Al-Mehan Al-Tebya — Real Estate Strategy | Mahmoud Hassaan</title>
   <meta name="description" content="A full written social media strategy for Sakan Al-Mehan Al-Tebya, an Egyptian real estate brand for doctors — positioning, funnels, content calendar and ad planning.">
   <meta name="theme-color" content="#F7F5F0">
@@ -21,6 +22,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon-16.png">
   <link rel="apple-touch-icon" href="assets/images/logo/mh-logo-180.png">
   <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/alexandria.css">
   <link rel="stylesheet" href="assets/css/tailwind.css">
 </head>
 <body class="bg-background text-on-background font-body antialiased selection:bg-accent-soft selection:text-on-accent-soft">
@@ -30,8 +32,8 @@
     <!-- Header -->
     <header class="sticky top-0 z-40 pt-lg px-lg md:px-xl">
       <div class="max-w-[1200px] mx-auto bg-surface/90 backdrop-blur-md border border-border-subtle rounded-full px-md md:px-lg py-xs shadow-sm flex items-center justify-between gap-md">
-        <a href="index.html" class="flex items-center gap-sm pl-xs rounded-full min-w-0">
-          <img src="assets/images/logo/mh-logo.webp" alt="Mahmoud Hassaan logo" class="w-9 h-9 rounded-lg shrink-0 object-contain">
+        <a href="index.html" class="flex items-center gap-sm ps-xs rounded-full min-w-0">
+          <img src="assets/images/logo/mh-logo.webp" alt="Mahmoud Hassaan logo" class="w-9 h-9 shrink-0 object-contain">
           <div class="hidden md:flex flex-col leading-tight min-w-0">
             <span class="font-title text-title-sm text-on-surface truncate">Mahmoud Hassaan</span>
             <span class="hidden md:inline font-mono text-mono-tag text-text-muted truncate">STRATEGY DOCUMENT</span>
@@ -53,10 +55,13 @@
             <span class="material-symbols-outlined text-body-sm text-accent" aria-hidden="true">workspaces</span><span>Case Study</span>
           </a>
         </nav>
-        <a href="https://canva.link/otjud02321nslgy" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-md sm:px-lg py-sm rounded-full bg-primary text-on-primary font-label text-label-md whitespace-nowrap hover:-translate-y-0.5 transition-transform">
-          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">slideshow</span>
-          <span class="hidden sm:inline">Strategy Deck</span><span class="sm:hidden">Deck</span>
-        </a>
+        <div class="flex items-center gap-sm shrink-0">
+          <button type="button" id="lang-toggle" data-lang-toggle translate="no" aria-label="Switch to Arabic" aria-pressed="false" class="inline-flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-surface-alt text-on-surface border border-border-subtle hover:border-accent hover:text-accent font-label text-label-md transition-colors">ع</button>
+          <a href="https://canva.link/otjud02321nslgy" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-md sm:px-lg py-sm rounded-full bg-primary text-on-primary font-label text-label-md whitespace-nowrap hover:-translate-y-0.5 transition-transform">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">slideshow</span>
+            <span class="hidden sm:inline">Strategy Deck</span><span class="sm:hidden">Deck</span>
+          </a>
+        </div>
       </div>
     </header>
 
@@ -158,7 +163,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
               <div class="p-lg rounded-lg bg-surface border-t-4 border border-border-subtle border-t-green-600 flex flex-col gap-sm">
                 <p class="font-title text-title-sm text-on-surface flex items-center gap-xs"><span class="material-symbols-outlined text-green-600" aria-hidden="true">trending_up</span>Strengths</p>
-                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc pl-lg">
+                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc ps-lg">
                   <li>Physical office located inside the <strong class="text-on-surface">Doctors Syndicate</strong>.</li>
                   <li>Integrated portfolio covering every need for doctors.</li>
                   <li>Strong perks: discounts, immediate delivery, free finishing.</li>
@@ -167,7 +172,7 @@
               </div>
               <div class="p-lg rounded-lg bg-surface border-t-4 border border-border-subtle border-t-red-500 flex flex-col gap-sm">
                 <p class="font-title text-title-sm text-on-surface flex items-center gap-xs"><span class="material-symbols-outlined text-red-500" aria-hidden="true">trending_down</span>Weaknesses</p>
-                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc pl-lg">
+                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc ps-lg">
                   <li>Difficulty leveraging the Syndicate USP in messaging.</li>
                   <li>Reliance on developer commissions as primary revenue.</li>
                   <li>No company-owned projects — limited pricing control.</li>
@@ -178,7 +183,7 @@
               </div>
               <div class="p-lg rounded-lg bg-surface border-t-4 border border-border-subtle border-t-accent flex flex-col gap-sm">
                 <p class="font-title text-title-sm text-on-surface flex items-center gap-xs"><span class="material-symbols-outlined text-accent" aria-hidden="true">bolt</span>Opportunities</p>
-                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc pl-lg">
+                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc ps-lg">
                   <li>No direct competitor offers a complete doctor-focused portfolio — a clear gap.</li>
                   <li>Lower interest rates push capital from bank certificates into real estate.</li>
                   <li>Attending medical events and conferences.</li>
@@ -187,7 +192,7 @@
               </div>
               <div class="p-lg rounded-lg bg-surface border-t-4 border border-border-subtle border-t-yellow-500 flex flex-col gap-sm">
                 <p class="font-title text-title-sm text-on-surface flex items-center gap-xs"><span class="material-symbols-outlined text-yellow-600" aria-hidden="true">warning</span>Threats</p>
-                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc pl-lg">
+                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc ps-lg">
                   <li>Slowing price appreciation (41.9% → 13.25%) lengthens decisions.</li>
                   <li>Rising construction &amp; material costs reduce discounts.</li>
                   <li>Potential interest-rate or inflation increases.</li>
@@ -228,7 +233,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
               <div class="p-lg rounded-lg bg-surface border border-border-subtle flex flex-col gap-sm">
                 <p class="font-title text-title-sm text-on-surface">Reasons to Believe</p>
-                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc pl-lg">
+                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc ps-lg">
                   <li>Proven track record &amp; years of experience.</li>
                   <li>Trusted partnerships (banks, medical conferences).</li>
                   <li>Authentic client testimonials from real doctors.</li>
@@ -239,7 +244,7 @@
               <div class="p-lg rounded-lg bg-surface border border-border-subtle flex flex-col gap-sm">
                 <p class="font-title text-title-sm text-on-surface">Brand Personality</p>
                 <p class="font-body text-body-sm text-text-secondary">A <strong class="text-on-surface">calm, confident investment advisor</strong> — never a pushy salesperson.</p>
-                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc pl-lg">
+                <ul class="font-body text-body-sm text-text-secondary flex flex-col gap-xs list-disc ps-lg">
                   <li>Calm tone, zero exaggeration, verifiable numbers.</li>
                   <li>Clean design, accurate terminology, no clickbait.</li>
                   <li>Genuine understanding of a doctor's workload.</li>
@@ -249,10 +254,10 @@
             <div class="p-lg rounded-lg bg-surface border border-border-subtle flex flex-col gap-md">
               <p class="font-mono text-mono-tag uppercase text-text-muted">Visual Identity Guide</p>
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-sm">
-                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#1F3550"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Primary Navy</p><p class="font-mono text-mono-tag text-text-muted">#1F3550</p></div></div>
-                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#A87F3E"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Gold</p><p class="font-mono text-mono-tag text-text-muted">#A87F3E</p></div></div>
-                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#F3ECE0"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Light Gold / Cream</p><p class="font-mono text-mono-tag text-text-muted">#F3ECE0</p></div></div>
-                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#5A5A5A"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Charcoal Gray</p><p class="font-mono text-mono-tag text-text-muted">#5A5A5A</p></div></div>
+                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#1F3550"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Primary Navy</p><p class="font-mono text-mono-tag text-text-muted ltr-isolate">#1F3550</p></div></div>
+                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#A87F3E"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Gold</p><p class="font-mono text-mono-tag text-text-muted ltr-isolate">#A87F3E</p></div></div>
+                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#F3ECE0"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Light Gold / Cream</p><p class="font-mono text-mono-tag text-text-muted ltr-isolate">#F3ECE0</p></div></div>
+                <div class="rounded-lg overflow-hidden border border-border-subtle"><div class="h-16" style="background:#5A5A5A"></div><div class="p-sm"><p class="font-label text-label-md text-on-surface">Charcoal Gray</p><p class="font-mono text-mono-tag text-text-muted ltr-isolate">#5A5A5A</p></div></div>
               </div>
             </div>
           </section>
@@ -368,10 +373,10 @@
             <div class="p-lg rounded-lg bg-surface border border-border-subtle flex flex-col gap-sm">
               <p class="font-mono text-mono-tag uppercase text-text-muted">Hashtags</p>
               <div class="flex flex-wrap gap-xs">
-                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">#real_estate_egypt</span>
-                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">#doctors_egypt</span>
-                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">#luxury_living</span>
-                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt">#north_coast</span>
+                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt ltr-isolate">#real_estate_egypt</span>
+                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt ltr-isolate">#doctors_egypt</span>
+                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt ltr-isolate">#luxury_living</span>
+                <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-surface-alt text-on-surface-alt ltr-isolate">#north_coast</span>
                 <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-accent-soft text-on-accent-soft">#عقارات_مصر</span>
                 <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-accent-soft text-on-accent-soft">#استثمار_عقاري</span>
                 <span class="font-mono text-mono-tag px-md py-xs rounded-full bg-accent-soft text-on-accent-soft">#نقابة_الأطباء</span>
@@ -385,7 +390,7 @@
             </div>
             <div class="p-lg rounded-lg bg-surface border border-border-subtle flex flex-col gap-sm">
               <p class="font-mono text-mono-tag uppercase text-text-muted">Target Keywords</p>
-              <ul class="font-body text-body-sm text-text-secondary grid grid-cols-1 sm:grid-cols-2 gap-xs list-disc pl-lg">
+              <ul class="font-body text-body-sm text-text-secondary grid grid-cols-1 sm:grid-cols-2 gap-xs list-disc ps-lg">
                 <li>Real estate investment in Egypt</li>
                 <li>Investment for doctors</li>
                 <li>Best real estate developer in Egypt</li>
@@ -480,7 +485,7 @@
                 <span class="material-symbols-outlined text-body-sm" aria-hidden="true">workspaces</span><span>Open Case Study</span>
               </a>
               <a href="index.html" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-surface-alt text-on-surface-alt border border-border-subtle font-label text-label-md hover:bg-surface transition-colors">
-                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_back</span><span>Back to Portfolio</span>
+                <span class="material-symbols-outlined text-body-sm flip-rtl" aria-hidden="true">arrow_back</span><span>Back to Portfolio</span>
               </a>
             </div>
           </section>
@@ -496,12 +501,12 @@
           <p class="font-display text-headline-md">Mahmoud Ahmed Hassaan</p>
           <p class="font-body text-body-sm text-white/70">Digital Marketing Specialist · Content Creator · Media Buyer</p>
           <div class="flex flex-wrap gap-sm pt-xs">
-            <button type="button" onclick="copyText('mahmoudhassaan910@gmail.com', 'Email copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-white/10 text-white/90 hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">mail</span>mahmoudhassaan910@gmail.com</button>
-            <button type="button" onclick="copyText('+201556027091', 'Phone number copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-white/10 text-white/90 hover:bg-white/20 transition-colors tabular-nums"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">call</span>+20 155 602 7091</button>
+            <button type="button" onclick="copyText('mahmoudhassaan910@gmail.com', 'Email copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-white/10 text-white/90 hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">mail</span><span class="ltr-isolate">mahmoudhassaan910@gmail.com</span></button>
+            <button type="button" onclick="copyText('+201556027091', 'Phone number copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-white/10 text-white/90 hover:bg-white/20 transition-colors tabular-nums"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">call</span><span class="ltr-isolate">+20 155 602 7091</span></button>
           </div>
         </div>
         <div class="flex flex-wrap gap-sm">
-          <a href="assets/cv/Mahmoud_Hassaan_CV.pdf" download class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-accent text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">download</span>Download CV</a>
+          <a href="assets/cv/Mahmoud_Hassaan_CV.pdf" download class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-accent-strong text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">download</span>Download CV</a>
           <a href="https://wa.me/201556027091" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-white/10 text-white font-label text-label-md hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">chat</span>WhatsApp</a>
           <a href="https://www.linkedin.com/in/mahmoud-hassaan-38088744b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-white/10 text-white font-label text-label-md hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>LinkedIn</a>
         </div>
@@ -512,6 +517,7 @@
   <!-- Copy-to-clipboard toast -->
   <div id="copy-toast" class="fixed bottom-lg left-1/2 -translate-x-1/2 z-50 px-lg py-md rounded-full bg-primary text-on-primary font-label text-label-md shadow-md opacity-0 transition-opacity pointer-events-none"></div>
 
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/main.js" charset="utf-8"></script>
 </body>
 </html>
