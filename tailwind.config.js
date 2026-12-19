@@ -46,12 +46,12 @@ module.exports = {
         'section': '48px',
       },
       fontFamily: {
-        'display': ['"Plus Jakarta Sans"', '"Noto Sans Arabic"', 'sans-serif'],
-        'headline': ['"Plus Jakarta Sans"', '"Noto Sans Arabic"', 'sans-serif'],
-        'title': ['"Plus Jakarta Sans"', '"Noto Sans Arabic"', 'sans-serif'],
-        'body': ['"Inter"', '"Noto Sans Arabic"', 'sans-serif'],
-        'label': ['"Inter"', '"Noto Sans Arabic"', 'sans-serif'],
-        'mono': ['"JetBrains Mono"', '"Noto Sans Arabic"', 'monospace'],
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
       },
       fontSize: {
         'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '800' }],
