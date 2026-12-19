@@ -769,37 +769,55 @@
       </section>
 
       <!-- SECTION 6: CONTACT FOOTER BENTO -->
-      <footer id="contact" class="bg-primary text-on-primary rounded-xl p-xl md:p-2xl shadow-md flex flex-col lg:flex-row items-start lg:items-center justify-between gap-xl">
-        <div class="flex items-center gap-lg">
-          <div class="w-20 h-20 rounded-full bg-surface-alt overflow-hidden shrink-0 border-2 border-accent">
-            <img src="assets/images/portraits/mahmoud-transparent.webp" alt="Mahmoud Ahmed Hassaan portrait" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
-          </div>
-          <div class="flex flex-col gap-xs">
-            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">Let’s Work Together</h2>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80">Open to full-time Digital Marketing &amp; Media Buying roles in Cairo.</p>
-          </div>
+      <footer id="contact" class="relative isolate overflow-hidden bg-primary text-on-primary rounded-xl p-xl md:p-2xl shadow-md">
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0">
+          <div class="absolute -top-20 end-[-3rem] hidden h-60 w-60 rounded-full bg-accent/10 blur-2xl md:block"></div>
+          <div class="dot-grid-light absolute inset-0 opacity-50"></div>
+          <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-on-primary/25 to-transparent"></div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-sm w-full lg:w-auto lg:shrink-0">
-          <button type="button" onclick="copyText(&#39;mahmoudhassaan910@gmail.com&#39;, &#39;Email copied!&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full min-w-0 inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-accent-strong text-on-accent font-label text-label-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary">
+        <div class="relative flex flex-col gap-xl lg:flex-row lg:items-center lg:justify-between">
+          <div class="flex flex-col gap-lg sm:flex-row sm:items-center sm:gap-xl">
+            <div class="relative h-20 w-20 shrink-0 self-start sm:self-auto">
+              <div aria-hidden="true" class="absolute -inset-2 rounded-full bg-gradient-to-br from-accent/70 via-accent/20 to-transparent opacity-80 blur-[6px]"></div>
+              <div class="relative w-20 h-20 rounded-full bg-surface-alt overflow-hidden border-2 border-accent ring-4 ring-primary">
+                <img src="assets/images/portraits/mahmoud-transparent.webp" alt="Mahmoud Ahmed Hassaan portrait" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="flex min-w-0 flex-col gap-sm">
+              <span class="inline-flex w-fit items-center gap-xs rounded-full border border-on-primary/15 bg-on-primary/10 px-md py-xs font-mono text-mono-tag text-on-primary/90">
+                <span class="relative flex h-1.5 w-1.5 shrink-0" aria-hidden="true">
+                  <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75"></span>
+                  <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent"></span>
+                </span>
+                OPEN TO WORK
+              </span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary md:text-[28px] md:leading-[34px] md:tracking-[-0.5px]">Let's Work Together</h2>
+              <p data-design-text-token="body-md" class="max-w-lg font-body text-body-md text-on-primary/75">Open to full-time Digital Marketing &amp; Media Buying roles in Cairo.</p>
+            </div>
+          </div>
+
+        <div class="grid w-full grid-cols-1 gap-sm sm:grid-cols-2 lg:w-[540px] lg:shrink-0">
+          <button type="button" onclick="copyText(&#39;mahmoudhassaan910@gmail.com&#39;, &#39;Email copied!&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full min-w-0 inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-accent-strong text-on-accent font-label text-label-md shadow-[0_12px_30px_-14px_rgba(194,65,12,0.95)] transition-all duration-state-change ease-state-change hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary">
             <span class="material-symbols-outlined text-title-sm shrink-0" aria-hidden="true">content_copy</span>
             <span data-design-text-token="label-md" class="truncate ltr-isolate">mahmoudhassaan910@gmail.com</span>
           </button>
 
-          <button type="button" onclick="copyText(&#39;+201556027091&#39;, &#39;Phone number copied!&#39;)" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-on-primary/10 border border-on-primary/20 text-on-primary font-label text-label-md tabular-nums hover:bg-on-primary/15 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <button type="button" onclick="copyText(&#39;+201556027091&#39;, &#39;Phone number copied!&#39;)" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-on-primary/5 border border-on-primary/15 text-on-primary font-label text-label-md tabular-nums transition-all duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-on-primary/10 hover:border-on-primary/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
             <span class="material-symbols-outlined text-title-sm shrink-0" aria-hidden="true">call</span>
             <span data-design-text-token="label-md" class="ltr-isolate">+20 155 602 7091</span>
           </button>
 
-          <a href="https://wa.me/201556027091" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-on-primary/10 border border-on-primary/20 text-on-primary font-label text-label-md tabular-nums hover:bg-on-primary/15 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <a href="https://wa.me/201556027091" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-on-primary/5 border border-on-primary/15 text-on-primary font-label text-label-md tabular-nums transition-all duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-on-primary/10 hover:border-on-primary/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652a12.02 12.02 0 0 0 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411zM12.05 21.785h-.005a9.87 9.87 0 0 1-5.03-1.371l-.36-.214-3.75.978 1.005-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.456-9.884 9.933-9.884 2.65 0 5.14 1.033 7.014 2.906a9.825 9.825 0 0 1 2.905 6.994c-.003 5.45-4.457 9.873-9.966 9.873z"/></svg>
             <span data-design-text-token="label-md">WhatsApp · +20 155 602 7091</span>
           </a>
 
-          <a href="https://www.linkedin.com/in/mahmoud-hassaan-38088744b" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-on-primary/10 border border-on-primary/20 text-on-primary font-label text-label-md hover:bg-on-primary/15 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <a href="https://www.linkedin.com/in/mahmoud-hassaan-38088744b" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md rounded-full bg-on-primary/5 border border-on-primary/15 text-on-primary font-label text-label-md transition-all duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-on-primary/10 hover:border-on-primary/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
             <span data-design-text-token="label-md">LinkedIn</span>
             <span class="material-symbols-outlined text-title-sm shrink-0" aria-hidden="true">open_in_new</span>
           </a>
+        </div>
         </div>
       </footer>
 

@@ -571,6 +571,16 @@
     return raw.replace(/\s+/g, ' ').trim();
   }
 
+  /* Dictionary keys come from the approved copy sheet with typographic
+     apostrophes/quotes; DOM text often uses straight ones. Try the typographic
+     form as a fallback so both spellings resolve to the same entry. */
+  function dictKey(key) {
+    if (Object.prototype.hasOwnProperty.call(AR_TEXT, key)) return key;
+    const typographic = key.replace(/'/g, '\u2019');
+    if (typographic !== key && Object.prototype.hasOwnProperty.call(AR_TEXT, typographic)) return typographic;
+    return null;
+  }
+
   function isSkipped(el) {
     if (!el) return true;
     if (TEXT_SKIP.has(el.tagName)) return true;
@@ -590,10 +600,10 @@
       if (!parent || isSkipped(parent)) continue;
       if (textOriginals.has(node)) continue;
       const raw = node.nodeValue;
-      const key = keyOf(raw);
-      if (!key || !/[A-Za-z]/.test(key)) continue;
-      if (!Object.prototype.hasOwnProperty.call(AR_TEXT, key)) {
-        if (/[A-Za-z]{2,}/.test(key) && !/[\u0600-\u06FF]/.test(key) && !parent.closest('[hidden]')) missing.add(key);
+      const key = dictKey(keyOf(raw));
+      if (!key) {
+        const plain = keyOf(raw);
+        if (plain && /[A-Za-z]{2,}/.test(plain) && !/[\u0600-\u06FF]/.test(plain) && !parent.closest('[hidden]')) missing.add(plain);
         continue;
       }
       const val = AR_TEXT[key];
@@ -752,8 +762,9 @@
   }
 
   function t(key) {
-    if (lang() === 'ar' && Object.prototype.hasOwnProperty.call(AR_TEXT, key)) return AR_TEXT[key];
-    return key;
+    if (lang() !== 'ar') return key;
+    const resolved = dictKey(key);
+    return resolved ? AR_TEXT[resolved] : key;
   }
 
   function translate(root) {
