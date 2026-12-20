@@ -331,6 +331,7 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1
 
 /* ---------- Footer (shared CTA) ---------- */
 .site-footer { background: var(--navy); color: #fff; margin-top: 0; padding-block: clamp(60px, 7vw, 100px) 32px; position: relative; overflow: hidden; }
+.site-footer:empty { display: none; }
 .site-footer::before { content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%; background: rgba(232, 93, 4, .13); filter: blur(110px); top: -200px; inset-inline-end: -120px; pointer-events: none; }
 .footer-cta { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(36px, 5vw, 76px); align-items: start; padding-bottom: clamp(44px, 5vw, 64px); border-bottom: 1px solid rgba(255, 255, 255, .14); position: relative; }
 .footer-cta h2 { color: #fff; font-size: clamp(2rem, 3.5vw, 3.1rem); line-height: 1.1; letter-spacing: -.035em; max-width: 560px; }

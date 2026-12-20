@@ -313,22 +313,25 @@
   }
 
   /* ------------------------- components ------------------------- */
-  function projectCard(p, featured = false) {
+  function projectCard(p, featured = false, opts = {}) {
     const title = loc(p.name);
     const tag = loc(p.industry);
     const summary = loc(p.summary);
     const isLogo = /_logo\.(webp|png|jpe?g)$/i.test(p.cover || '');
     const result = (p.results || []).find((r) => r && (r.value || r.label));
     const metric = result ? `<span class="card-metric">${esc([result.value, loc(result.label)].filter(Boolean).join(' '))}</span>` : '';
+    const heading = opts.level === 'h2' ? 'h2' : 'h3';
+    const reveal = opts.reveal === false ? '' : ' reveal';
+    const loading = opts.eager ? 'loading="eager" fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
     return `
-      <a class="project-card reveal${isLogo ? ' project-card--logo' : ''}" href="case-study.html?p=${encodeURIComponent(p.slug)}">
+      <a class="project-card${reveal}${isLogo ? ' project-card--logo' : ''}" href="case-study.html?p=${encodeURIComponent(p.slug)}">
         <div class="card-media">
           ${metric}
-          <img src="${esc(p.cover)}" alt="${esc(title)}" width="800" height="600" loading="lazy" decoding="async">
+          <img src="${esc(p.cover)}" alt="${esc(title)}" width="800" height="600" ${loading}>
         </div>
         <div class="card-body">
           <span class="card-tag">${esc(tag)}</span>
-          <h3 class="card-title">${esc(title)}</h3>
+          <${heading} class="card-title">${esc(title)}</${heading}>
           <p class="card-summary">${esc(summary)}</p>
           <span class="card-cta">${esc(t('viewCase'))} ${ICON.arrow}</span>
         </div>
@@ -425,10 +428,11 @@
       reels: d.projects.filter((p) => p.types.includes('reels')),
       copy: d.projects.filter((p) => p.types.includes('copy')),
     };
-    grid.innerHTML = groups.all.map((p) => {
+    grid.innerHTML = groups.all.map((p, index) => {
       const types = p.types.length ? p.types.join(' ') : 'other';
       const visible = state.filter === 'all' || p.types.includes(state.filter);
-      return projectCard(p).replace('<a class="project-card reveal', `<a data-types="${esc(types)}"${visible ? '' : ' hidden'} class="project-card reveal`);
+      return projectCard(p, false, { level: 'h2', reveal: index !== 0, eager: index === 0 })
+        .replace('<a class="project-card', `<a data-types="${esc(types)}"${visible ? '' : ' hidden'} class="project-card`);
     }).join('');
     $$('.filter-chip', $('#work-filters')).forEach((chip) => {
       chip.setAttribute('aria-pressed', String(chip.dataset.filter === state.filter));
@@ -439,6 +443,8 @@
     if (status) status.textContent = '';
     const brandSlot = $('#work-brands');
     if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'moreBrandsTitle');
+    const lower = $('#work-lower');
+    if (lower) lower.hidden = false;
     const decksEl = $('#deck-list');
     if (decksEl) {
       decksEl.innerHTML = d.skills.decks.map((deck) => `
@@ -612,7 +618,7 @@
 
     root.innerHTML = `
       <a class="back-link" href="work.html">${ICON.arrow}<span>${esc(t('allWork'))}</span></a>
-      <header class="cs-titleblock reveal">
+      <header class="cs-titleblock">
         <div class="cs-logo"><img src="${esc(p.logo)}" alt="" width="92" height="92"></div>
         <div>
           <p class="cs-cat">${esc(loc(p.meta) || loc(p.industry))}</p>
@@ -620,9 +626,9 @@
           <p class="cs-headline">${esc(loc(p.headline))}</p>
         </div>
       </header>
-      ${loc(p.overview) && loc(p.overview) !== loc(p.summary) ? `<p class="cs-overview reveal">${rich(loc(p.overview))}</p>` : ''}
-      ${results.length ? `<div class="cs-results reveal">${results.slice(0, 3).map((r) => `<div><p class="cs-result-value" dir="ltr">${esc(r.value || '')}</p><p class="cs-result-label">${esc(loc(r.label))}</p></div>`).join('')}</div>` : ''}
-      <dl class="cs-facts reveal">
+      ${loc(p.overview) && loc(p.overview) !== loc(p.summary) ? `<p class="cs-overview">${rich(loc(p.overview))}</p>` : ''}
+      ${results.length ? `<div class="cs-results">${results.slice(0, 3).map((r) => `<div><p class="cs-result-value" dir="ltr">${esc(r.value || '')}</p><p class="cs-result-label">${esc(loc(r.label))}</p></div>`).join('')}</div>` : ''}
+      <dl class="cs-facts">
         ${facts.map(([k, v]) => `<div class="cs-fact"><dt>${esc(k)}</dt><dd>${rich(v)}</dd></div>`).join('')}
       </dl>
       ${p.problem && loc(p.problem) ? `<section class="cs-section reveal"><h2 class="cs-section-title">${esc(t('challenge'))}</h2><p class="cs-prose">${rich(loc(p.problem))}</p></section>` : ''}

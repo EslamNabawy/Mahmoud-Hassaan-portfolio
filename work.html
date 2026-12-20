@@ -33,6 +33,7 @@
   <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/alexandria.css">
   <link rel="stylesheet" href="assets/css/v2.css">
+  <link rel="preload" href="data/portfolio.json" as="fetch" type="application/json" crossorigin="anonymous">
 </head>
 <body data-page="work">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -96,19 +97,21 @@
       </div>
     </section>
 
-    <div id="work-brands"></div>
+    <div id="work-lower" hidden>
+      <div id="work-brands"></div>
 
-    <section class="section section--soft" aria-labelledby="decks-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 id="decks-title" data-i18n="decksTitle">Strategy decks</h2>
-            <p class="section-lede" data-i18n="decksLede">Research frameworks and media plans, open in Canva.</p>
+      <section class="section section--soft" aria-labelledby="decks-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="decks-title" data-i18n="decksTitle">Strategy decks</h2>
+              <p class="section-lede" data-i18n="decksLede">Research frameworks and media plans, open in Canva.</p>
+            </div>
           </div>
+          <div class="deck-list" id="deck-list"></div>
         </div>
-        <div class="deck-list" id="deck-list"></div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer" id="contact"></footer>
