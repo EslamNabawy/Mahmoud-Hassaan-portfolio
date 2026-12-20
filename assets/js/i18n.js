@@ -558,9 +558,10 @@
 
   function pageId() {
     const path = window.location.pathname;
+    // v2 pages render their own localized titles/meta in site.js; only the
+    // legacy-written strategy document still uses PAGE_META_AR.
     if (/sakan-strategy\.html$/i.test(path)) return 'sakan-strategy';
-    if (/case-study\.html$/i.test(path)) return 'case-study';
-    return 'index';
+    return null;
   }
 
   function lang() {
@@ -718,10 +719,10 @@
   function updateToggles(isAr) {
     document.querySelectorAll('[data-lang-toggle]').forEach((btn) => {
       const label = btn.querySelector('.lang-toggle-label');
-      const text = isAr ? 'EN' : 'العربية';
+      const text = isAr ? 'EN' : 'ع';
       if (label) label.textContent = text;
-      else btn.textContent = isAr ? 'EN' : 'ع';
-      btn.setAttribute('aria-label', isAr ? 'التبديل إلى الإنجليزية' : 'Switch to Arabic');
+      else btn.textContent = text;
+      btn.setAttribute('aria-label', isAr ? 'Switch to English' : 'Switch to Arabic');
       btn.setAttribute('aria-pressed', String(isAr));
       btn.setAttribute('lang', isAr ? 'en' : 'ar');
     });
@@ -810,13 +811,9 @@
     captureMeta();
     const chosen = initialLang();
     apply(chosen, { persist: true, dispatch: true });
-
-    document.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-lang-toggle]');
-      if (!btn) return;
-      e.preventDefault();
-      set(lang() === 'ar' ? 'en' : 'ar');
-    });
+    // Language switching is owned by assets/js/site.js (shared across v2 pages).
+    // The strategy document still uses this engine for its body copy and meta,
+    // invoked explicitly through window.MH_I18N.set(lang).
   }
 
   window.MH_I18N = { lang, set, t, translate };

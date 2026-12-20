@@ -1,0 +1,1826 @@
+{
+  "meta": {
+    "version": 2,
+    "updated": "2026-12-18",
+    "defaultLang": "en",
+    "languages": [
+      "en",
+      "ar"
+    ]
+  },
+  "site": {
+    "name": {
+      "en": "Mahmoud Ahmed Hassaan",
+      "ar": "محمود أحمد حسان"
+    },
+    "shortName": {
+      "en": "Mahmoud Hassaan",
+      "ar": "محمود حسان"
+    },
+    "role": {
+      "en": "Digital Marketing Specialist · Content Creator · Media Buyer",
+      "ar": "أخصائي تسويق رقمي · صانع محتوى · ميديا باير"
+    },
+    "positioning": {
+      "en": "Media buyer · Strategist",
+      "ar": "ميديا باير · استراتيجي"
+    },
+    "location": {
+      "en": "Ain Shams, Cairo",
+      "ar": "عين شمس، القاهرة"
+    },
+    "locationFull": {
+      "en": "Ain Shams, Cairo, Egypt",
+      "ar": "عين شمس، القاهرة، مصر"
+    },
+    "availability": {
+      "en": "Available for full-time roles in Cairo",
+      "ar": "متاح لفرص عمل بدوام كامل في القاهرة"
+    },
+    "photoBadge": {
+      "en": "Ain Shams, Cairo · Open to work",
+      "ar": "عين شمس، القاهرة · متاح للعمل"
+    },
+    "hero": {
+      "h1": {
+        "en": "I plan, create and run the ads that turn attention into customers.",
+        "ar": "بخطط وبصمم وبدير الإعلانات اللي بتحوّل الانتباه لعملاء."
+      },
+      "sub": {
+        "en": "Media buyer who also writes the copy and cuts the reels. Meta · TikTok · Snapchat · LinkedIn Ads. For clinics, real estate, F&B and retail in Egypt.",
+        "ar": "ميديا باير بيكتب الكوبي كمان ويقطع الريلز. إعلانات Meta وTikTok وSnapchat وLinkedIn. لعيادات وعقارات ومطاعم وتجزئة في مصر."
+      }
+    },
+    "story": {
+      "en": "I combine marketing strategy, creative content ideation, funnel copywriting, reel production, graphic design and paid media buying to turn attention into measurable sales. My work spans real-estate and medical-clinic strategy, restaurant and café reels, modest-fashion and home-furniture funnels, and promotional ad design.",
+      "ar": "أجمع بين استراتيجية التسويق، وتوليد أفكار المحتوى الإبداعي، وكتابة نصوص مسار التحويل، وإنتاج الريلز، والتصميم الجرافيكي، وشراء الإعلانات المدفوعة (Meta وTikTok وSnapchat وLinkedIn) لتحويل الانتباه إلى مبيعات قابلة للقياس. يمتد عملي بين استراتيجيات العقارات والعيادات الطبية، وريلز المطاعم والكافيهات، ومسارات الأزياء المحتشمة والأثاث المنزلي، وتصميم الإعلانات الترويجية."
+    },
+    "email": "mahmoudhassaan910@gmail.com",
+    "phone": "+20 155 602 7091",
+    "phoneRaw": "+201556027091",
+    "whatsapp": "https://wa.me/201556027091",
+    "linkedin": "https://www.linkedin.com/in/mahmoud-hassaan-38088744b",
+    "canvaPortfolio": "https://canva.link/6stci5jmsehy8o2",
+    "cv": "assets/cv/Mahmoud_Hassaan_CV.pdf",
+    "portraitHero": "assets/images/portraits/mahmoud-hero.webp",
+    "portraitTransparent": "assets/images/portraits/mahmoud-transparent.webp",
+    "ogImage": "assets/images/og-cover.jpg",
+    "siteUrl": "https://eslamnabawy.github.io/Mahmoud-Hassaan-portfolio/",
+    "footer": {
+      "title": {
+        "en": "Looking for a media buyer who can also build the creative? Let’s talk.",
+        "ar": "بتدور على ميديا باير يقدر يبني الكرييتف كمان؟ خلّينا نتكلم."
+      },
+      "sub": {
+        "en": "Open to full-time Digital Marketing & Media Buying roles in Cairo — and always happy to talk about a project.",
+        "ar": "متاح لفرص عمل بدوام كامل في التسويق الرقمي وشراء الإعلانات بالقاهرة — وسعيد دايمًا بالحديث عن أي مشروع."
+      }
+    },
+    "about": {
+      "en": "I combine marketing strategy, creative content ideation, funnel copywriting, reel production, graphic design and paid media buying to turn attention into measurable sales. My work spans real-estate and medical-clinic strategy, restaurant and café reels, modest-fashion and home-furniture funnels, and promotional ad design.",
+      "ar": "أجمع بين استراتيجية التسويق، وتوليد أفكار المحتوى الإبداعي، وكتابة نصوص مسار التحويل، وإنتاج الريلز، والتصميم الجرافيكي، وشراء الإعلانات المدفوعة (Meta وTikTok وSnapchat وLinkedIn) لتحويل الانتباه إلى مبيعات قابلة للقياس. يمتد عملي بين استراتيجيات العقارات والعيادات الطبية، وريلز المطاعم والكافيهات، ومسارات الأزياء المحتشمة والأثاث المنزلي، وتصميم الإعلانات الترويجية."
+    }
+  },
+  "skills": {
+    "groups": [
+      {
+        "id": "strategy",
+        "title": {
+          "en": "Strategy",
+          "ar": "الاستراتيجية"
+        },
+        "items": [
+          {
+            "en": "Social Strategy",
+            "ar": "استراتيجية السوشيال ميديا"
+          },
+          {
+            "en": "7Ps & SWOT",
+            "ar": "7Ps وSWOT"
+          },
+          {
+            "en": "Market Research",
+            "ar": "بحوث السوق"
+          },
+          {
+            "en": "Competitor Analysis",
+            "ar": "تحليل المنافسين"
+          },
+          {
+            "en": "Buyer Personas",
+            "ar": "شخصيات المشترين"
+          }
+        ]
+      },
+      {
+        "id": "content",
+        "title": {
+          "en": "Content & Copy",
+          "ar": "المحتوى والكتابة"
+        },
+        "items": [
+          {
+            "en": "Content Pillars",
+            "ar": "محاور المحتوى"
+          },
+          {
+            "en": "Calendars",
+            "ar": "جداول المحتوى"
+          },
+          {
+            "en": "Hook / Body / CTA",
+            "ar": "الهوك / المحتوى / CTA"
+          },
+          {
+            "en": "Reel Scripts",
+            "ar": "سكريبتات الريلز"
+          },
+          {
+            "en": "Shot Plans",
+            "ar": "خطط التصوير"
+          }
+        ]
+      },
+      {
+        "id": "paid",
+        "title": {
+          "en": "Paid Media",
+          "ar": "الإعلانات المدفوعة"
+        },
+        "items": [
+          {
+            "en": "Meta Ads",
+            "ar": "إعلانات Meta"
+          },
+          {
+            "en": "TikTok Ads",
+            "ar": "إعلانات TikTok"
+          },
+          {
+            "en": "Snapchat Ads",
+            "ar": "إعلانات Snapchat"
+          },
+          {
+            "en": "LinkedIn Ads",
+            "ar": "إعلانات LinkedIn"
+          },
+          {
+            "en": "A/B Testing",
+            "ar": "اختبار A/B"
+          }
+        ]
+      },
+      {
+        "id": "tools",
+        "title": {
+          "en": "Tools",
+          "ar": "الأدوات"
+        },
+        "items": [
+          {
+            "en": "Canva",
+            "ar": "Canva"
+          },
+          {
+            "en": "Photoshop",
+            "ar": "Photoshop"
+          },
+          {
+            "en": "Illustrator",
+            "ar": "Illustrator"
+          },
+          {
+            "en": "CapCut",
+            "ar": "CapCut"
+          },
+          {
+            "en": "VN",
+            "ar": "VN"
+          },
+          {
+            "en": "Premiere Pro",
+            "ar": "Premiere Pro"
+          },
+          {
+            "en": "After Effects",
+            "ar": "After Effects"
+          },
+          {
+            "en": "Moho",
+            "ar": "Moho"
+          }
+        ]
+      }
+    ],
+    "decks": [
+      {
+        "title": {
+          "en": "Social Analysis: Structure 1",
+          "ar": "تحليل السوشيال: الهيكل 1"
+        },
+        "url": "https://canva.link/83g69y6rdet4nai"
+      },
+      {
+        "title": {
+          "en": "Social Analysis: Structure 2",
+          "ar": "تحليل السوشيال: الهيكل 2"
+        },
+        "url": "https://canva.link/286l40m7bqh7djr"
+      },
+      {
+        "title": {
+          "en": "Content Strategy & Plan",
+          "ar": "استراتيجية المحتوى وخطة النشر"
+        },
+        "url": "https://canva.link/286l40m7bqh7djr"
+      },
+      {
+        "title": {
+          "en": "Theoretical Media Buyer",
+          "ar": "الميديا باير: الإطار النظري"
+        },
+        "url": "https://canva.link/u0zdcz1y4e1gbmb"
+      },
+      {
+        "title": {
+          "en": "Media Buying Strategy",
+          "ar": "استراتيجية شراء الإعلانات"
+        },
+        "url": "https://canva.link/jvlmtm3wynrh3t4"
+      }
+    ],
+    "learning": [
+      {
+        "en": "English C1 Proficiency",
+        "ar": "إتقان الإنجليزية C1"
+      },
+      {
+        "en": "Photography & Lighting",
+        "ar": "التصوير والإضاءة"
+      },
+      {
+        "en": "Advanced Premiere Pro",
+        "ar": "المستوى المتقدم في Premiere Pro"
+      },
+      {
+        "en": "Google Ads & SEO",
+        "ar": "Google Ads وSEO"
+      },
+      {
+        "en": "AI Automation",
+        "ar": "أتمتة الذكاء الاصطناعي"
+      }
+    ],
+    "credentials": [
+      {
+        "title": {
+          "en": "Digital Marketing Diploma (Adham Hossam)",
+          "ar": "دبلومة التسويق الرقمي (أدهم حسام)"
+        },
+        "year": "2024"
+      },
+      {
+        "title": {
+          "en": "B.A. Social Work — Helwan University",
+          "ar": "بكالوريوس الخدمة الاجتماعية — جامعة حلوان"
+        },
+        "year": "2024"
+      },
+      {
+        "title": {
+          "en": "Graphic Design & Motion Diploma",
+          "ar": "دبلومة التصميم الجرافيكي والموشن"
+        },
+        "year": "2021"
+      }
+    ],
+    "languages": [
+      {
+        "label": {
+          "en": "Arabic",
+          "ar": "العربية"
+        },
+        "level": {
+          "en": "Native",
+          "ar": "اللغة الأم"
+        }
+      },
+      {
+        "label": {
+          "en": "English",
+          "ar": "الإنجليزية"
+        },
+        "level": {
+          "en": "Intermediate — C1 in progress",
+          "ar": "متوسط — أستهدف C1"
+        }
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "sakan-al-mehan",
+      "name": {
+        "en": "Sakan Al-Mehan Al-Tebya",
+        "ar": "سكن المهن الطبية"
+      },
+      "tier": "client",
+      "featured": true,
+      "types": [
+        "strategy",
+        "ads",
+        "reels"
+      ],
+      "industry": {
+        "en": "Real Estate for Doctors · Real Client",
+        "ar": "عقارات للأطباء · عميل حقيقي"
+      },
+      "headline": {
+        "en": "A full strategy, a new identity and four live Facebook ads for a real-estate brand built for doctors.",
+        "ar": "استراتيجية كاملة وهوية جديدة وأربع حملات إعلانية على فيسبوك لبراند عقاري متخصص لخدمة الأطباء."
+      },
+      "summary": {
+        "en": "Real estate & medical clinics for doctors · logo, strategy, 4 Facebook ads and 2 reels.",
+        "ar": "عقارات وعيادات طبية للأطباء · لوجو واستراتيجية و4 إعلانات فيسبوك وريلّان."
+      },
+      "overview": {
+        "en": "Egyptian real estate brand specializing in housing and medical clinics exclusively for doctors, with an office inside the Doctors Syndicate. Delivered full social media strategy, logo design (stethoscope + building emblem), social designs, and 4 Facebook Ad campaigns.",
+        "ar": "براند عقاري مصري متخصص في الإسكان والعيادات الطبية للأطباء فقط، وله مكتب داخل نقابة الأطباء. قدّمت له استراتيجية سوشيال ميديا كاملة، وتصميم اللوجو (رمز السماعة والمبنى)، وتصاميم السوشيال ميديا، و4 حملات إعلانية على فيسبوك."
+      },
+      "problem": {
+        "en": "Doctors are careful, time-poor investors who respond to clear numbers and privacy — not to a loud real-estate sales pitch.",
+        "ar": "الأطباء مستثمرون حذرون ووقتهم ضيق، ويستجيبون للأرقام الواضحة والخصوصية — لا لأسلوب البيع العقاري الصاخب."
+      },
+      "role": {
+        "en": "Social strategy, identity and ad creative",
+        "ar": "استراتيجية السوشيال والهوية وتصميم الإعلانات"
+      },
+      "deliverables": {
+        "en": "Strategy deck, logo, cover banner, social post, 4 Facebook ads, 2 reels",
+        "ar": "عرض استراتيجية، لوجو، غلاف، بوست سوشيال، 4 إعلانات فيسبوك، ريلّان"
+      },
+      "audience": {
+        "en": "Doctors and medical professionals in Egypt and the Gulf.",
+        "ar": "الأطباء وأصحاب المهن الطبية في مصر والخليج."
+      },
+      "approach": {
+        "en": "Open on the buyer’s own question, answer it with three criteria, then carry the locations through the ad set.",
+        "ar": "ابدأ بسؤال المشتري نفسه، وأجب عنه بثلاثة معايير، ثم انقل المواقع عبر المجموعة الإعلانية."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_design_01_cover_banner.webp",
+      "logo": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_logo.webp",
+      "highlights": {
+        "en": [
+          "1. Delivered Project Handover Tour — Video tour inside a delivered residential project highlighting finishing quality.",
+          "2. North Coast (Sidi Heneish) — 310,000 EGP down payment, up to 8 years interest-free, 91% lagoons/services, 700m beachfront.",
+          "3. North Coast Sea-View Chalets — Starting from 960,000 EGP, 10% down payment, 10% doctors discount + 2026 & 2027 summer stays.",
+          "4. Fifth Settlement Medical Clinics — Next to Air Force Specialized Hospital, from 3.5M EGP, 5% down, 1.5-year delivery."
+        ],
+        "ar": [
+          "1. جولة تسليم المشروع — جولة فيديو داخل مشروع سكني مُسلَّم تُبرز جودة التشطيبات.",
+          "2. الساحل الشمالي (سيدي حنيش) — مقدم 310,000 جنيه، وتقسيط يصل إلى 8 سنوات بدون فوائد، و91% لاجونات وخدمات، وواجهة بحرية 700 متر.",
+          "3. شاليهات الساحل الشمالي بإطلالة بحرية — تبدأ من 960,000 جنيه، مقدم 10%، وخصم 10% للأطباء + إقامات صيف 2026 و2027.",
+          "4. عيادات التجمع الخامس الطبية — بجوار مستشفى القوات الجوية التخصصي، تبدأ من 3.5 مليون جنيه، مقدم 5%، وتسليم خلال سنة ونصف."
+        ]
+      },
+      "media": {
+        "reels": [
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_reel_01_building_exterior.webp",
+            "poster": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_reel_01_building_exterior.webp",
+            "title": {
+              "en": "Building exterior",
+              "ar": "المبنى من الخارج"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 01 — Building exterior",
+              "ar": "ريل 01 — المبنى من الخارج"
+            },
+            "alt": {
+              "en": "Sakan reel cover: the residential building exterior",
+              "ar": "غلاف ريل سكن: المبنى السكني من الخارج"
+            },
+            "desc": null
+          },
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_reel_02_medical_clinics.webp",
+            "poster": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_reel_02_medical_clinics.webp",
+            "title": {
+              "en": "Medical clinics",
+              "ar": "العيادات الطبية"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 02 — Medical clinics",
+              "ar": "ريل 02 — العيادات الطبية"
+            },
+            "alt": {
+              "en": "Sakan reel cover: the medical clinics",
+              "ar": "غلاف ريل سكن: العيادات الطبية"
+            },
+            "desc": null
+          }
+        ],
+        "images": [
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_design_01_cover_banner.webp",
+            "caption": {
+              "en": "Cover banner.",
+              "ar": "غلاف الصفحة."
+            },
+            "alt": {
+              "en": "Sakan cover banner design",
+              "ar": "تصميم غلاف سكن المهن الطبية"
+            },
+            "wide": true
+          },
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_design_02_social_post.webp",
+            "caption": {
+              "en": "Social post: the question and three criteria.",
+              "ar": "بوست سوشيال ميديا: السؤال وثلاثة معايير."
+            },
+            "alt": {
+              "en": "Sakan social post: the Arabic question with three criteria boxes",
+              "ar": "بوست سوشيال سكن: السؤال بالعربية مع ثلاثة معايير"
+            },
+            "wide": false
+          },
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_01_handover_tour.webp",
+            "caption": {
+              "en": "Facebook ad: handover tour.",
+              "ar": "إعلان فيسبوك: جولة التسليم."
+            },
+            "alt": {
+              "en": "Sakan Facebook ad: handover tour of a finished building",
+              "ar": "إعلان فيسبوك — سكن: جولة تسليم مبنى مُسلَّم"
+            },
+            "wide": false
+          },
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_02_north_coast_sidi_heneish.webp",
+            "caption": {
+              "en": "Facebook ad: North Coast, Sidi Heneish.",
+              "ar": "إعلان فيسبوك: الساحل الشمالي، سيدي حنيش."
+            },
+            "alt": {
+              "en": "Sakan Facebook ad: North Coast, Sidi Heneish",
+              "ar": "إعلان فيسبوك — سكن: الساحل الشمالي، سيدي حنيش"
+            },
+            "wide": false
+          },
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_03_north_coast_chalet.webp",
+            "caption": {
+              "en": "Facebook ad: Sea-View chalet.",
+              "ar": "إعلان فيسبوك: شاليه بإطلالة بحرية."
+            },
+            "alt": {
+              "en": "Sakan Facebook ad: Sea-View chalet",
+              "ar": "إعلان فيسبوك — سكن: شاليه بإطلالة بحرية"
+            },
+            "wide": false
+          },
+          {
+            "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_04_fifth_settlement_clinics.webp",
+            "caption": {
+              "en": "Facebook ad: Fifth Settlement clinics.",
+              "ar": "إعلان فيسبوك: عيادات التجمع الخامس."
+            },
+            "alt": {
+              "en": "Sakan Facebook ad: Fifth Settlement clinics",
+              "ar": "إعلان فيسبوك — سكن: عيادات التجمع الخامس"
+            },
+            "wide": false
+          }
+        ],
+        "copy": [],
+        "links": [
+          {
+            "label": {
+              "en": "Open the Sakan strategy deck",
+              "ar": "افتح عرض استراتيجية سكن"
+            },
+            "href": "https://canva.link/otjud02321nslgy",
+            "style": "primary"
+          },
+          {
+            "label": {
+              "en": "Read the full written strategy",
+              "ar": "اقرأ الاستراتيجية المكتوبة كاملة"
+            },
+            "href": "sakan-strategy.html",
+            "style": "outline"
+          }
+        ]
+      },
+      "meta": {
+        "en": "Real estate & medical clinics · doctors only",
+        "ar": "عقارات وعيادات طبية · للأطباء فقط"
+      },
+      "description": {
+        "en": "Strategy and campaign work for Sakan Al-Mehan Al-Tebya, housing and clinics sold to doctors and medical professionals.",
+        "ar": "أعمال الاستراتيجية والحملة لسكن المهن الطبية، مشروعات إسكان وعيادات تُباع للأطباء وأصحاب المهن الطبية."
+      }
+    },
+    {
+      "slug": "be-happy-clinic",
+      "name": {
+        "en": "Be Happy Aesthetic Clinic",
+        "ar": "عيادة Be Happy للطب التجميلي"
+      },
+      "tier": "client",
+      "featured": true,
+      "types": [
+        "strategy",
+        "ads"
+      ],
+      "industry": {
+        "en": "Medical Aesthetics & Skincare · Real Client",
+        "ar": "الطب التجميلي والعناية بالبشرة · عميل حقيقي"
+      },
+      "headline": {
+        "en": "A three-branch social strategy and one clear 50% Skin Booster offer.",
+        "ar": "استراتيجية سوشيال لثلاثة فروع وعرض واحد واضح بخصم 50% على Skin Booster."
+      },
+      "summary": {
+        "en": "Aesthetic clinic · social strategy and 50% Skin Booster ad.",
+        "ar": "عيادة تجميل · استراتيجية سوشيال وإعلان خصم 50% على Skin Booster."
+      },
+      "overview": {
+        "en": "Aesthetic clinic with branches in Mohandessin, Sheikh Zayed, and New Cairo. Built the complete social media strategy (market research, personas, content plan, ad plan) and promotional campaign design for Alleger Skin Booster.",
+        "ar": "عيادة تجميل بفروع في المهندسين والشيخ زايد والقاهرة الجديدة. أعددت لها استراتيجية السوشيال ميديا الكاملة (بحوث السوق، شخصيات المشترين، خطة المحتوى، الخطة الإعلانية) وتصميم الحملة الترويجية لـ Alleger Skin Booster."
+      },
+      "problem": {
+        "en": "Three branches, one clinic brand: the offer needed to feel like one clear reason to book across Mohandessin, Sheikh Zayed and New Cairo.",
+        "ar": "ثلاثة فروع ببراند واحد: كان العرض محتاج سببًا واضحًا واحدًا للحجز في المهندسين والشيخ زايد والقاهرة الجديدة."
+      },
+      "role": {
+        "en": "Social strategy and ad design",
+        "ar": "استراتيجية السوشيال وتصميم الإعلانات"
+      },
+      "deliverables": {
+        "en": "Strategy deck, promotional ad design",
+        "ar": "عرض استراتيجية، تصميم إعلان ترويجي"
+      },
+      "audience": {
+        "en": "Aesthetic-clinic clients across Mohandessin, Sheikh Zayed and New Cairo.",
+        "ar": "عملاء عيادات التجميل في المهندسين والشيخ زايد والقاهرة الجديدة."
+      },
+      "approach": {
+        "en": "One offer for three branches: four effects, a before-and-after, 50% off and a deadline.",
+        "ar": "عرض واحد لثلاثة فروع: أربعة تأثيرات، صورة قبل وبعد، خصم 50% ومهلة محددة."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/clients/be-happy/be_happy_aesthetic_clinic_design_skin_booster_offer.webp",
+      "logo": "assets/images/clients/be-happy/be_happy_aesthetic_clinic_logo.webp",
+      "highlights": {
+        "en": [
+          "Promoted instant glow, skin rejuvenation, deep hydration, and instant lifting with before-and-after visuals.",
+          "Anchored conversion around a limited-time 50% discount offer across 3 Greater Cairo branches."
+        ],
+        "ar": [
+          "روّجت للإشراقة الفورية، وتجديد البشرة، والترطيب العميق، والشد الفوري بصور قبل وبعد.",
+          "بنيت مسار التحويل حول عرض خصم 50% لفترة محدودة في 3 فروع داخل القاهرة الكبرى."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [
+          {
+            "src": "assets/images/clients/be-happy/be_happy_aesthetic_clinic_design_skin_booster_offer.webp",
+            "caption": {
+              "en": "Skin Booster offer: four effects, before-and-after, 50% off, 7–18 June.",
+              "ar": "عرض Skin Booster: أربعة تأثيرات، قبل وبعد، خصم 50%، <bdi>7–18</bdi> يونيو."
+            },
+            "alt": {
+              "en": "Be Happy Skin Booster ad: four effects, before-and-after, 50% off and the clinic phone number",
+              "ar": "إعلان Skin Booster من Be Happy: أربعة تأثيرات، قبل وبعد، خصم 50% ورقم هاتف العيادة"
+            },
+            "wide": false
+          }
+        ],
+        "copy": [],
+        "links": [
+          {
+            "label": {
+              "en": "Open the Be Happy strategy deck",
+              "ar": "افتح عرض استراتيجية Be Happy"
+            },
+            "href": "https://canva.link/cjn0dy1isuciw3z",
+            "style": "primary"
+          }
+        ]
+      },
+      "meta": {
+        "en": "Aesthetic clinic · Mohandessin, Sheikh Zayed, New Cairo",
+        "ar": "عيادة تجميل · المهندسين، الشيخ زايد، القاهرة الجديدة"
+      },
+      "description": {
+        "en": "Social strategy and Skin Booster offer ad design for Be Happy Aesthetic Clinic, with branches in Mohandessin, Sheikh Zayed and New Cairo.",
+        "ar": "استراتيجية السوشيال وتصميم إعلان عرض Skin Booster لعيادة Be Happy للطب التجميلي، بفروع في المهندسين والشيخ زايد والقاهرة الجديدة."
+      }
+    },
+    {
+      "slug": "perde-tex",
+      "name": {
+        "en": "Perde Tex",
+        "ar": "Perde Tex للستائر السورية"
+      },
+      "tier": "client",
+      "featured": true,
+      "types": [
+        "strategy",
+        "ads"
+      ],
+      "industry": {
+        "en": "Home Decor / Syrian Curtains · Real Client",
+        "ar": "ديكور منزلي / ستائر سورية · عميل حقيقي"
+      },
+      "headline": {
+        "en": "A social strategy, content direction and paid plan for Syrian curtains in Egypt.",
+        "ar": "استراتيجية سوشيال وتوجه محتوى وخطة إعلانية للستائر السورية في مصر."
+      },
+      "summary": {
+        "en": "Syrian curtains · social strategy and ad plan.",
+        "ar": "ستائر سورية · استراتيجية سوشيال وخطة إعلانية."
+      },
+      "overview": {
+        "en": "Curtains and home textiles brand. Developed a tailored social media strategy covering content pillars, visual direction, and paid advertising approach.",
+        "ar": "براند ستائر ومفروشات منزلية. طوّرت له استراتيجية سوشيال ميديا مخصّصة تشمل محاور المحتوى، والتوجه البصري، ونهج الإعلانات المدفوعة."
+      },
+      "problem": null,
+      "role": {
+        "en": "Social strategy and ad plan",
+        "ar": "استراتيجية السوشيال والخطة الإعلانية"
+      },
+      "deliverables": {
+        "en": "Social strategy, content pillars, visual direction, paid advertising approach",
+        "ar": "استراتيجية سوشيال، محاور محتوى، توجه بصري، نهج إعلانات مدفوعة"
+      },
+      "audience": {
+        "en": "Syrian-curtain customers in the Egyptian market.",
+        "ar": "عملاء الستائر السورية في السوق المصري."
+      },
+      "approach": {
+        "en": "Audience and competitor positioning first, then a content calendar structure and a Meta Ads funnel.",
+        "ar": "تحديد الجمهور والتمركز التنافسي أولًا، ثم هيكل جدول المحتوى ومسار إعلانات Meta."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/clients/perde-tex/perde_tex_logo.webp",
+      "logo": "assets/images/clients/perde-tex/perde_tex_logo.webp",
+      "highlights": {
+        "en": [
+          "Audience & competitor positioning for Syrian curtains in the Egyptian market.",
+          "Content calendar structure and Meta Ads funnel recommendations."
+        ],
+        "ar": [
+          "تحديد الجمهور والتمركز التنافسي للستائر السورية في السوق المصري.",
+          "هيكل جدول المحتوى وتوصيات مسار التحويل على إعلانات Meta."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [],
+        "copy": [],
+        "links": [
+          {
+            "label": {
+              "en": "Open the Perde Tex strategy deck",
+              "ar": "افتح عرض استراتيجية Perde Tex"
+            },
+            "href": "https://canva.link/4zu8enjqh02q3v6",
+            "style": "primary"
+          }
+        ]
+      },
+      "meta": {
+        "en": "Home decor · Syrian curtains",
+        "ar": "ديكور منزلي · ستائر سورية"
+      },
+      "description": {
+        "en": "Social media strategy and paid advertising plan for Perde Tex, a Syrian curtains and home textiles brand in the Egyptian market.",
+        "ar": "استراتيجية سوشيال ميديا وخطة إعلانية لبراند Perde Tex للستائر السورية والمفروشات المنزلية في السوق المصري."
+      }
+    },
+    {
+      "slug": "nepit",
+      "name": {
+        "en": "Nepit Restaurant & Bakery",
+        "ar": "مطعم ومخبز Nepit"
+      },
+      "tier": "work",
+      "featured": true,
+      "types": [
+        "reels",
+        "copy"
+      ],
+      "industry": {
+        "en": "Food & Beverage · Gardenia City Mall",
+        "ar": "أغذية ومشروبات · جاردينيا سيتي مول"
+      },
+      "headline": {
+        "en": "Two bakery reels and a three-stage funnel that moves from fresh bread to a time-limited offer.",
+        "ar": "ريلّان للمخبز ومسار تحويل من ثلاث مراحل ينتقل من الخبز الطازج إلى عرض محدود الوقت."
+      },
+      "summary": {
+        "en": "2 reels + 3 funnel posts · Gardenia City Mall.",
+        "ar": "ريلّان + 3 بوستات مسار تحويل · جاردينيا سيتي مول."
+      },
+      "overview": {
+        "en": "Egyptian restaurant and bakery brand specializing in sourdough, fresh baked goods, coffee, pizza, and pasta. Produced reels and multi-funnel copywriting.",
+        "ar": "براند مطعم ومخبز مصري متخصص في خبز الساوردو والمخبوزات الطازجة والقهوة والبيتزا والباستا. أنتجت له الريلز وكتابة نصوص مسار التحويل متعدد المراحل."
+      },
+      "problem": null,
+      "role": {
+        "en": "Reels and funnel copywriting",
+        "ar": "ريلز وكتابة نصوص مسار التحويل"
+      },
+      "deliverables": {
+        "en": "2 reels, 3 funnel posts",
+        "ar": "ريلّان، 3 بوستات مسار التحويل"
+      },
+      "audience": {
+        "en": "Café and bakery guests at Gardenia City Mall.",
+        "ar": "روّاد الكافيه والمخبز في جاردينيا سيتي مول."
+      },
+      "approach": {
+        "en": "An awareness reel post, an engagement carousel, then a time-limited sales offer.",
+        "ar": "بوست ريل للوعي، ثم كاروسيل للتفاعل، ثم عرض بيع لفترة محدودة."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/nepit/nepit_reel_01_coffee_croissant.webp",
+      "logo": "assets/images/work/nepit/nepit_logo.webp",
+      "highlights": {
+        "en": [],
+        "ar": []
+      },
+      "media": {
+        "reels": [
+          {
+            "src": "assets/images/work/nepit/nepit_reel_01_coffee_croissant.webp",
+            "poster": "assets/images/work/nepit/nepit_reel_01_coffee_croissant.webp",
+            "title": {
+              "en": "Coffee & Croissant",
+              "ar": "القهوة والكرواسون"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 01 — Coffee & Croissant",
+              "ar": "ريل 01 — القهوة والكرواسون"
+            },
+            "alt": {
+              "en": "Nepit reel cover: coffee and croissant",
+              "ar": "غلاف ريل Nepit: قهوة وكرواسون"
+            },
+            "desc": {
+              "en": "Morning reel on fresh daily baking with natural butter.",
+              "ar": "ريل صباحي عن الخبز الطازج يوميًا بالزبدة الطبيعية."
+            }
+          },
+          {
+            "src": "assets/images/work/nepit/nepit_reel_02_bakery_pizza.webp",
+            "poster": "assets/images/work/nepit/nepit_reel_02_bakery_pizza.webp",
+            "title": {
+              "en": "Bakery & Pizza",
+              "ar": "المخبز والبيتزا"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 02 — Bakery & Pizza",
+              "ar": "ريل 02 — المخبز والبيتزا"
+            },
+            "alt": {
+              "en": "Nepit reel cover: bakery and pizza",
+              "ar": "غلاف ريل Nepit: المخبز والبيتزا"
+            },
+            "desc": {
+              "en": "Fast-paced reel showing sourdough crust straight from the oven.",
+              "ar": "ريل سريع الإيقاع يُظهر قشرة الساوردو مباشرة من الفرن."
+            }
+          }
+        ],
+        "images": [],
+        "copy": [
+          {
+            "stage": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "title": {
+              "en": "Awareness · Freshly Baked Daily (Reel post)",
+              "ar": "الوعي · مخبوز طازج كل يوم (بوست ريل)"
+            },
+            "body": {
+              "en": "There's a scent that stops you in your tracks and makes you search for its source — that's the smell of bread coming straight out of the oven at Nepit.\n\nEvery day starts fresh with new dough and natural butter, so you only eat today's bread.",
+              "ar": "هناك رائحة تُوقفك في مكانك وتدفعك للبحث عن مصدرها — إنها رائحة الخبز الخارج للتو من فرن Nepit.\n\nكل يوم يبدأ بعجينة جديدة وزبدة طبيعية لتتناول خبز اليوم فقط."
+            }
+          },
+          {
+            "stage": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "title": {
+              "en": "Engagement · What Your Breakfast Says About You (Carousel)",
+              "ar": "التفاعل · ماذا يقول فطورك عنك؟ (كاروسيل)"
+            },
+            "body": {
+              "en": "What does your breakfast say about you?\n\nPlain croissant + coffee = chill vibes\n\nCheese pate = practical\n\nCinnabon = self-treat\n\nTag your friends — the top-liked comment wins a free coffee and croissant.",
+              "ar": "ماذا يقول فطورك عن شخصيتك؟\n\nكرواسون سادة + قهوة = مزاج هادئ\n\nفطيرة الجبن = شخص عملي\n\nسينابون = دلال لنفسك\n\nاعمل منشن لأصدقائك — والتعليق الأكثر إعجابًا يفوز بقهوة وكرواسون مجانًا."
+            }
+          },
+          {
+            "stage": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "title": {
+              "en": "Sales · Buy 3, Get the 4th Free (Offer design)",
+              "ar": "البيع · اشترِ 3 واحصل على الرابع مجانًا (تصميم عرض)"
+            },
+            "body": {
+              "en": "Take what you love, the next one is on us. Order 3 items from Nepit and get the 4th free of your choice.\n\nToday's offer only, while supplies last. Order now!",
+              "ar": "اختر ما تحبه، والطلب التالي علينا. اطلب 3 أصناف من Nepit واحصل على الرابع مجانًا من اختيارك.\n\nالعرض اليوم فقط وحتى نفاد الكمية. اطلب الآن!"
+            }
+          }
+        ],
+        "links": []
+      },
+      "meta": {
+        "en": "Sourdough bakery & café · Gardenia City Mall",
+        "ar": "مخبز ساوردو وكافيه · جاردينيا سيتي مول"
+      },
+      "description": {
+        "en": "Reels and funnel copywriting for Nepit Restaurant & Bakery, a sourdough bakery and café at Gardenia City Mall.",
+        "ar": "ريلز وكتابة نصوص مسار التحويل لمطعم ومخبز Nepit، مخبز ساوردو وكافيه في جاردينيا سيتي مول."
+      }
+    },
+    {
+      "slug": "stereo",
+      "name": {
+        "en": "Stereo Restaurant & Café",
+        "ar": "مطعم وكافيه Stereo"
+      },
+      "tier": "work",
+      "featured": true,
+      "types": [
+        "reels"
+      ],
+      "industry": {
+        "en": "Hospitality · Est. 2011",
+        "ar": "ضيافة · تأسس 2011"
+      },
+      "headline": {
+        "en": "Two vertical reels built for fast-moving Instagram and TikTok feeds.",
+        "ar": "ريلّان عموديان مصممان لخلاصات Instagram وTikTok سريعة الحركة."
+      },
+      "summary": {
+        "en": "Tanta Club branch & Jumbo Grill reels.",
+        "ar": "ريلز فرع نادي طنطا ووجبات Jumbo Grill."
+      },
+      "overview": {
+        "en": "Egyptian restaurant and café brand focused on quality dining, safety, comfort, and premium service. Produced vertical reels highlighting the Tanta Club branch and Jumbo Grill dishes.",
+        "ar": "براند مطعم وكافيه مصري يركّز على جودة الطعام والسلامة والراحة والخدمة المميزة. أنتجت له ريلز عمودية تُبرز فرع نادي طنطا وأطباق Jumbo Grill."
+      },
+      "problem": null,
+      "role": {
+        "en": "Reel production and editing",
+        "ar": "إنتاج ومونتاج الريلز"
+      },
+      "deliverables": {
+        "en": "2 vertical reels",
+        "ar": "ريلّان عموديان"
+      },
+      "audience": {
+        "en": "Restaurant and café guests in Tanta.",
+        "ar": "روّاد المطعم والكافيه في طنطا."
+      },
+      "approach": {
+        "en": "Fast-paced vertical editing for Instagram Reels and TikTok, highlighting the atmosphere, branch experience and signature grill platters.",
+        "ar": "مونتاج عمودي سريع الإيقاع لـ Instagram Reels وTikTok، يُبرز الأجواء وتجربة الفرع وأطباق المشويات المميزة."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/stereo/stereo_restaurant_cafe_reel_01_tanta_branch.webp",
+      "logo": "assets/images/work/stereo/stereo_restaurant_cafe_logo.webp",
+      "highlights": {
+        "en": [
+          "Fast-paced vertical video editing tailored for Instagram Reels and TikTok.",
+          "Highlighted atmosphere, branch experience, and signature grill platters."
+        ],
+        "ar": [
+          "مونتاج فيديو عمودي سريع الإيقاع مخصّص لـ Instagram Reels وTikTok.",
+          "إبراز أجواء المكان وتجربة الفرع وأطباق المشويات المميزة."
+        ]
+      },
+      "media": {
+        "reels": [
+          {
+            "src": "assets/images/work/stereo/stereo_restaurant_cafe_reel_01_tanta_branch.webp",
+            "poster": "assets/images/work/stereo/stereo_restaurant_cafe_reel_01_tanta_branch.webp",
+            "title": {
+              "en": "Tanta Club branch",
+              "ar": "فرع طنطا"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 01 — Tanta Club branch",
+              "ar": "ريل 01 — فرع طنطا"
+            },
+            "alt": {
+              "en": "Stereo reel cover: Tanta Club branch",
+              "ar": "غلاف ريل Stereo: فرع نادي طنطا"
+            },
+            "desc": null
+          },
+          {
+            "src": "assets/images/work/stereo/stereo_restaurant_cafe_reel_02_jumbo_grill.webp",
+            "poster": "assets/images/work/stereo/stereo_restaurant_cafe_reel_02_jumbo_grill.webp",
+            "title": {
+              "en": "Jumbo Grill",
+              "ar": "Jumbo Grill"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 02 — Jumbo Grill",
+              "ar": "ريل 02 — Jumbo Grill"
+            },
+            "alt": {
+              "en": "Stereo reel cover: Jumbo Grill",
+              "ar": "غلاف ريل Stereo: Jumbo Grill"
+            },
+            "desc": null
+          }
+        ],
+        "images": [],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Hospitality · Est. 2011",
+        "ar": "ضيافة · تأسس 2011"
+      },
+      "description": {
+        "en": "Vertical reels for Stereo Restaurant & Café, highlighting the Tanta Club branch and Jumbo Grill dishes.",
+        "ar": "ريلز عمودية لمطعم وكافيه Stereo تُبرز فرع نادي طنطا وأطباق Jumbo Grill."
+      }
+    },
+    {
+      "slug": "cataloug",
+      "name": {
+        "en": "Cataloug Home Furniture",
+        "ar": "Cataloug للأثاث المنزلي"
+      },
+      "tier": "work",
+      "featured": true,
+      "types": [
+        "reels",
+        "copy"
+      ],
+      "industry": {
+        "en": "Furniture Manufacturing · 6th of October",
+        "ar": "تصنيع أثاث · 6 أكتوبر"
+      },
+      "headline": {
+        "en": "Two customer-feedback reels and objection-handling copy for buying furniture online.",
+        "ar": "ريلّان بآراء العملاء وكوبي يعالج الاعتراضات حول شراء الأثاث أونلاين."
+      },
+      "summary": {
+        "en": "Objection handling & Cash on Delivery copy.",
+        "ar": "كوبي معالجة الاعتراضات والدفع عند الاستلام."
+      },
+      "overview": {
+        "en": "Reels production and 3-stage funnel copywriting addressing customer objections around buying bedrooms and kitchens online.",
+        "ar": "إنتاج ريلز وكتابة نصوص مسار التحويل من 3 مراحل لمعالجة اعتراضات العملاء حول شراء غرف النوم والمطابخ أونلاين."
+      },
+      "problem": null,
+      "role": {
+        "en": "Reel production and funnel copywriting",
+        "ar": "إنتاج الريلز وكتابة نصوص مسار التحويل"
+      },
+      "deliverables": {
+        "en": "2 reels, 3 funnel posts",
+        "ar": "ريلّان، 3 بوستات مسار التحويل"
+      },
+      "audience": {
+        "en": "Online furniture buyers in Egypt, including 6th of October.",
+        "ar": "مشترو الأثاث أونلاين في مصر، ومنهم في 6 أكتوبر."
+      },
+      "approach": {
+        "en": "Answer the three biggest online-furniture fears — price, materials and delivery — then offer cash on delivery and a warranty.",
+        "ar": "الرد على أكبر 3 مخاوف لشراء الأثاث أونلاين — السعر والخامات والتسليم — ثم تقديم الدفع عند الاستلام والضمان."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/cataloug/cataloug_reel_01_customer_feedback.webp",
+      "logo": "assets/images/work/cataloug/cataloug_logo.webp",
+      "highlights": {
+        "en": [],
+        "ar": []
+      },
+      "media": {
+        "reels": [
+          {
+            "src": "assets/images/work/cataloug/cataloug_reel_01_customer_feedback.webp",
+            "poster": "assets/images/work/cataloug/cataloug_reel_01_customer_feedback.webp",
+            "title": {
+              "en": "Customer feedback",
+              "ar": "آراء العملاء"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 01 — Customer feedback",
+              "ar": "ريل 01 — آراء العملاء"
+            },
+            "alt": {
+              "en": "Cataloug reel cover: customer feedback",
+              "ar": "غلاف ريل Cataloug: آراء العملاء"
+            },
+            "desc": null
+          },
+          {
+            "src": "assets/images/work/cataloug/cataloug_reel_02_furniture_pricing.webp",
+            "poster": "assets/images/work/cataloug/cataloug_reel_02_furniture_pricing.webp",
+            "title": {
+              "en": "Furniture pricing",
+              "ar": "أسعار الأثاث"
+            },
+            "badge": {
+              "en": "Reel",
+              "ar": "ريل"
+            },
+            "caption": {
+              "en": "Reel 02 — Furniture pricing",
+              "ar": "ريل 02 — أسعار الأثاث"
+            },
+            "alt": {
+              "en": "Cataloug reel cover: furniture pricing",
+              "ar": "غلاف ريل Cataloug: أسعار الأثاث"
+            },
+            "desc": null
+          }
+        ],
+        "images": [],
+        "copy": [
+          {
+            "stage": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "title": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "body": {
+              "en": "Traditional Shopping vs. Cataloug (Reels): \"Do you really need to visit 10 stores just to buy a bedroom set? Browse from home—materials are clearly listed and dimensions are exact, with zero haggling.\"",
+              "ar": "التسوق التقليدي مقابل Cataloug (ريلز): «هل تحتاج فعلًا لزيارة 10 معارض فقط لشراء غرفة نوم؟ تصفّح من منزلك — الخامات مكتوبة بوضوح والمقاسات دقيقة، وبدون أي فصال.»"
+            }
+          },
+          {
+            "stage": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "title": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "body": {
+              "en": "Overcoming Online Furniture Fears (Carousel): Addressed the top 3 fears: (1) Fixed catalog prices, (2) Moisture-resistant MDF + exact dimension guarantee, (3) 1-hour mess-free installation + punctual delivery.",
+              "ar": "التغلب على مخاوف شراء الأثاث أونلاين (كاروسيل): عالجت أكبر 3 مخاوف: (1) أسعار الكتالوج ثابتة، (2) MDF مقاوم للرطوبة + ضمان دقة المقاسات، (3) تركيب خلال ساعة بدون فوضى + توصيل في الموعد."
+            }
+          },
+          {
+            "stage": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "title": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "body": {
+              "en": "Cash on Delivery & Warranty (Design): \"Pay only a small booking deposit and the rest on delivery. Inspect the room piece by piece, verify every detail, then pay—backed by a wood & hinges warranty.\"",
+              "ar": "الدفع عند الاستلام والضمان (تصميم): «ادفع فقط مقدم حجز بسيط والباقي عند الاستلام. افحص الغرفة قطعة قطعة، وتأكد من كل تفصيلة، ثم ادفع — مع ضمان على الخشب والمفصلات.»"
+            }
+          }
+        ],
+        "links": []
+      },
+      "meta": {
+        "en": "Furniture manufacturing · 6th of October",
+        "ar": "تصنيع أثاث · 6 أكتوبر"
+      },
+      "description": {
+        "en": "Reels production and three-stage funnel copywriting for Cataloug Home Furniture, addressing objections around buying bedrooms and kitchens online.",
+        "ar": "إنتاج ريلز وكتابة نصوص مسار تحويل من 3 مراحل لـ Cataloug للأثاث المنزلي، لمعالجة الاعتراضات حول شراء غرف النوم والمطابخ أونلاين."
+      }
+    },
+    {
+      "slug": "shutny",
+      "name": {
+        "en": "Shutny Modest Fashion",
+        "ar": "Shutny للأزياء المحتشمة"
+      },
+      "tier": "work",
+      "featured": true,
+      "types": [
+        "copy"
+      ],
+      "industry": {
+        "en": "Modest Fashion / Abayas",
+        "ar": "أزياء محتشمة / عبايات"
+      },
+      "headline": {
+        "en": "Six full-funnel posts that move from an abaya’s versatility to a direct order.",
+        "ar": "ستة بوستات للمسار الكامل تنتقل من تنوع العباية إلى طلب مباشر."
+      },
+      "summary": {
+        "en": "Awareness, Engagement & Sales funnel copy.",
+        "ar": "كوبي مسار التحويل: الوعي والتفاعل والبيع."
+      },
+      "overview": {
+        "en": "Full-funnel social media copywriting (6 posts across Awareness, Engagement, and Sales) crafted using Hook / Body / CTA structure.",
+        "ar": "كتابة نصوص مسار التحويل الكامل للسوشيال ميديا (6 بوستات عبر الوعي والتفاعل والبيع) مبنية على هيكل الهوك / المحتوى / CTA."
+      },
+      "problem": null,
+      "role": {
+        "en": "Funnel copywriting",
+        "ar": "كتابة نصوص مسار التحويل"
+      },
+      "deliverables": {
+        "en": "6 social posts across Awareness, Engagement and Sales",
+        "ar": "6 بوستات عبر الوعي والتفاعل والبيع"
+      },
+      "audience": {
+        "en": "Modest-fashion shoppers looking for abayas and occasion sets.",
+        "ar": "مهتمات بالأزياء المحتشمة الباحثات عن عبايات ومجموعات للمناسبات."
+      },
+      "approach": {
+        "en": "Hook / Body / CTA structure carried through awareness, engagement and sales posts.",
+        "ar": "هيكل الهوك / المحتوى / CTA عبر بوستات الوعي والتفاعل والبيع."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/shutny/shutny_logo.webp",
+      "logo": "assets/images/work/shutny/shutny_logo.webp",
+      "highlights": {
+        "en": [],
+        "ar": []
+      },
+      "media": {
+        "reels": [],
+        "images": [],
+        "copy": [
+          {
+            "stage": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "title": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "body": {
+              "en": "Day-to-Night Versatility: \"Imagine an abaya that fits both your morning errands and evening outings. Switch up your bag, shoes, and accessories, and get multiple looks from one piece.\"\n\nCraftsmanship: \"Sometimes the smallest detail is what transforms the entire look—soft fabric, fine embroidery, and graceful drape in motion.\"",
+              "ar": "أناقة من الصباح للمساء: «تخيّلي عباية تناسب مشاويرك الصباحية وخروجاتك المسائية. غيّري الحقيبة والحذاء والإكسسوارات واحصلي على إطلالات متعددة من قطعة واحدة.»\n\nالحرفية: «أحيانًا التفصيلة الصغيرة هي التي تغيّر الإطلالة بالكامل — قماش ناعم، تطريز دقيق، وانسيابية راقية في الحركة.»"
+            }
+          },
+          {
+            "stage": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "title": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "body": {
+              "en": "Outfit Poll: \"Have an outing this week? Vote for your favorite look—Soft Minimalist or Distinctive Details?\"\n\nColor Preference: \"Are you Team Black or Team Colors (brown & beige)? Comment BLACK or COLORS!\"",
+              "ar": "استطلاع الإطلالات: «لديك خروجة هذا الأسبوع؟ صوّتي لإطلالتك المفضلة — بسيطة ناعمة أم بتفاصيل مميزة؟»\n\nتفضيل اللون: «فريق الأسود أم فريق الألوان (البني والبيج)؟ اكتبوا أسود أو ألوان (BLACK / COLORS) في التعليقات!»"
+            }
+          },
+          {
+            "stage": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "title": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "body": {
+              "en": "Umrah Box: \"Preparing for Umrah? Get a curated set designed for your journey—a practical abaya and thoughtful details to pack with ease. Order now.\"\n\nSuede Abaya with Shawl: \"One abaya... endless ways to style it! Order now from Shutny.\"",
+              "ar": "بوكس العمرة: «تجهّزين للعمرة؟ احصلي على مجموعة منسّقة مصمّمة لرحلتك — عباية عملية وتفاصيل مدروسة لسهولة تجهيز الحقيبة. اطلبي الآن.»\n\nعباية شامواه مع شال: «عباية واحدة... طرق لا نهائية لتنسيقها! اطلبي الآن من Shutny.»"
+            }
+          }
+        ],
+        "links": []
+      },
+      "meta": {
+        "en": "Modest fashion · Abayas",
+        "ar": "أزياء محتشمة · عبايات"
+      },
+      "description": {
+        "en": "Full-funnel social media copywriting for Shutny Modest Fashion: six posts across awareness, engagement and sales.",
+        "ar": "كتابة نصوص مسار التحويل الكامل لـ Shutny للأزياء المحتشمة: 6 بوستات عبر الوعي والتفاعل والبيع."
+      }
+    },
+    {
+      "slug": "buffalo-burger",
+      "name": {
+        "en": "Buffalo Burger",
+        "ar": "Buffalo Burger"
+      },
+      "tier": "work",
+      "featured": true,
+      "types": [
+        "ads"
+      ],
+      "industry": {
+        "en": "Fast Food / QSR · Ad Design",
+        "ar": "وجبات سريعة / QSR · تصميم إعلانات"
+      },
+      "headline": {
+        "en": "A bold breakfast campaign built around a direct hotline call to 19914.",
+        "ar": "حملة إفطار جريئة مبنية على اتصال مباشر بالخط الساخن 19914."
+      },
+      "summary": {
+        "en": "Breakfast campaign ad (19914).",
+        "ar": "إعلان حملة الإفطار (19914)."
+      },
+      "overview": {
+        "en": "Social media promotional ad design for Buffalo Burger's breakfast sandwich campaign, built around bold morning typography, product-forward food photography, and a clear hotline CTA (19914).",
+        "ar": "تصميم إعلانات ترويجية للسوشيال ميديا لحملة ساندويتش الإفطار من Buffalo Burger، مبنية على تايبوجرافي صباحي جريء وتصوير طعام يُبرز المنتج وCTA واضح للخط الساخن (<bdi>19914</bdi>)."
+      },
+      "problem": null,
+      "role": {
+        "en": "Ad design",
+        "ar": "تصميم الإعلان"
+      },
+      "deliverables": {
+        "en": "Breakfast campaign ad design",
+        "ar": "تصميم إعلان حملة الإفطار"
+      },
+      "audience": {
+        "en": "Fast-food breakfast customers.",
+        "ar": "عملاء الإفطار في مطاعم الوجبات السريعة."
+      },
+      "approach": {
+        "en": "Bold morning typography, product-forward food photography and a high-contrast orange backdrop with a direct hotline CTA.",
+        "ar": "تايبوجرافي صباحي جريء، تصوير طعام يُبرز المنتج، وخلفية برتقالية عالية التباين مع CTA مباشر للخط الساخن."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/buffalo-burger/buffalo_burger_design_breakfast_ad.webp",
+      "logo": "assets/images/work/buffalo-burger/buffalo_burger_logo.webp",
+      "highlights": {
+        "en": [
+          "Headline: \"Made for Bold Mornings\" with high-contrast orange backdrop and product focus.",
+          "Direct response CTA: \"Order Now — Call Us On: 19914\"."
+        ],
+        "ar": [
+          "العنوان: «Made for Bold Mornings» بخلفية برتقالية عالية التباين وتركيز على المنتج.",
+          "CTA مباشر: «اطلب الآن — اتصل بنا على: <bdi>19914</bdi>»."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [
+          {
+            "src": "assets/images/work/buffalo-burger/buffalo_burger_design_breakfast_ad.webp",
+            "caption": {
+              "en": "Breakfast ad design: “Made for Bold Mornings”",
+              "ar": "تصميم إعلان الإفطار: «Made for Bold Mornings»"
+            },
+            "alt": {
+              "en": "Buffalo Burger breakfast ad design",
+              "ar": "تصميم إعلان الإفطار من Buffalo Burger"
+            }
+          }
+        ],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Fast food / QSR · Ad design",
+        "ar": "وجبات سريعة / QSR · تصميم إعلانات"
+      },
+      "description": {
+        "en": "Social media promotional ad design for Buffalo Burger’s breakfast sandwich campaign, built around bold morning typography, product-forward food photography and a clear hotline CTA (19914).",
+        "ar": "تصميم إعلان ترويجي لسوشيال ميديا لحملة ساندويتش الإفطار من Buffalo Burger، مبني على تايبوجرافي صباحي جريء وتصوير طعام يُبرز المنتج وCTA واضح للخط الساخن (19914)."
+      }
+    },
+    {
+      "slug": "cilantro",
+      "name": {
+        "en": "Cilantro Coffeehouse",
+        "ar": "Cilantro"
+      },
+      "tier": "work",
+      "featured": false,
+      "types": [
+        "ads"
+      ],
+      "industry": {
+        "en": "Café & Coffeehouse · Ad Design",
+        "ar": "كافيه وقهوة · تصميم إعلانات"
+      },
+      "headline": {
+        "en": "A 25% off morning promo, boxed into the 7–11 AM window.",
+        "ar": "عرض خصم 25% في الصباح محدد بفترة 7–11 صباحًا."
+      },
+      "summary": {
+        "en": "25% off morning promo (7–11 AM).",
+        "ar": "خصم 25% على عرض الصباح (7–11 صباحًا)."
+      },
+      "overview": {
+        "en": "Promotional social media ad design for Cilantro's morning discount campaign, highlighting iced coffee, frappes, and refreshers during the 7 AM – 11 AM window.",
+        "ar": "تصميم إعلان ترويجي على السوشيال ميديا لحملة خصم الصباح من Cilantro، يُبرز القهوة المثلجة والفرابيه والمشروبات المنعشة خلال الفترة من <bdi>7</bdi> صباحًا حتى <bdi>11</bdi> صباحًا."
+      },
+      "problem": null,
+      "role": {
+        "en": "Ad design",
+        "ar": "تصميم الإعلان"
+      },
+      "deliverables": {
+        "en": "Morning offer ad design",
+        "ar": "تصميم إعلان عرض الصباح"
+      },
+      "audience": {
+        "en": "Morning coffeehouse customers.",
+        "ar": "عملاء الكافيه في الصباح."
+      },
+      "approach": {
+        "en": "“Mornings Just Got Cooler” paired with a 25% off callout badge and a time-boxed 7–11 AM window on select drinks.",
+        "ar": "عنوان «Mornings Just Got Cooler» مع شارة خصم 25% وفترة محددة من 7 إلى 11 صباحًا على أصناف مختارة."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/cilantro/cilantro_design_morning_offer_ad.webp",
+      "logo": "assets/images/work/cilantro/cilantro_logo.webp",
+      "highlights": {
+        "en": [
+          "Headline: \"Mornings Just Got Cooler\" paired with a 25% Off callout badge.",
+          "Time-boxed offer (7 AM to 11 AM) on select frappes, iced coffee, and refreshers."
+        ],
+        "ar": [
+          "العنوان: «Mornings Just Got Cooler» مع شارة خصم 25%.",
+          "عرض محدود الوقت (<bdi>7</bdi> صباحًا حتى <bdi>11</bdi> صباحًا) على أصناف مختارة من الفرابيه والقهوة المثلجة والمشروبات المنعشة."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [
+          {
+            "src": "assets/images/work/cilantro/cilantro_design_morning_offer_ad.webp",
+            "caption": {
+              "en": "Morning offer ad design (25% off)",
+              "ar": "تصميم إعلان عرض الصباح (خصم 25%)"
+            },
+            "alt": {
+              "en": "Cilantro morning offer ad design",
+              "ar": "تصميم إعلان عرض الصباح من Cilantro"
+            }
+          }
+        ],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Café & coffeehouse · Ad design",
+        "ar": "كافيه وقهوة · تصميم إعلانات"
+      },
+      "description": {
+        "en": "Promotional social media ad design for Cilantro’s morning discount campaign, highlighting iced coffee, frappes and refreshers from 7 AM to 11 AM.",
+        "ar": "تصميم إعلان ترويجي على السوشيال ميديا لحملة خصم الصباح من Cilantro، يُبرز القهوة المثلجة والفرابيه والمشروبات المنعشة من 7 إلى 11 صباحًا."
+      }
+    },
+    {
+      "slug": "elina-scripts",
+      "name": {
+        "en": "Elina Fashion & Cafés Scripts",
+        "ar": "سكريبتات Elina Fashion والكافيهات"
+      },
+      "tier": "work",
+      "featured": true,
+      "types": [
+        "copy"
+      ],
+      "industry": {
+        "en": "Elina Fashion & General Cafés",
+        "ar": "Elina Fashion والكافيهات العامة"
+      },
+      "headline": {
+        "en": "Hook / Body / CTA reel scripts and shot-by-shot production plans.",
+        "ar": "سكريبتات ريلز ببنية الهوك / المحتوى / CTA وخطط إنتاج لقطة بلقطة."
+      },
+      "summary": {
+        "en": "Hook / Body / CTA reel shooting scripts.",
+        "ar": "سكريبتات تصوير ريلز ببنية الهوك / المحتوى / CTA."
+      },
+      "overview": {
+        "en": "Structured Hook / Body / CTA scripts paired with shot-by-shot camera and visual direction.",
+        "ar": "سكريبتات منظمة ببنية الهوك / المحتوى / CTA مع توجيه بصري ووصف كاميرا لقطة بلقطة."
+      },
+      "problem": null,
+      "role": {
+        "en": "Reel scriptwriting and shot planning",
+        "ar": "كتابة سكريبتات الريلز وتخطيط التصوير"
+      },
+      "deliverables": {
+        "en": "Hook / Body / CTA scripts and shot-by-shot visual direction",
+        "ar": "سكريبتات هوك / محتوى / CTA وتوجيه بصري لقطة بلقطة"
+      },
+      "audience": {
+        "en": "Elina Fashion shoppers and general café guests.",
+        "ar": "عملاء Elina Fashion وروّاد الكافيهات العامة."
+      },
+      "approach": {
+        "en": "Pair spoken voiceover with explicit B-roll cues — macro texture shots, lifestyle pacing and storefront end-cards — for rapid on-site shooting.",
+        "ar": "ربط التعليق الصوتي بإرشادات B-roll صريحة — لقطات ماكرو للخامة وإيقاع بأسلوب الحياة وشاشات ختامية للواجهة — لتصوير سريع في الموقع."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/elina-fashion/elina_fashion_reel_02_fabric_outfit.webp",
+      "logo": "assets/images/work/elina-fashion/elina_fashion_logo.webp",
+      "highlights": {
+        "en": [],
+        "ar": []
+      },
+      "media": {
+        "reels": [],
+        "images": [
+          {
+            "src": "assets/images/work/elina-fashion/elina_fashion_reel_01_outdoor.webp",
+            "caption": {
+              "en": "Elina Fashion — Outdoor reel",
+              "ar": "Elina Fashion — ريل خارجي"
+            },
+            "alt": {
+              "en": "Elina Fashion outdoor reel still",
+              "ar": "لقطة من ريل Elina Fashion الخارجي"
+            }
+          },
+          {
+            "src": "assets/images/work/elina-fashion/elina_fashion_reel_02_fabric_outfit.webp",
+            "caption": {
+              "en": "Elina Fashion — Fabric & outfit",
+              "ar": "Elina Fashion — القماش والإطلالة"
+            },
+            "alt": {
+              "en": "Elina Fashion fabric and outfit reel still",
+              "ar": "لقطة من ريل القماش والإطلالة من Elina Fashion"
+            }
+          }
+        ],
+        "copy": [
+          {
+            "stage": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "title": {
+              "en": "Awareness",
+              "ar": "الوعي"
+            },
+            "body": {
+              "en": "Elina Fashion Hook: \"Got a long day ahead and need a look that stays chic all day?\" (Visual: Girl sitting with coffee, smiling at camera) -> Body: Movement shots showing fabric flow + close-up packing bag essentials -> CTA: \"The entire look is available at the Elina branch.\"",
+              "ar": "هوك Elina Fashion: «لديك يوم طويل وتحتاجين إطلالة تبقى أنيقة طوال اليوم؟» (المشهد: فتاة جالسة مع قهوة وتبتسم للكاميرا) ← المحتوى: لقطات حركة تُظهر انسيابية القماش + لقطة قريبة لأساسيات حقيبة اليد ← CTA: «الإطلالة كاملة متاحة في فرع Elina.»"
+            }
+          },
+          {
+            "stage": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "title": {
+              "en": "Engagement",
+              "ar": "التفاعل"
+            },
+            "body": {
+              "en": "General Cafés Hook: \"There are places you go just to eat... and places you go to live the vibes.\" -> Body: Espresso grinding, latte art zoom, fork cutting dish, friends laughing with phones face-down -> CTA: \"Ready to live the vibes yourself? We're waiting for you.\"",
+              "ar": "هوك الكافيهات العامة: «هناك أماكن تذهب إليها فقط لتأكل... وأماكن تذهب إليها لتعيش الأجواء.» ← المحتوى: طحن الإسبريسو، تقريب لفن اللاتيه، شوكة تقطع الطبق، أصدقاء يضحكون وهواتفهم على الطاولة ← CTA: «مستعد لتعيش الأجواء بنفسك؟ نحن في انتظارك.»"
+            }
+          },
+          {
+            "stage": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "title": {
+              "en": "Sales",
+              "ar": "البيع"
+            },
+            "body": {
+              "en": "Production Checklist: Every script pairs spoken voiceover with explicit B-roll cues (macro texture shots, lifestyle pacing, and storefront/logo end-cards) for rapid on-site shooting.",
+              "ar": "قائمة الإنتاج: كل سكريبت يجمع بين التعليق الصوتي وإرشادات B-roll صريحة (لقطات ماكرو للخامة، إيقاع بأسلوب الحياة، وشاشات ختامية للواجهة واللوجو) لتصوير سريع في موقع التصوير."
+            }
+          }
+        ],
+        "links": []
+      },
+      "meta": {
+        "en": "Elina Fashion & general cafés",
+        "ar": "Elina Fashion والكافيهات العامة"
+      },
+      "description": {
+        "en": "Structured Hook / Body / CTA reel scripts with shot-by-shot camera and visual direction for Elina Fashion and general cafés.",
+        "ar": "سكريبتات ريلز منظمة ببنية الهوك / المحتوى / CTA مع توجيه بصري ووصف كاميرا لقطة بلقطة لـ Elina Fashion والكافيهات العامة."
+      }
+    },
+    {
+      "slug": "capixy",
+      "name": {
+        "en": "Capixy",
+        "ar": "Capixy"
+      },
+      "tier": "work",
+      "featured": false,
+      "types": [],
+      "industry": {
+        "en": "Haircare & cosmetics · Portfolio task",
+        "ar": "العناية بالشعر ومستحضرات التجميل · مشروع تطبيقي"
+      },
+      "headline": {
+        "en": "Social media content ideation, product positioning, and campaign creative direction.",
+        "ar": "ابتكار أفكار محتوى السوشيال ميديا، وتمركز المنتج، والتوجه الإبداعي للحملة."
+      },
+      "summary": {
+        "en": "Brand and campaign task featured in Mahmoud Hassaan's social media & marketing portfolio.",
+        "ar": "مشروع براند وحملة ضمن ملف أعمال محمود حسان للسوشيال ميديا والتسويق."
+      },
+      "overview": {
+        "en": "Brand and campaign task featured in Mahmoud Hassaan's social media & marketing portfolio.",
+        "ar": "مشروع براند وحملة ضمن ملف أعمال محمود حسان للسوشيال ميديا والتسويق."
+      },
+      "problem": null,
+      "role": {
+        "en": "Portfolio task",
+        "ar": "مشروع تطبيقي"
+      },
+      "deliverables": {
+        "en": "Brand and campaign exercise",
+        "ar": "تمرين براند وحملة"
+      },
+      "audience": null,
+      "approach": {
+        "en": "Social media content ideation, product positioning, and campaign creative direction.",
+        "ar": "ابتكار أفكار محتوى السوشيال ميديا، وتمركز المنتج، والتوجه الإبداعي للحملة."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/capixy/capixy_logo.webp",
+      "logo": "assets/images/work/capixy/capixy_logo.webp",
+      "highlights": {
+        "en": [
+          "Social media content ideation, product positioning, and campaign creative direction."
+        ],
+        "ar": [
+          "ابتكار أفكار محتوى السوشيال ميديا، وتمركز المنتج، والتوجه الإبداعي للحملة."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Haircare & cosmetics · Portfolio task",
+        "ar": "العناية بالشعر ومستحضرات التجميل · مشروع تطبيقي"
+      },
+      "description": {
+        "en": "Brand and campaign task featured in Mahmoud Hassaan's social media & marketing portfolio.",
+        "ar": "مشروع براند وحملة ضمن ملف أعمال محمود حسان للسوشيال ميديا والتسويق."
+      }
+    },
+    {
+      "slug": "first-voc",
+      "name": {
+        "en": "First Voc",
+        "ar": "First Voc"
+      },
+      "tier": "work",
+      "featured": false,
+      "types": [],
+      "industry": {
+        "en": "Education & training · Portfolio task",
+        "ar": "التعليم والتدريب · مشروع تطبيقي"
+      },
+      "headline": {
+        "en": "Audience targeting, social media messaging, and conversion-focused campaign concepts.",
+        "ar": "استهداف الجمهور، ورسائل السوشيال ميديا، ومفاهيم حملات موجّهة للتحويل."
+      },
+      "summary": {
+        "en": "Brand and campaign task featured in Mahmoud Hassaan's social media & marketing portfolio.",
+        "ar": "مشروع براند وحملة ضمن ملف أعمال محمود حسان للسوشيال ميديا والتسويق."
+      },
+      "overview": {
+        "en": "Brand and campaign task featured in Mahmoud Hassaan's social media & marketing portfolio.",
+        "ar": "مشروع براند وحملة ضمن ملف أعمال محمود حسان للسوشيال ميديا والتسويق."
+      },
+      "problem": null,
+      "role": {
+        "en": "Portfolio task",
+        "ar": "مشروع تطبيقي"
+      },
+      "deliverables": {
+        "en": "Brand and campaign exercise",
+        "ar": "تمرين براند وحملة"
+      },
+      "audience": null,
+      "approach": {
+        "en": "Audience targeting, social media messaging, and conversion-focused campaign concepts.",
+        "ar": "استهداف الجمهور، ورسائل السوشيال ميديا، ومفاهيم حملات موجّهة للتحويل."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/first-voc/first_voc_logo.webp",
+      "logo": "assets/images/work/first-voc/first_voc_logo.webp",
+      "highlights": {
+        "en": [
+          "Audience targeting, social media messaging, and conversion-focused campaign concepts."
+        ],
+        "ar": [
+          "استهداف الجمهور، ورسائل السوشيال ميديا، ومفاهيم حملات موجّهة للتحويل."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Education & training · Portfolio task",
+        "ar": "التعليم والتدريب · مشروع تطبيقي"
+      },
+      "description": {
+        "en": "Brand and campaign task featured in Mahmoud Hassaan's social media & marketing portfolio.",
+        "ar": "مشروع براند وحملة ضمن ملف أعمال محمود حسان للسوشيال ميديا والتسويق."
+      }
+    },
+    {
+      "slug": "eva-clinic",
+      "name": {
+        "en": "Eva Advanced Care Clinic",
+        "ar": "عيادة Eva Advanced Care"
+      },
+      "tier": "work",
+      "featured": false,
+      "types": [],
+      "industry": {
+        "en": "Medical & aesthetic care · Portfolio task",
+        "ar": "رعاية طبية وتجميلية · مشروع تطبيقي"
+      },
+      "headline": {
+        "en": "Patient-focused social media positioning, trust-building copy, and clinic offer concepts.",
+        "ar": "تمركز السوشيال ميديا الموجّه للمرضى، ونصوص بناء الثقة، ومفاهيم عروض العيادة."
+      },
+      "summary": {
+        "en": "Medical clinic brand featured in Mahmoud Hassaan's healthcare marketing portfolio tasks.",
+        "ar": "براند عيادة طبية ضمن مشاريع ملف أعمال محمود حسان في التسويق الصحي."
+      },
+      "overview": {
+        "en": "Medical clinic brand featured in Mahmoud Hassaan's healthcare marketing portfolio tasks.",
+        "ar": "براند عيادة طبية ضمن مشاريع ملف أعمال محمود حسان في التسويق الصحي."
+      },
+      "problem": null,
+      "role": {
+        "en": "Portfolio task",
+        "ar": "مشروع تطبيقي"
+      },
+      "deliverables": {
+        "en": "Brand and campaign exercise",
+        "ar": "تمرين براند وحملة"
+      },
+      "audience": null,
+      "approach": {
+        "en": "Patient-focused social media positioning, trust-building copy, and clinic offer concepts.",
+        "ar": "تمركز السوشيال ميديا الموجّه للمرضى، ونصوص بناء الثقة، ومفاهيم عروض العيادة."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/eva/eva_advanced_care_clinic_logo.webp",
+      "logo": "assets/images/work/eva/eva_advanced_care_clinic_logo.webp",
+      "highlights": {
+        "en": [
+          "Patient-focused social media positioning, trust-building copy, and clinic offer concepts."
+        ],
+        "ar": [
+          "تمركز السوشيال ميديا الموجّه للمرضى، ونصوص بناء الثقة، ومفاهيم عروض العيادة."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Medical & aesthetic care · Portfolio task",
+        "ar": "رعاية طبية وتجميلية · مشروع تطبيقي"
+      },
+      "description": {
+        "en": "Medical clinic brand featured in Mahmoud Hassaan's healthcare marketing portfolio tasks.",
+        "ar": "براند عيادة طبية ضمن مشاريع ملف أعمال محمود حسان في التسويق الصحي."
+      }
+    },
+    {
+      "slug": "glamour",
+      "name": {
+        "en": "Glamour (Glam Lady)",
+        "ar": "Glamour (Glam Lady)"
+      },
+      "tier": "work",
+      "featured": false,
+      "types": [],
+      "industry": {
+        "en": "Beauty & fashion · Portfolio task",
+        "ar": "الجمال والأزياء · مشروع تطبيقي"
+      },
+      "headline": {
+        "en": "Visual identity alignment, seasonal offer framing, and engagement-driven content ideas.",
+        "ar": "توافق الهوية البصرية، وتأطير العروض الموسمية، وأفكار محتوى محفّزة للتفاعل."
+      },
+      "summary": {
+        "en": "Beauty and fashion brand featured in Mahmoud Hassaan's social media portfolio tasks.",
+        "ar": "براند جمال وأزياء ضمن مشاريع ملف أعمال محمود حسان للسوشيال ميديا."
+      },
+      "overview": {
+        "en": "Beauty and fashion brand featured in Mahmoud Hassaan's social media portfolio tasks.",
+        "ar": "براند جمال وأزياء ضمن مشاريع ملف أعمال محمود حسان للسوشيال ميديا."
+      },
+      "problem": null,
+      "role": {
+        "en": "Portfolio task",
+        "ar": "مشروع تطبيقي"
+      },
+      "deliverables": {
+        "en": "Brand and campaign exercise",
+        "ar": "تمرين براند وحملة"
+      },
+      "audience": null,
+      "approach": {
+        "en": "Visual identity alignment, seasonal offer framing, and engagement-driven content ideas.",
+        "ar": "توافق الهوية البصرية، وتأطير العروض الموسمية، وأفكار محتوى محفّزة للتفاعل."
+      },
+      "results": [],
+      "testimonial": null,
+      "cover": "assets/images/work/glamour/glamour_glam_lady_logo.webp",
+      "logo": "assets/images/work/glamour/glamour_glam_lady_logo.webp",
+      "highlights": {
+        "en": [
+          "Visual identity alignment, seasonal offer framing, and engagement-driven content ideas."
+        ],
+        "ar": [
+          "توافق الهوية البصرية، وتأطير العروض الموسمية، وأفكار محتوى محفّزة للتفاعل."
+        ]
+      },
+      "media": {
+        "reels": [],
+        "images": [],
+        "copy": [],
+        "links": []
+      },
+      "meta": {
+        "en": "Beauty & fashion · Portfolio task",
+        "ar": "الجمال والأزياء · مشروع تطبيقي"
+      },
+      "description": {
+        "en": "Beauty and fashion brand featured in Mahmoud Hassaan's social media portfolio tasks.",
+        "ar": "براند جمال وأزياء ضمن مشاريع ملف أعمال محمود حسان للسوشيال ميديا."
+      }
+    }
+  ]
+}

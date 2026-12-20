@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" dir="ltr" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,6 +18,7 @@
   <meta name="twitter:title" content="Sakan Al-Mehan Al-Tebya — Real Estate Strategy">
   <meta name="twitter:description" content="Positioning, buyer personas, SWOT, content calendar and pillars — a full written social strategy.">
   <meta name="twitter:image" content="https://eslamnabawy.github.io/Mahmoud-Hassaan-portfolio/assets/images/og-cover.jpg">
+  <link rel="canonical" href="https://eslamnabawy.github.io/Mahmoud-Hassaan-portfolio/sakan-strategy.html">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/logo/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon-16.png">
   <link rel="apple-touch-icon" href="assets/images/logo/mh-logo-180.png">
@@ -28,46 +29,48 @@
   <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/alexandria.css">
   <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/v2.css">
 </head>
-<body class="bg-background text-on-background font-body antialiased selection:bg-accent-soft selection:text-on-accent-soft">
+<body data-page="strategy" data-strategy="sakan" class="bg-background text-on-background font-body antialiased selection:bg-accent-soft selection:text-on-accent-soft">
 
   <div class="min-h-screen flex flex-col">
 
-    <!-- Header -->
-    <header class="sticky top-0 z-40 pt-lg px-lg md:px-xl">
-      <div class="max-w-[1200px] mx-auto bg-surface/90 backdrop-blur-md border border-border-subtle rounded-full px-md md:px-lg py-xs shadow-sm flex items-center justify-between gap-md">
-        <a href="index.html" class="flex items-center gap-sm ps-xs rounded-full min-w-0">
-          <img src="assets/images/logo/mh-logo.webp" alt="Mahmoud Hassaan logo" class="w-9 h-9 shrink-0 object-contain">
-          <div class="hidden md:flex flex-col leading-tight min-w-0">
-            <span class="font-title text-title-sm text-on-surface truncate">Mahmoud Hassaan</span>
-            <span class="hidden md:inline font-mono text-mono-tag text-text-muted truncate">STRATEGY DOCUMENT</span>
-          </div>
-        </a>
-
-        <a href="index.html#work" class="md:hidden inline-flex items-center gap-xs px-sm py-xs rounded-full bg-surface-alt text-on-surface border border-border-subtle font-label text-label-md whitespace-nowrap shrink-0">
-          <span class="material-symbols-outlined text-body-sm text-accent" aria-hidden="true">grid_view</span>
-          <span>Work</span>
-        </a>
-        <nav class="hidden md:flex items-center gap-xs p-xs rounded-full bg-surface-alt/80 border border-border-subtle">
-          <a href="index.html" class="inline-flex items-center gap-xs px-md py-xs rounded-full text-text-secondary hover:text-on-surface hover:bg-surface/70 font-label text-label-md transition-colors">
-            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">home</span><span>Portfolio</span>
-          </a>
-          <a href="index.html#clients" class="inline-flex items-center gap-xs px-md py-xs rounded-full text-text-secondary hover:text-on-surface hover:bg-surface/70 font-label text-label-md transition-colors">
-            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">business_center</span><span>Clients</span>
-          </a>
-          <a href="case-study.html?project=sakan" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface text-on-surface shadow-sm font-label text-label-md transition-colors">
-            <span class="material-symbols-outlined text-body-sm text-accent" aria-hidden="true">workspaces</span><span>Case Study</span>
-          </a>
-        </nav>
-        <div class="flex items-center gap-sm shrink-0">
-          <button type="button" id="lang-toggle" data-lang-toggle translate="no" aria-label="Switch to Arabic" aria-pressed="false" class="inline-flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-surface-alt text-on-surface border border-border-subtle hover:border-accent hover:text-accent font-label text-label-md transition-colors">ع</button>
-          <a href="https://canva.link/otjud02321nslgy" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-md sm:px-lg py-sm rounded-full bg-primary text-on-primary font-label text-label-md whitespace-nowrap hover:-translate-y-0.5 transition-transform">
-            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">slideshow</span>
-            <span class="hidden sm:inline">Strategy Deck</span><span class="sm:hidden">Deck</span>
-          </a>
-        </div>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo/mh-logo.webp" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">Mahmoud Hassaan</span>
+          <span class="brand-role" data-i18n="brandRole">Digital Marketing</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation" data-i18n-aria="primaryNav">
+        <a class="nav-link" href="index.html" data-nav="home" data-i18n="navHome">Home</a>
+        <a class="nav-link" href="work.html" data-nav="work" data-i18n="navWork">Work</a>
+        <a class="nav-link" href="skills.html" data-nav="skills" data-i18n="navSkills">Skills</a>
+        <a class="nav-link" href="#contact" data-nav="contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="assets/cv/Mahmoud_Hassaan_CV.pdf" download><span data-i18n="cv">CV</span></a>
+        <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch to Arabic" aria-pressed="false" lang="ar">ع</button>
+        <a class="btn btn-primary btn-sm" href="#contact"><span data-i18n="hireMe">Hire me</span></a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu"></button>
       </div>
-    </header>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-links">
+        <a class="mobile-nav-link" href="index.html" data-nav="home" data-i18n="navHome">Home</a>
+        <a class="mobile-nav-link" href="work.html" data-nav="work" data-i18n="navWork">Work</a>
+        <a class="mobile-nav-link" href="skills.html" data-nav="skills" data-i18n="navSkills">Skills</a>
+        <a class="mobile-nav-link" href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <a class="btn btn-secondary btn-sm" href="assets/cv/Mahmoud_Hassaan_CV.pdf" download data-i18n="downloadCv">Download CV</a>
+        <a class="btn btn-primary btn-sm" href="#contact" data-i18n="hireMe">Hire me</a>
+      </div>
+    </div>
+  </header>
 
     <main class="flex-1 w-full max-w-[1200px] mx-auto px-lg md:px-xl pt-xl md:pt-2xl pb-xl">
 
@@ -498,30 +501,12 @@
       </div>
     </main>
 
-    <!-- Footer -->
-    <footer id="contact" class="w-full max-w-[1200px] mx-auto px-lg md:px-xl py-2xl">
-      <div class="rounded-xl bg-primary text-on-primary p-xl md:p-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-lg">
-        <div class="flex flex-col gap-xs">
-          <p class="font-display text-headline-md">Mahmoud Ahmed Hassaan</p>
-          <p class="font-body text-body-sm text-white/70">Digital Marketing Specialist · Content Creator · Media Buyer</p>
-          <div class="flex flex-wrap gap-sm pt-xs">
-            <button type="button" onclick="copyText('mahmoudhassaan910@gmail.com', 'Email copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-white/10 text-white/90 hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">mail</span><span class="ltr-isolate">mahmoudhassaan910@gmail.com</span></button>
-            <button type="button" onclick="copyText('+201556027091', 'Phone number copied!')" class="inline-flex items-center gap-xs font-mono text-mono-tag px-md py-xs rounded-full bg-white/10 text-white/90 hover:bg-white/20 transition-colors tabular-nums"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">call</span><span class="ltr-isolate">+20 155 602 7091</span></button>
-          </div>
-        </div>
-        <div class="flex flex-wrap gap-sm">
-          <a href="assets/cv/Mahmoud_Hassaan_CV.pdf" download class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-accent-strong text-on-accent font-label text-label-md hover:-translate-y-0.5 transition-transform"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">download</span>Download CV</a>
-          <a href="https://wa.me/201556027091" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-white/10 text-white font-label text-label-md hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">chat</span>WhatsApp</a>
-          <a href="https://www.linkedin.com/in/mahmoud-hassaan-38088744b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-md rounded-full bg-white/10 text-white font-label text-label-md hover:bg-white/20 transition-colors"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>LinkedIn</a>
-        </div>
-      </div>
-    </footer>
+    <!-- Shared footer (rendered by site.js) -->
+    <footer class="site-footer" id="contact"></footer>
   </div>
 
-  <!-- Copy-to-clipboard toast -->
-  <div id="copy-toast" class="fixed bottom-lg left-1/2 -translate-x-1/2 z-50 px-lg py-md rounded-full bg-primary text-on-primary font-label text-label-md shadow-md opacity-0 transition-opacity pointer-events-none"></div>
 
   <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/main.js" charset="utf-8"></script>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>
