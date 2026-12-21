@@ -39,24 +39,9 @@
 
     seeWork: { en: 'See my work', ar: 'شاهد أعمالي' },
     linkedin: { en: 'LinkedIn', ar: 'LinkedIn' },
-    viewCase: { en: 'View case study', ar: 'اعرض دراسة الحالة' },
     viewAllWork: { en: 'View all work', ar: 'شاهد كل الأعمال' },
 
     brandsTitle: { en: 'Brands I’ve worked with', ar: 'براندات عملت معها' },
-    clientsTitle: { en: 'Featured clients', ar: 'أبرز العملاء' },
-    clientsLede: { en: 'Three live client engagements, from the first strategy slide to the finished ad.', ar: 'ثلاث تجارب مع عملاء حقيقيين، من أول شريحة استراتيجية إلى الإعلان الجاهز.' },
-    liveClient: { en: 'Live client', ar: 'عميل حالي' },
-    whatTitle: { en: 'What I do', ar: 'اللي بعمله' },
-    whatLede: { en: 'Strategy, creative and paid media under one roof — so the idea, the copy and the ad work as one system.', ar: 'استراتيجية وكرييتف وإعلانات مدفوعة في مكان واحد — عشان الفكرة والكوبي والإعلان يشتغلوا كنظام واحد.' },
-    pillar1Title: { en: 'Strategy & research', ar: 'الاستراتيجية والبحث' },
-    pillar1Body: { en: 'Market research, competitor analysis, 7Ps & SWOT and buyer personas that decide who we talk to and what we say.', ar: 'بحوث السوق وتحليل المنافسين و7Ps وSWOT وشخصيات المشترين لنجدد مع مين بنتكلم وإيه اللي بنقوله.' },
-    pillar1Link: { en: 'Explore strategy work', ar: 'استعرض أعمال الاستراتيجية' },
-    pillar2Title: { en: 'Creative & copy', ar: 'الكرييتف والكوبي' },
-    pillar2Body: { en: 'Content pillars, calendars, Hook / Body / CTA scripts, reel production and ad design that give the strategy a face.', ar: 'محاور المحتوى وجداول النشر وسكريبتات الهوك / المحتوى / CTA وإنتاج الريلز وتصميم الإعلانات اللي تدي للاستراتيجية شكل.' },
-    pillar2Link: { en: 'Explore creative & copy work', ar: 'استعرض أعمال الكرييتف والكوبي' },
-    pillar3Title: { en: 'Paid media', ar: 'الإعلانات المدفوعة' },
-    pillar3Body: { en: 'Campaign objectives, audience targeting, budget planning, A/B testing and optimisation across Meta, TikTok, Snapchat and LinkedIn.', ar: 'أهداف الحملات واستهداف الجمهور وتخطيط الميزانية واختبار A/B والتحسين عبر Meta وTikTok وSnapchat وLinkedIn.' },
-    pillar3Link: { en: 'Explore ad work', ar: 'استعرض الأعمال الإعلانية' },
     selectedTitle: { en: 'Selected work', ar: 'أعمال مختارة' },
     selectedLede: { en: 'A short cut of the work. The full catalogue lives on the Work page.', ar: 'مختارات من الأعمال. الكتالوج الكامل على صفحة الأعمال.' },
     testimonialTitle: { en: 'What clients say', ar: 'رأي العملاء' },
@@ -311,32 +296,23 @@
   }
 
   /* ------------------------- components ------------------------- */
-  function projectCard(p, featured = false, opts = {}) {
+  function projectCard(p, opts = {}) {
     const title = loc(p.name);
     const tag = loc(p.industry);
-    const summary = loc(p.summary);
     const isLogo = /_logo\.(webp|png|jpe?g)$/i.test(p.cover || '');
     const result = (p.results || []).find((r) => r && (r.value || r.label));
     const metric = result ? `<span class="card-metric">${esc([result.value, loc(result.label)].filter(Boolean).join(' '))}</span>` : '';
     const heading = opts.level === 'h2' ? 'h2' : 'h3';
     const reveal = opts.reveal === false ? '' : ' reveal';
     const loading = opts.eager ? 'loading="eager" fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
-    // Two-tone card: standard = tag + title row with arrow button; featured client = tag + title + summary + live badge + CTA.
-    const body = featured
-      ? `<span class="card-tag">${esc(tag)}</span>
-          <${heading} class="card-title">${esc(title)}</${heading}>
-          <p class="card-summary">${esc(summary)}</p>
-          <div class="card-foot">
-            <span class="card-badge">${esc(t('liveClient'))}</span>
-            <span class="card-cta">${esc(t('viewCase'))} ${ICON.arrow}</span>
-          </div>`
-      : `<span class="card-tag">${esc(tag)}</span>
+    // One card component: tag + title row with the orange arrow button.
+    const body = `<span class="card-tag">${esc(tag)}</span>
           <div class="card-head">
             <${heading} class="card-title">${esc(title)}</${heading}>
             <span class="card-go" aria-hidden="true">${ICON.arrow}</span>
           </div>`;
     return `
-      <a class="project-card${featured ? ' project-card--featured' : ''}${reveal}${isLogo ? ' project-card--logo' : ''}" href="case-study.html?p=${encodeURIComponent(p.slug)}">
+      <a class="project-card${reveal}${isLogo ? ' project-card--logo' : ''}" href="case-study.html?p=${encodeURIComponent(p.slug)}">
         <div class="card-media">
           ${metric}
           <img src="${esc(p.cover)}" alt="${esc(title)}" width="800" height="600" ${loading}>
@@ -345,14 +321,13 @@
       </a>`;
   }
 
-  function brandMarquee(projects, titleKey, embedded = false) {
+  function brandMarquee(projects, titleKey, extraClass = '') {
     const seen = new Set();
     const logos = projects.filter((p) => p.logo && !seen.has(p.logo) && seen.add(p.logo));
     const items = logos.map((p) => `<div class="brand-logo"><img src="${esc(p.logo)}" alt="" loading="lazy" decoding="async" width="40" height="40"><span>${esc(loc(p.name))}</span></div>`).join('');
-    const title = `<p class="brand-strip-title">${esc(t(titleKey))}</p>`;
     return `
-      <div class="brand-strip${embedded ? ' brand-strip--inline' : ''}" role="group" aria-label="${esc(t(titleKey))}">
-        ${embedded ? title : `<div class="container">${title}</div>`}
+      <div class="brand-strip${extraClass ? ' ' + extraClass : ''}" role="group" aria-label="${esc(t(titleKey))}">
+        <div class="container"><p class="brand-strip-title">${esc(t(titleKey))}</p></div>
         <div class="marquee">
           <div class="marquee-track">${items}<div aria-hidden="true" style="display:contents">${items}</div></div>
         </div>
@@ -363,13 +338,11 @@
   function renderHome() {
     const d = state.data;
     const clients = d.projects.filter((p) => p.tier === 'client').slice(0, 3);
-    const clientsEl = $('#featured-clients');
-    if (clientsEl) clientsEl.innerHTML = clients.map((p) => projectCard(p, true)).join('');
     const works = d.projects.filter((p) => p.tier === 'work' && p.featured).slice(0, 6);
     const workEl = $('#selected-work');
-    if (workEl) workEl.innerHTML = works.map((p) => projectCard(p, false)).join('');
+    if (workEl) workEl.innerHTML = [...clients, ...works].map((p) => projectCard(p)).join('');
     const brandSlot = $('#home-brands');
-    if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'brandsTitle', true);
+    if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'brandsTitle', 'brand-strip--home');
 
     const testimonial = d.projects.map((p) => p.testimonial).find(Boolean);
     const testSlot = $('#home-testimonial');
@@ -399,7 +372,7 @@
     grid.innerHTML = groups.all.map((p, index) => {
       const types = p.types.length ? p.types.join(' ') : 'other';
       const visible = state.filter === 'all' || p.types.includes(state.filter);
-      return projectCard(p, false, { level: 'h2', reveal: index !== 0, eager: index === 0 })
+      return projectCard(p, { level: 'h2', reveal: index !== 0, eager: index === 0 })
         .replace('<a class="project-card', `<a data-types="${esc(types)}"${visible ? '' : ' hidden'} class="project-card`);
     }).join('');
     $$('.filter-chip', $('#work-filters')).forEach((chip) => {

@@ -14,7 +14,7 @@ Plain HTML, CSS and vanilla JavaScript. No framework, no runtime CDN, no third-p
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Home: hero pitch, “What I do”, Selected work (6 cards), Featured clients (3 live client cards with an embedded 14-brand animated marquee), optional testimonial, shared contact CTA. |
+| `index.html` | Home: hero pitch (fits one desktop screen), the 14-brand "Brands I’ve worked with" animated marquee, Selected work (9 identical cards: 3 live clients + 6 selected projects), optional testimonial, shared contact CTA. |
 | `work.html` | Full catalogue of the 10 core case studies with filter chips (All / Strategy / Ads / Reels / Copy & Scripts), the 14-brand "More brands" strip and the 5 Canva strategy decks. |
 | `skills.html` | Skills & Experience: story, skill groups & tools, credentials, languages, Learning Next. |
 | `case-study.html` | One shared project template for **every** project: `case-study.html?p=<slug>`. Legacy `?project=sakan|behappy|perdetex|scripts` aliases still resolve. |
@@ -28,7 +28,7 @@ All pages share the same header (Home · Work · Skills · Contact + CV + langua
 
 - **One data file:** `data/portfolio.json` holds every project, skill, deck, credential and site/contact detail in both languages.
 - **One runtime:** `assets/js/site.js` (UI strings, language/RTL, shared header/footer/bar, Lucide icon map, all page renderers, filtering, lightbox, copy buttons, reveal motion).
-- **Design system:** `assets/css/v2.css` (navy / off-white / burnt-orange, Plus Jakarta Sans + Inter + Alexandria, 4/8pt spacing tokens, fluid rem type scale, one aspect ratio per card class, CSS-only motion). Icons are [Lucide](https://lucide.dev) (ISC); brand glyphs follow Simple Icons (CC0).
+- **Design system:** `assets/css/v2.css` (navy / off-white / burnt-orange, Plus Jakarta Sans + Inter + Alexandria, 4/8pt spacing tokens, fluid rem type scale, one aspect ratio per card class, height-aware hero sizing so it fits one viewport, CSS-only motion). Icons are [Lucide](https://lucide.dev) (ISC); brand glyphs follow Simple Icons (CC0).
 - **Legacy only on the strategy page:** `assets/js/i18n.js` translates the long-form Sakan copy, and `assets/css/tailwind.css` powers the strategy layout. New pages do not load either.
 - **Self-hosted fonts and WebP imagery** — no external requests.
 - **SEO:** unique title/meta per page and per dynamic case study, Open Graph/Twitter cards, canonical, `Person` JSON-LD on Home, favicons, theme-color, `sitemap.xml`, `robots.txt`.
@@ -130,7 +130,7 @@ Then open `http://localhost:8123`. A local server is needed because the pages fe
 
 Notes:
 
-- `tier`: `"client"` cards appear under **Featured clients** on Home (with a Live client badge, summary and text CTA); `"work"` with `"featured": true` appear in **Selected work** (Home shows the first 6, standard cards with a tag, title and arrow button); `"brand"` entries stay in the brand marquee and get a friendly "not found" page if someone guesses their case-study URL. All `"client"` and `"work"` entries appear on `work.html`.
+- `tier`: `"client"` entries are the 3 live clients and lead the Home **Selected work** grid; `"work"` with `"featured": true` fill the next 6 Home cards; both use the same card (tag, title, orange arrow button). `"brand"` entries stay in the brand marquee and get a friendly "not found" page if someone guesses their case-study URL. All `"client"` and `"work"` entries appear on `work.html`.
 - `types`: any of `strategy`, `ads`, `reels`, `copy`. These power the Work filters.
 - `results`: optional list of `{ "value": "…", "label": { "en": "…", "ar": "…" }, "period": "…" }`. When present they show as a results bar at the top of the case study and a metric chip on cards. Leave `[]` until real numbers exist.
 - `testimonial`: optional `{ "quote": …, "name": …, "role": … }`. Home shows the first real testimonial; hide by leaving `null`.
