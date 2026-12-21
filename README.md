@@ -14,7 +14,7 @@ Plain HTML, CSS and vanilla JavaScript. No framework, no runtime CDN, no third-p
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Home: hero pitch (fits one desktop screen), the 14-brand "Brands I’ve worked with" animated marquee, Selected work (9 identical cards: 3 live clients + 6 selected projects), optional testimonial, shared contact CTA. |
+| `index.html` | Home: hero pitch (fits one desktop screen), the 14-brand animated marquee (no visible heading, labelled for assistive tech), Selected work (9 identical cards: 3 live clients + 6 selected projects), optional testimonial, shared contact CTA. |
 | `work.html` | Full catalogue of the 10 core case studies with filter chips (All / Strategy / Ads / Reels / Copy & Scripts), the 14-brand "More brands" strip and the 5 Canva strategy decks. |
 | `skills.html` | Skills & Experience: story, skill groups & tools, credentials, languages, Learning Next. |
 | `case-study.html` | One shared project template for **every** project: `case-study.html?p=<slug>`. Legacy `?project=sakan|behappy|perdetex|scripts` aliases still resolve. |

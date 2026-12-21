@@ -321,13 +321,13 @@
       </a>`;
   }
 
-  function brandMarquee(projects, titleKey, extraClass = '') {
+  function brandMarquee(projects, titleKey, extraClass = '', showTitle = true) {
     const seen = new Set();
     const logos = projects.filter((p) => p.logo && !seen.has(p.logo) && seen.add(p.logo));
     const items = logos.map((p) => `<div class="brand-logo"><img src="${esc(p.logo)}" alt="" loading="lazy" decoding="async" width="40" height="40"><span>${esc(loc(p.name))}</span></div>`).join('');
     return `
       <div class="brand-strip${extraClass ? ' ' + extraClass : ''}" role="group" aria-label="${esc(t(titleKey))}">
-        <div class="container"><p class="brand-strip-title">${esc(t(titleKey))}</p></div>
+        ${showTitle ? `<div class="container"><p class="brand-strip-title">${esc(t(titleKey))}</p></div>` : ''}
         <div class="marquee">
           <div class="marquee-track">${items}<div aria-hidden="true" style="display:contents">${items}</div></div>
         </div>
@@ -342,7 +342,7 @@
     const workEl = $('#selected-work');
     if (workEl) workEl.innerHTML = [...clients, ...works].map((p) => projectCard(p)).join('');
     const brandSlot = $('#home-brands');
-    if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'brandsTitle', 'brand-strip--home');
+    if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'brandsTitle', 'brand-strip--home', false);
 
     const testimonial = d.projects.map((p) => p.testimonial).find(Boolean);
     const testSlot = $('#home-testimonial');

@@ -221,7 +221,7 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--f
 
 /* ---------- Brand marquee (right under the home hero, and on Work) ---------- */
 .brand-strip { padding-block: var(--section-y-tight); overflow: hidden; }
-.brand-strip--home { padding-block: var(--sp-6) var(--sp-7); background: var(--surface-alt); border-block: 1px solid var(--line); }
+.brand-strip--home { padding-block: var(--sp-6); background: var(--surface-alt); border-block: 1px solid var(--line); }
 .brand-strip-title { text-align: center; font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: var(--sp-4); }
 [dir="rtl"] .brand-strip-title { letter-spacing: 0; text-transform: none; font-size: var(--fs-sm); }
 .marquee { position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
@@ -463,7 +463,7 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--f
   .project-grid { grid-template-columns: 1fr; gap: 24px; }
   .project-card:hover { transform: none; }
   .section-head { margin-bottom: 20px; }
-  .brand-strip--home { padding-block: 24px 28px; }
+  .brand-strip--home { padding-block: 24px; }
   .deck-list { grid-template-columns: 1fr; }
   .skill-groups { grid-template-columns: 1fr; gap: 32px; }
   .cred-grid { grid-template-columns: 1fr; gap: 32px; }
