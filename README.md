@@ -15,7 +15,7 @@ Plain HTML, CSS and vanilla JavaScript. No framework, no runtime CDN, no third-p
 | File | What it is |
 | --- | --- |
 | `index.html` | Home: hero pitch, computed proof strip, brand strip, 3 live clients, “What I do”, selected work, optional testimonial, shared contact CTA. |
-| `work.html` | Full catalogue of all 14 brands with filter chips (All / Strategy / Ads / Reels / Copy & Scripts), “More brands” strip and the 5 Canva strategy decks. |
+| `work.html` | Full catalogue of the 10 core case studies with filter chips (All / Strategy / Ads / Reels / Copy & Scripts), the 14-brand "More brands" strip and the 5 Canva strategy decks. |
 | `skills.html` | Skills & Experience: story, skill groups & tools, credentials, languages, Learning Next. |
 | `case-study.html` | One shared project template for **every** project: `case-study.html?p=<slug>`. Legacy `?project=sakan|behappy|perdetex|scripts` aliases still resolve. |
 | `sakan-strategy.html` | Full written real-estate strategy for Sakan Al-Mehan Al-Tebya (long-form document; uses the same header, footer and language toggle). |
@@ -130,7 +130,7 @@ Then open `http://localhost:8123`. A local server is needed because the pages fe
 
 Notes:
 
-- `tier`: `"client"` cards appear under **Client work** on Home; `"work"` with `"featured": true` appear in **Selected work** (Home shows the first 6). All projects appear on `work.html`.
+- `tier`: `"client"` cards appear under **Client work** on Home; `"work"` with `"featured": true` appear in **Selected work** (Home shows the first 6); `"brand"` entries stay in the brand strip/proof count only and get a friendly "not found" page if someone guesses their case-study URL. All `"client"` and `"work"` entries appear on `work.html`.
 - `types`: any of `strategy`, `ads`, `reels`, `copy`. These power the Work filters.
 - `results`: optional list of `{ "value": "…", "label": { "en": "…", "ar": "…" }, "period": "…" }`. When present they show as a results bar at the top of the case study, a metric chip on cards, and in the Home proof strip (first 2). Leave `[]` until real numbers exist.
 - `testimonial`: optional `{ "quote": …, "name": …, "role": … }`. Home shows the first real testimonial; hide by leaving `null`.

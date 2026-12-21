@@ -108,6 +108,7 @@
     prevImage: { en: 'Previous image', ar: 'الصورة السابقة' },
     nextImage: { en: 'Next image', ar: 'الصورة التالية' },
     notFound: { en: 'Project not found', ar: 'المشروع غير موجود' },
+    notFoundBody: { en: 'This brand is part of the wider logo portfolio and doesn’t have a full case study yet. Browse the available work instead.', ar: 'البراند ده جزء من معرض اللوجوهات وما لوش دراسة حالة كاملة لسه. استعرض الأعمال المتاحة بدلًا من كده.' },
 
     footerContact: { en: 'Contact', ar: 'تواصل' },
     emailMe: { en: 'Email me', ar: 'راسلني' },
@@ -421,12 +422,13 @@
     if (!grid) return;
     const valid = ['all', 'strategy', 'ads', 'reels', 'copy'];
     if (!valid.includes(state.filter)) state.filter = 'all';
+    const catalogue = d.projects.filter((p) => p.tier !== 'brand');
     const groups = {
-      all: d.projects,
-      strategy: d.projects.filter((p) => p.types.includes('strategy')),
-      ads: d.projects.filter((p) => p.types.includes('ads')),
-      reels: d.projects.filter((p) => p.types.includes('reels')),
-      copy: d.projects.filter((p) => p.types.includes('copy')),
+      all: catalogue,
+      strategy: catalogue.filter((p) => p.types.includes('strategy')),
+      ads: catalogue.filter((p) => p.types.includes('ads')),
+      reels: catalogue.filter((p) => p.types.includes('reels')),
+      copy: catalogue.filter((p) => p.types.includes('copy')),
     };
     grid.innerHTML = groups.all.map((p, index) => {
       const types = p.types.length ? p.types.join(' ') : 'other';
@@ -535,6 +537,27 @@
     if (canon) canon.href = caseUrl;
     setMeta('meta[property="og:url"]', caseUrl);
     setMeta('meta[property="og:image:alt"]', `${title} — ${loc(p.industry)}`);
+
+    if (p.tier === 'brand') {
+      const nfTitle = `${t('notFound')} — ${loc(d.site.name)}`;
+      const nfDesc = t('notFoundBody');
+      document.title = nfTitle;
+      setMeta('meta[name="description"]', nfDesc);
+      setMeta('meta[property="og:title"]', nfTitle);
+      setMeta('meta[property="og:description"]', nfDesc);
+      setMeta('meta[name="twitter:title"]', nfTitle);
+      setMeta('meta[name="twitter:description"]', nfDesc);
+      if (canon) canon.href = `${d.site.siteUrl}work.html`;
+      root.innerHTML = `
+        <a class="back-link" href="work.html">${ICON.arrow}<span>${esc(t('allWork'))}</span></a>
+        <section class="cs-notfound">
+          <p class="cs-cat">${esc(title)}</p>
+          <h1 class="cs-title">${esc(t('notFound'))}</h1>
+          <p class="cs-overview">${esc(nfDesc)}</p>
+          <a class="btn btn-primary" href="work.html">${esc(t('viewAllWork'))} ${ICON.arrow}</a>
+        </section>`;
+      return;
+    }
 
     const reels = (p.media && p.media.reels) || [];
     const images = (p.media && p.media.images) || [];
