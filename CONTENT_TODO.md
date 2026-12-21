@@ -11,7 +11,7 @@ Ordered by expected impact on a hiring decision.
 
 ## 1. Real client results (highest impact)
 
-The proof strip currently counts only things we can verify from the work itself (14 brands, 3 live clients, 4 ad platforms, 8 reels). There are **no outcome numbers** anywhere in the repo.
+The site renders counts only for things present in the repo (via Work and the brand marquee). There are **no outcome numbers** anywhere in the repo.
 
 For each of the three live clients, add real numbers with a timeframe:
 
@@ -21,7 +21,7 @@ For each of the three live clients, add real numbers with a timeframe:
 
 Where they will appear once added:
 
-- `results` on the project in `data/portfolio.json` → results bar at the top of the case study, metric chip on the client card, and the proof strip when the first result is added.
+- `results` on the project in `data/portfolio.json` → results bar at the top of the case study and a metric chip on the project card.
 - Example of real structured data: `"results": [{ "value": "150", "label": { "en": "qualified leads", "ar": "عميل محتمل مؤهل" }, "period": "4 weeks" }]`.
 
 ## 2. Proof screenshots from Ads Manager / Insights

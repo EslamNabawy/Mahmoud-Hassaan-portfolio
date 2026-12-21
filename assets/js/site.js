@@ -42,15 +42,10 @@
     viewCase: { en: 'View case study', ar: 'اعرض دراسة الحالة' },
     viewAllWork: { en: 'View all work', ar: 'شاهد كل الأعمال' },
 
-    proofBrands: { en: 'Brands in the portfolio', ar: 'براند في ملف الأعمال' },
-    proofClients: { en: 'Live clients', ar: 'عملاء حقيقيون' },
-    proofPlatforms: { en: 'Ad platforms in use', ar: 'منصات إعلانية' },
-    proofReels: { en: 'Reels produced', ar: 'ريلز منتجة' },
-    proofResults: { en: 'Results', ar: 'النتائج' },
-
     brandsTitle: { en: 'Brands I’ve worked with', ar: 'براندات عملت معها' },
-    clientsTitle: { en: 'Client work', ar: 'أعمال العملاء' },
+    clientsTitle: { en: 'Featured clients', ar: 'أبرز العملاء' },
     clientsLede: { en: 'Three live client engagements, from the first strategy slide to the finished ad.', ar: 'ثلاث تجارب مع عملاء حقيقيين، من أول شريحة استراتيجية إلى الإعلان الجاهز.' },
+    liveClient: { en: 'Live client', ar: 'عميل حالي' },
     whatTitle: { en: 'What I do', ar: 'اللي بعمله' },
     whatLede: { en: 'Strategy, creative and paid media under one roof — so the idea, the copy and the ad work as one system.', ar: 'استراتيجية وكرييتف وإعلانات مدفوعة في مكان واحد — عشان الفكرة والكوبي والإعلان يشتغلوا كنظام واحد.' },
     pillar1Title: { en: 'Strategy & research', ar: 'الاستراتيجية والبحث' },
@@ -144,21 +139,23 @@
     .replace(/&lt;bdi&gt;/gi, '<bdi>').replace(/&lt;\/bdi&gt;/gi, '</bdi>')
     .replace(/&lt;br\s*\/?&gt;/gi, '<br>');
 
+  /* Icons: Lucide (https://lucide.dev, ISC) — 24px grid, 2px round stroke.
+     Brand glyphs (WhatsApp, LinkedIn) follow Simple Icons (CC0). */
   const ICON = {
-    arrow: '<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>',
-    back: '<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>',
-    external: '<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>',
-    expand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h5v5"/><path d="M9 20H4v-5"/><path d="m20 4-7 7"/><path d="m4 20 7-7"/></svg>',
-    mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
-    phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1Z"/></svg>',
-    wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-.14.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35Z"/><path d="M20.52 3.45A11.95 11.95 0 0 0 12.05 0C5.46 0 .1 5.33.1 11.9c0 2.09.55 4.14 1.6 5.94L0 24l6.33-1.65a12 12 0 0 0 5.71 1.45h.01c6.58 0 11.94-5.33 11.95-11.9 0-3.18-1.24-6.17-3.5-8.42ZM12.05 21.78a9.9 9.9 0 0 1-5.03-1.37l-.36-.21-3.75.98 1-3.65-.23-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.46-9.88 9.94-9.88 2.65 0 5.14 1.03 7.01 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.45 9.87-9.96 9.87Z"/></svg>',
-    linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9h4v12H3V9Zm6.5 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21h-4V9Z"/></svg>',
-    copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
-    download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>',
-    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    arrow: '<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+    back: '<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+    external: '<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
+    expand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="M9 21H3v-6"/><path d="m3 21 7-7"/></svg>',
+    mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>',
+    phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>',
+    copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>',
+    download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
     chevronL: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
     chevronR: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
-    menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>',
   };
 
   /* ------------------------- language ------------------------- */
@@ -324,86 +321,55 @@
     const heading = opts.level === 'h2' ? 'h2' : 'h3';
     const reveal = opts.reveal === false ? '' : ' reveal';
     const loading = opts.eager ? 'loading="eager" fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
+    // Two-tone card: standard = tag + title row with arrow button; featured client = tag + title + summary + live badge + CTA.
+    const body = featured
+      ? `<span class="card-tag">${esc(tag)}</span>
+          <${heading} class="card-title">${esc(title)}</${heading}>
+          <p class="card-summary">${esc(summary)}</p>
+          <div class="card-foot">
+            <span class="card-badge">${esc(t('liveClient'))}</span>
+            <span class="card-cta">${esc(t('viewCase'))} ${ICON.arrow}</span>
+          </div>`
+      : `<span class="card-tag">${esc(tag)}</span>
+          <div class="card-head">
+            <${heading} class="card-title">${esc(title)}</${heading}>
+            <span class="card-go" aria-hidden="true">${ICON.arrow}</span>
+          </div>`;
     return `
-      <a class="project-card${reveal}${isLogo ? ' project-card--logo' : ''}" href="case-study.html?p=${encodeURIComponent(p.slug)}">
+      <a class="project-card${featured ? ' project-card--featured' : ''}${reveal}${isLogo ? ' project-card--logo' : ''}" href="case-study.html?p=${encodeURIComponent(p.slug)}">
         <div class="card-media">
           ${metric}
           <img src="${esc(p.cover)}" alt="${esc(title)}" width="800" height="600" ${loading}>
         </div>
-        <div class="card-body">
-          <span class="card-tag">${esc(tag)}</span>
-          <${heading} class="card-title">${esc(title)}</${heading}>
-          <p class="card-summary">${esc(summary)}</p>
-          <span class="card-cta">${esc(t('viewCase'))} ${ICON.arrow}</span>
-        </div>
+        <div class="card-body">${body}</div>
       </a>`;
   }
 
-  function brandMarquee(projects, titleKey) {
+  function brandMarquee(projects, titleKey, embedded = false) {
     const seen = new Set();
     const logos = projects.filter((p) => p.logo && !seen.has(p.logo) && seen.add(p.logo));
     const items = logos.map((p) => `<div class="brand-logo"><img src="${esc(p.logo)}" alt="" loading="lazy" decoding="async" width="40" height="40"><span>${esc(loc(p.name))}</span></div>`).join('');
+    const title = `<p class="brand-strip-title">${esc(t(titleKey))}</p>`;
     return `
-      <section class="brand-strip" aria-label="${esc(t(titleKey))}">
-        <div class="container"><p class="brand-strip-title">${esc(t(titleKey))}</p></div>
+      <div class="brand-strip${embedded ? ' brand-strip--inline' : ''}" role="group" aria-label="${esc(t(titleKey))}">
+        ${embedded ? title : `<div class="container">${title}</div>`}
         <div class="marquee">
           <div class="marquee-track">${items}<div aria-hidden="true" style="display:contents">${items}</div></div>
         </div>
-      </section>`;
+      </div>`;
   }
 
   /* ------------------------- pages ------------------------- */
-  function computeProof(d) {
-    const projects = d.projects || [];
-    const groups = (d.skills && d.skills.groups) || [];
-    const paid = groups.find((g) => g.id === 'paid');
-    const platforms = ((paid && paid.items) || []).filter((item) => /\bAds\b/i.test((item && item.en) || '')).length;
-    return {
-      brands: projects.length,
-      clients: projects.filter((p) => p.tier === 'client').length,
-      platforms,
-      reels: projects.reduce((n, p) => n + (((p.media && p.media.reels) || []).length), 0),
-      works: projects.filter((p) => p.tier === 'work').length,
-      decks: ((d.skills && d.skills.decks) || []).length,
-      // Only real numbers supplied in data. Empty today -> the block is hidden.
-      results: projects.reduce((list, p) => list.concat((p.results || []).map((r) => ({ ...r, project: p.slug }))), []),
-    };
-  }
-
   function renderHome() {
     const d = state.data;
-    const c = computeProof(d);
-    const proof = [
-      [c.brands, t('proofBrands')], [c.clients, t('proofClients')],
-      [c.platforms, t('proofPlatforms')], [c.reels, t('proofReels')],
-    ];
-    const proofEl = $('#proof-grid');
-    if (proofEl) {
-      proofEl.innerHTML = proof.map(([value, label]) => `
-        <div class="proof-item reveal">
-          <span class="proof-value" data-count="${value}">${value}</span>
-          <span class="proof-label">${esc(label)}</span>
-        </div>`).join('');
-    }
-    const proofResults = $('#proof-results');
-    if (proofResults) {
-      const results = (c.results || []).slice(0, 2);
-      proofResults.hidden = !results.length;
-      proofResults.innerHTML = results.length ? results.map((r) => `
-        <div class="proof-item">
-          <span class="proof-value">${esc(r.value || '')}</span>
-          <span class="proof-label">${esc([loc(r.label), loc(r.period), loc(r.source)].filter(Boolean).join(' · '))}</span>
-        </div>`).join('') : '';
-    }
-    const brandSlot = $('#home-brands');
-    if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'brandsTitle');
-
     const clients = d.projects.filter((p) => p.tier === 'client').slice(0, 3);
     const clientsEl = $('#featured-clients');
     if (clientsEl) clientsEl.innerHTML = clients.map((p) => projectCard(p, true)).join('');
     const works = d.projects.filter((p) => p.tier === 'work' && p.featured).slice(0, 6);
     const workEl = $('#selected-work');
     if (workEl) workEl.innerHTML = works.map((p) => projectCard(p, false)).join('');
+    const brandSlot = $('#home-brands');
+    if (brandSlot) brandSlot.innerHTML = brandMarquee(d.projects, 'brandsTitle', true);
 
     const testimonial = d.projects.map((p) => p.testimonial).find(Boolean);
     const testSlot = $('#home-testimonial');
