@@ -10,15 +10,15 @@
   const UI = {
     brandName: { en: 'Mahmoud Hassaan', ar: 'محمود حسان' },
     brandRole: { en: 'Digital Marketing', ar: 'تسويق رقمي' },
-    availability: { en: 'Available for full-time roles in Cairo', ar: 'متاح لفرص عمل بدوام كامل في القاهرة' },
-    heroName: { en: 'Mahmoud Ahmed Hassaan', ar: 'محمود أحمد حسان' },
-    heroRole: { en: 'Digital Marketing Specialist · Content Creator · Media Buyer', ar: 'أخصائي تسويق رقمي · صانع محتوى · ميديا باير' },
-    heroH1: { en: 'I turn attention into customers with paid ads.', ar: 'بحوّل الانتباه لعملاء بإعلانات مدفوعة.' },
-    heroSub: { en: 'I write the ads, create the content and run the campaigns — for clinics, real estate, F&B and retail in Egypt.', ar: 'بكتب الإعلان، وبعمل المحتوى، وبدير الحملات — لعيادات وعقارات ومطاعم وتجزئة في مصر.' },
-    photoBadge: { en: 'Ain Shams, Cairo · Open to work', ar: 'عين شمس، القاهرة · متاح للعمل' },
+    availability: { en: 'Open to Full-Time On-Site in Cairo', ar: 'متاح لعمل مكتبي بدوام كامل في القاهرة' },
+    heroName: { en: 'Mahmoud Hassaan', ar: 'محمود حسان' },
+    heroRole: { en: 'Junior Social Media Specialist & Content Creator', ar: 'أخصائي سوشيال ميديا وصانع محتوى' },
+    heroH1: { en: 'Content, strategy, and reels built to convert.', ar: 'خطط محتوى وتصاميم وريلز تجيب عملاء.' },
+    heroSub: { en: 'Social strategies, ad copy, design, and short-form video for real estate, clinics, and home textiles in Egypt.', ar: 'إستراتيجيات سوشيال ميديا، كتابة إعلانات، وتصميم ومونتاج للعقارات، العيادات، والمفروشات في مصر.' },
+    photoBadge: { en: 'Ain Shams, Cairo', ar: 'عين شمس، القاهرة' },
     heroAlt: { en: 'Portrait of Mahmoud Ahmed Hassaan', ar: 'صورة محمود أحمد حسان' },
-    homeMetaTitle: { en: 'Mahmoud Ahmed Hassaan — Digital Marketing Specialist & Media Buyer', ar: 'محمود أحمد حسان — أخصائي تسويق رقمي وميديا باير' },
-    homeMetaDesc: { en: 'Cairo-based media buyer who also writes the copy and cuts the reels. Strategy, ad creative and paid media for clinics, real estate, F&B and retail.', ar: 'ميديا باير في القاهرة يكتب الكوبي ويقطع الريلز. استراتيجية وتصميم إعلانات وإعلانات مدفوعة للعيادات والعقارات والمطاعم والتجزئة.' },
+    homeMetaTitle: { en: 'Mahmoud Hassaan — Junior Social Media Specialist & Content Creator', ar: 'محمود حسان — أخصائي سوشيال ميديا وصانع محتوى' },
+    homeMetaDesc: { en: 'Content, strategy, and reels built to convert. Social strategies, ad copy, design, and short-form video for real estate, clinics, and home textiles in Egypt.', ar: 'خطط محتوى وتصاميم وريلز تجيب عملاء. إستراتيجيات سوشيال ميديا، كتابة إعلانات، وتصميم ومونتاج للعقارات، العيادات، والمفروشات في مصر.' },
     workMetaTitle: { en: 'Work — Mahmoud Ahmed Hassaan', ar: 'الأعمال — محمود أحمد حسان' },
     workMetaDesc: { en: 'Catalogue of strategy, ad creative, reels and funnel copy projects by Mahmoud Ahmed Hassaan.', ar: 'كتالوج مشاريع الاستراتيجية وتصميم الإعلانات والريلز وكوبي مسار التحويل لمحمود أحمد حسان.' },
     skillsMetaTitle: { en: 'Skills & Experience — Mahmoud Ahmed Hassaan', ar: 'المهارات والخبرة — محمود أحمد حسان' },
@@ -29,7 +29,7 @@
     navHome: { en: 'Home', ar: 'الرئيسية' },
     cv: { en: 'CV', ar: 'السيرة' },
     downloadCv: { en: 'Download CV', ar: 'تحميل السيرة' },
-    hireMe: { en: 'Hire me', ar: 'اعمل معي' },
+    hireMe: { en: 'Work With Me', ar: 'اعمل معي' },
     skip: { en: 'Skip to content', ar: 'تخطَّ إلى المحتوى' },
     openMenu: { en: 'Open menu', ar: 'فتح القائمة' },
     closeMenu: { en: 'Close menu', ar: 'إغلاق القائمة' },
@@ -37,7 +37,7 @@
     mobileNav: { en: 'Mobile navigation', ar: 'تنقل الجوال' },
     switchLang: { en: 'Switch to Arabic', ar: 'Switch to English' },
 
-    seeWork: { en: 'See my work', ar: 'شاهد أعمالي' },
+    seeWork: { en: 'View Work', ar: 'شاهد أعمالي' },
     linkedin: { en: 'LinkedIn', ar: 'LinkedIn' },
     viewAllWork: { en: 'View all work', ar: 'شاهد كل الأعمال' },
 
@@ -61,7 +61,7 @@
     openDeck: { en: 'Open deck', ar: 'افتح العرض' },
 
     skillsTitle: { en: 'Skills & Experience', ar: 'المهارات والخبرة' },
-    skillsLede: { en: 'A media buyer who can also build the creative — the full strategy-to-execution toolkit.', ar: 'ميديا باير يقدر يبني الكرييتف كمان — عدة العمل الكاملة من الاستراتيجية للتنفيذ.' },
+    skillsLede: { en: 'A social media specialist who can also build the creative — the full strategy-to-execution toolkit.', ar: 'أخصائي سوشيال ميديا يقدر يبني الكرييتف كمان — عدة العمل الكاملة من الاستراتيجية للتنفيذ.' },
     skillsToolsTitle: { en: 'Skills & tools', ar: 'المهارات والأدوات' },
     skillsToolsLede: { en: 'Capabilities, ad platforms and the stack I use to ship the work.', ar: 'القدرات ومنصات الإعلان والأدوات اللي أشتغل بيها.' },
     credentialsTitle: { en: 'Education & credentials', ar: 'التعليم والدبلومات' },
@@ -171,10 +171,10 @@
     try { localStorage.setItem('mh-lang', lang); } catch (e) {}
     $$('[data-lang-toggle]').forEach((btn) => {
       const isAr = lang === 'ar';
-      btn.textContent = isAr ? 'EN' : 'ع';
+      btn.textContent = isAr ? 'EN' : 'AR';
       btn.setAttribute('aria-label', isAr ? UI.switchLang.ar : UI.switchLang.en);
       btn.setAttribute('aria-pressed', String(isAr));
-      btn.setAttribute('lang', isAr ? 'en' : 'ar');
+      btn.setAttribute('lang', 'en');
     });
   }
 

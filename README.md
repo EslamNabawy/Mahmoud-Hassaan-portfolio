@@ -1,6 +1,6 @@
 # Mahmoud Hassaan — Portfolio v2
 
-A fast, bilingual (EN / AR, RTL-aware) portfolio for **Mahmoud Ahmed Hassaan** — Digital Marketing Specialist, Content Creator & Media Buyer, Cairo.
+A fast, bilingual (EN / AR, RTL-aware) portfolio for **Mahmoud Hassaan** — Junior Social Media Specialist & Content Creator, Cairo.
 
 The site has one job: make a hiring manager or business owner think *“I need to talk to this guy”* within 10 seconds — and make it effortless to get in touch.
 
@@ -20,7 +20,7 @@ Plain HTML, CSS and vanilla JavaScript. No framework, no runtime CDN, no third-p
 | `case-study.html` | One shared project template for **every** project: `case-study.html?p=<slug>`. Legacy `?project=sakan|behappy|perdetex|scripts` aliases still resolve. |
 | `sakan-strategy.html` | Full written real-estate strategy for Sakan Al-Mehan Al-Tebya (long-form document; uses the same header, footer and language toggle). |
 
-All pages share the same header (Home · Work · Skills · Contact + CV + language toggle + Hire me), dark contact footer (`#contact`) and, on phones, a sticky WhatsApp / Call action bar. Language is remembered in `localStorage` (`mh-lang`) and `?lang=ar|en` still works on deep links.
+All pages share the same header (Home · Work · Skills · Contact + CV + language toggle + Work With Me), dark contact footer (`#contact`) and, on phones, a sticky WhatsApp / Call action bar. Language is remembered in `localStorage` (`mh-lang`) and `?lang=ar|en` still works on deep links.
 
 ---
 
