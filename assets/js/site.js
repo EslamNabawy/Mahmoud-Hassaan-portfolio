@@ -22,7 +22,7 @@
     workMetaTitle: { en: 'Work — Mahmoud Ahmed Hassaan', ar: 'الأعمال — محمود أحمد حسان' },
     workMetaDesc: { en: 'Catalogue of strategy, ad creative, reels and funnel copy projects by Mahmoud Ahmed Hassaan.', ar: 'كتالوج مشاريع الاستراتيجية وتصميم الإعلانات والريلز وكوبي مسار التحويل لمحمود أحمد حسان.' },
     skillsMetaTitle: { en: 'Skills & Experience — Mahmoud Ahmed Hassaan', ar: 'المهارات والخبرة — محمود أحمد حسان' },
-    skillsMetaDesc: { en: 'Strategy, content & copy, paid media, tools, credentials and learning next.', ar: 'الاستراتيجية والمحتوى والكوبي والإعلانات المدفوعة والأدوات والدبلومات.' },
+    skillsMetaDesc: { en: 'Social plans, ad copy, and reels from brief to delivery — skills, tools, education and languages.', ar: 'خطط سوشيال وإعلانات وريلز من أول فكرة للتسليم — المهارات والأدوات والتعليم واللغات.' },
     navWork: { en: 'Work', ar: 'الأعمال' },
     navSkills: { en: 'Skills', ar: 'المهارات' },
     navContact: { en: 'Contact', ar: 'تواصل' },
@@ -61,13 +61,13 @@
     openDeck: { en: 'Open deck', ar: 'افتح العرض' },
 
     skillsTitle: { en: 'Skills & Experience', ar: 'المهارات والخبرة' },
-    skillsLede: { en: 'A social media specialist who can also build the creative — the full strategy-to-execution toolkit.', ar: 'أخصائي سوشيال ميديا يقدر يبني الكرييتف كمان — عدة العمل الكاملة من الاستراتيجية للتنفيذ.' },
-    skillsToolsTitle: { en: 'Skills & tools', ar: 'المهارات والأدوات' },
+    skillsLede: { en: 'Social plans, ad copy, and reels from brief to delivery.', ar: 'خطط سوشيال، إعلانات، وريلز من أول فكرة للتسليم.' },
+    skillsToolsTitle: { en: 'Skills & Tools', ar: 'المهارات والأدوات' },
     skillsToolsLede: { en: 'Capabilities, ad platforms and the stack I use to ship the work.', ar: 'القدرات ومنصات الإعلان والأدوات اللي أشتغل بيها.' },
-    credentialsTitle: { en: 'Education & credentials', ar: 'التعليم والدبلومات' },
+    credentialsTitle: { en: 'Education', ar: 'التعليم' },
     languagesTitle: { en: 'Languages', ar: 'اللغات' },
-    learningTitle: { en: 'Learning next', ar: 'المهارات القادمة' },
-    learningLede: { en: 'Upcoming focus areas I’m actively building.', ar: 'مجالات التركيز القادمة التي أطورها حاليًا.' },
+    learningTitle: { en: 'Next Up', ar: 'التالي' },
+    learningLede: { en: 'Currently Learning', ar: 'قيد التعلّم حاليًا' },
 
     allWork: { en: 'All work', ar: 'كل الأعمال' },
     caseStudy: { en: 'Case study', ar: 'دراسة حالة' },
@@ -240,12 +240,15 @@
     const footer = $('#contact');
     const site = state.data.site;
     if (!footer) return;
+    const footerCopy = (document.body.dataset.page === 'skills' && state.data.skills && state.data.skills.footer)
+      ? state.data.skills.footer
+      : site.footer;
     footer.innerHTML = `
       <div class="container">
         <div class="footer-cta">
           <div>
-            <h2>${esc(loc(site.footer.title))}</h2>
-            <p>${esc(loc(site.footer.sub))}</p>
+            <h2>${esc(loc(footerCopy.title))}</h2>
+            <p>${esc(loc(footerCopy.sub))}</p>
             <div class="footer-actions">
               <a class="btn btn-primary" href="mailto:${esc(site.email)}">${ICON.mail}<span>${esc(t('emailMe'))}</span></a>
               <a class="btn btn-outline-light" href="${esc(site.whatsapp)}" target="_blank" rel="noopener noreferrer">${ICON.wa}<span>${esc(t('whatsapp'))}</span></a>
@@ -422,7 +425,7 @@
   function renderSkills() {
     const d = state.data;
     const story = $('#skills-story');
-    if (story) story.textContent = loc(d.site.story);
+    if (story) story.innerHTML = rich(loc(d.site.story));
     const portrait = $('#skills-portrait');
     if (portrait) { portrait.src = d.site.portraitHero; portrait.alt = loc(d.site.name); }
     const groups = $('#skill-groups');
@@ -430,7 +433,7 @@
       groups.innerHTML = d.skills.groups.map((g) => `
         <article class="skill-group reveal">
           <h3>${esc(loc(g.title))}</h3>
-          <ul>${g.items.map((it) => `<li>${esc(loc(it))}</li>`).join('')}</ul>
+          <ul>${g.items.map((it) => `<li>${rich(loc(it))}</li>`).join('')}</ul>
         </article>`).join('');
     }
     const cred = $('#credentials');
@@ -442,7 +445,7 @@
       langs.innerHTML = d.skills.languages.map((l) => `<li class="lang-item"><span>${esc(loc(l.label))}</span><span>${esc(loc(l.level))}</span></li>`).join('');
     }
     const learning = $('#learning-list');
-    if (learning) learning.innerHTML = d.skills.learning.map((it) => `<li class="reveal">${esc(loc(it))}</li>`).join('');
+    if (learning) learning.innerHTML = d.skills.learning.map((it) => `<li class="reveal">${rich(loc(it))}</li>`).join('');
   }
 
   function renderCase() {

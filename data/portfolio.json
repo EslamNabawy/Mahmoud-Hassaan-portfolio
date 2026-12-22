@@ -52,8 +52,8 @@
       }
     },
     "story": {
-      "en": "I combine marketing strategy, creative content ideation, funnel copywriting, reel production, graphic design and paid media buying to turn attention into measurable sales. My work spans real-estate and medical-clinic strategy, restaurant and café reels, modest-fashion and home-furniture funnels, and promotional ad design.",
-      "ar": "أجمع بين استراتيجية التسويق، وتوليد أفكار المحتوى الإبداعي، وكتابة نصوص مسار التحويل، وإنتاج الريلز، والتصميم الجرافيكي، وشراء الإعلانات المدفوعة (Meta وTikTok وSnapchat وLinkedIn) لتحويل الانتباه إلى مبيعات قابلة للقياس. يمتد عملي بين استراتيجيات العقارات والعيادات الطبية، وريلز المطاعم والكافيهات، ومسارات الأزياء المحتشمة والأثاث المنزلي، وتصميم الإعلانات الترويجية."
+      "en": "I write ads, plan and edit reels, and build content calendars for real estate, clinics, and home textiles. Trained on Meta, TikTok, Snapchat, and LinkedIn ads.",
+      "ar": "بكتب إعلانات، أصور وأمنتج ريلز، وأعمل خطط محتوى لعملاء العقارات والعيادات والمفروشات. متدرب على حملات <bdi>Meta, TikTok, Snapchat, LinkedIn</bdi>."
     },
     "email": "mahmoudhassaan910@gmail.com",
     "phone": "+20 155 602 7091",
@@ -91,81 +91,81 @@
         },
         "items": [
           {
-            "en": "Social Strategy",
-            "ar": "استراتيجية السوشيال ميديا"
+            "en": "Social strategy",
+            "ar": "خطط سوشيال"
           },
           {
-            "en": "7Ps & SWOT",
-            "ar": "7Ps وSWOT"
+            "en": "Competitor checks",
+            "ar": "تحليل منافسين"
           },
           {
-            "en": "Market Research",
-            "ar": "بحوث السوق"
+            "en": "Buyer personas",
+            "ar": "شخصيات عملاء"
           },
           {
-            "en": "Competitor Analysis",
-            "ar": "تحليل المنافسين"
+            "en": "SWOT",
+            "ar": "SWOT"
           },
           {
-            "en": "Buyer Personas",
-            "ar": "شخصيات المشترين"
+            "en": "7Ps",
+            "ar": "7Ps"
           }
         ]
       },
       {
         "id": "content",
         "title": {
-          "en": "Content & Copy",
-          "ar": "المحتوى والكتابة"
+          "en": "Content",
+          "ar": "المحتوى"
         },
         "items": [
           {
-            "en": "Content Pillars",
-            "ar": "محاور المحتوى"
+            "en": "Content pillars",
+            "ar": "أفكار محتوى"
           },
           {
             "en": "Calendars",
-            "ar": "جداول المحتوى"
+            "ar": "جداول محتوى"
           },
           {
-            "en": "Hook / Body / CTA",
-            "ar": "الهوك / المحتوى / CTA"
+            "en": "Ad copy",
+            "ar": "نصوص إعلانية"
           },
           {
-            "en": "Reel Scripts",
-            "ar": "سكريبتات الريلز"
+            "en": "Reel scripts",
+            "ar": "سكريبتات ريلز"
           },
           {
-            "en": "Shot Plans",
-            "ar": "خطط التصوير"
+            "en": "Shooting plans",
+            "ar": "خطط تصوير"
           }
         ]
       },
       {
         "id": "paid",
         "title": {
-          "en": "Paid Media",
-          "ar": "الإعلانات المدفوعة"
+          "en": "Ads (coursework)",
+          "ar": "الإعلانات (تدريب)"
         },
         "items": [
           {
-            "en": "Meta Ads",
-            "ar": "إعلانات Meta"
+            "en": "Meta",
+            "ar": "Meta"
           },
           {
-            "en": "TikTok Ads",
-            "ar": "إعلانات TikTok"
+            "en": "TikTok",
+            "ar": "TikTok"
           },
           {
-            "en": "Snapchat Ads",
-            "ar": "إعلانات Snapchat"
+            "en": "Snapchat",
+            "ar": "Snapchat"
           },
           {
-            "en": "LinkedIn Ads",
-            "ar": "إعلانات LinkedIn"
+            "en": "LinkedIn",
+            "ar": "LinkedIn"
           },
           {
-            "en": "A/B Testing",
+            "en": "A/B testing",
             "ar": "اختبار A/B"
           }
         ]
@@ -204,10 +204,6 @@
           {
             "en": "After Effects",
             "ar": "After Effects"
-          },
-          {
-            "en": "Moho",
-            "ar": "Moho"
           }
         ]
       }
@@ -251,45 +247,41 @@
     ],
     "learning": [
       {
-        "en": "English C1 Proficiency",
-        "ar": "إتقان الإنجليزية C1"
-      },
-      {
-        "en": "Photography & Lighting",
-        "ar": "التصوير والإضاءة"
+        "en": "Filming & lighting",
+        "ar": "تصوير وإضاءة"
       },
       {
         "en": "Advanced Premiere Pro",
-        "ar": "المستوى المتقدم في Premiere Pro"
+        "ar": "Premiere Pro متقدم"
       },
       {
         "en": "Google Ads & SEO",
-        "ar": "Google Ads وSEO"
+        "ar": "<bdi>Google Ads & SEO</bdi>"
       },
       {
-        "en": "AI Automation",
-        "ar": "أتمتة الذكاء الاصطناعي"
+        "en": "AI automation",
+        "ar": "أتمتة بالذكاء الاصطناعي"
       }
     ],
     "credentials": [
       {
         "title": {
-          "en": "Digital Marketing Diploma (Adham Hossam)",
-          "ar": "دبلومة التسويق الرقمي (أدهم حسام)"
+          "en": "B.S.W. Helwan University",
+          "ar": "بكالوريوس خدمة اجتماعية (حلوان)"
         },
         "year": "2024"
       },
       {
         "title": {
-          "en": "B.A. Social Work — Helwan University",
-          "ar": "بكالوريوس الخدمة الاجتماعية — جامعة حلوان"
+          "en": "Digital Marketing Diploma",
+          "ar": "دبلومة تسويق رقمي (أدهم حسام)"
         },
         "year": "2024"
       },
       {
         "title": {
-          "en": "Graphic Design & Motion Diploma",
-          "ar": "دبلومة التصميم الجرافيكي والموشن"
+          "en": "Graphic & Motion Diploma",
+          "ar": "دبلومة جرافيك وموشن"
         },
         "year": "2021"
       }
@@ -302,7 +294,7 @@
         },
         "level": {
           "en": "Native",
-          "ar": "اللغة الأم"
+          "ar": "أساسي"
         }
       },
       {
@@ -311,11 +303,21 @@
           "ar": "الإنجليزية"
         },
         "level": {
-          "en": "Intermediate — C1 in progress",
-          "ar": "متوسط — أستهدف C1"
+          "en": "Intermediate",
+          "ar": "متوسط"
         }
       }
-    ]
+    ],
+    "footer": {
+      "title": {
+        "en": "Need someone to own social and content end to end? Let’s talk.",
+        "ar": "محتاج حد يشيل السوشيال والمحتوى من الأول للآخر؟ كلمني."
+      },
+      "sub": {
+        "en": "Open to full-time in Cairo.",
+        "ar": "متاح لدوام كامل في القاهرة."
+      }
+    }
   },
   "projects": [
     {
