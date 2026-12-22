@@ -282,6 +282,12 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--f
 /* ---------- Skills page ---------- */
 .skills-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(32px, 5vw, 64px); align-items: start; }
 .story-text { font-size: var(--fs-lg); line-height: 1.75; color: var(--ink); max-width: 760px; }
+/* Optical top alignment: pull the first line up by its half-leading so the
+   cap/ascender top sits flush with the top edge of the portrait on desktop. */
+@media (min-width: 1025px) {
+  .story-text { margin-top: -0.46em; }
+  [dir="rtl"] .story-text { margin-top: -0.22em; }
+}
 .story-portrait { border-radius: var(--radius-xl); overflow: hidden; background: var(--surface-alt); aspect-ratio: var(--ratio-portrait); box-shadow: var(--shadow-sm); }
 .story-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
 .skill-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 40px); }
