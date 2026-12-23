@@ -275,7 +275,10 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>${esc(t('copyright'))}</span>
+          <div class="footer-bottom-start">
+            <a class="footer-logo" href="index.html"><img src="assets/images/logo/mh-logo-full-white.svg?v=2" alt="Mahmoud Hassaan" width="215" height="32" loading="lazy" decoding="async"></a>
+            <span>${esc(t('copyright'))}</span>
+          </div>
           <span>${esc(t('basedIn'))}</span>
         </div>
       </div>`;
