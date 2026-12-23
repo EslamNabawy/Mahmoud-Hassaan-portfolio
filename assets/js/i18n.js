@@ -437,7 +437,7 @@
   "8 · Services & Facilities:": "8 · الخدمات والمرافق:",
   "utilities, parking, security, club, commercial, medical, landscapes.": "المرافق، الجراجات، الأمن، النادي، التجاري، الطبي، المساحات الخضراء.",
   "Explore the delivered work": "استعرض الأعمال المُسلَّمة",
-  "See the logo, banner designs, and 4 live Facebook ad campaigns behind this strategy.": "شاهد اللوجو وتصاميم الغلاف و4 حملات إعلانية فعلية على فيسبوك خلف هذه الاستراتيجية.",
+  "See the logo, banner designs, and 4 published Facebook posts behind this strategy.": "شوف اللوجو وتصاميم الأغلفة و4 بوستات منشورة على فيسبوك وراء الاستراتيجية دي.",
   "Open Case Study": "افتح دراسة الحالة",
   "Back to Portfolio": "العودة إلى ملف الأعمال",
   "Download CV (PDF)": "تحميل السيرة (PDF)",

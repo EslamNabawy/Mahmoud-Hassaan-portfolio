@@ -43,12 +43,12 @@
     },
     "hero": {
       "h1": {
-        "en": "Content, strategy, and reels built to convert.",
-        "ar": "خطط محتوى وتصاميم وريلز تجيب عملاء."
+        "en": "I plan the strategy and make the content.",
+        "ar": "بخطط الاستراتيجية، وبعمل المحتوى بنفسي."
       },
       "sub": {
-        "en": "Social strategies, ad copy, design, and short-form video for real estate, clinics, and home textiles in Egypt.",
-        "ar": "إستراتيجيات سوشيال ميديا، كتابة إعلانات، وتصميم ومونتاج للعقارات، العيادات، والمفروشات في مصر."
+        "en": "Arabic copy, designs, scripts and reels for real estate, clinics and home brands.",
+        "ar": "كتابة وتصميم وسكريبتات وريلز للعقارات والعيادات وبراندات البيت."
       }
     },
     "story": {
@@ -225,13 +225,6 @@
       },
       {
         "title": {
-          "en": "Content Strategy & Plan",
-          "ar": "استراتيجية المحتوى وخطة النشر"
-        },
-        "url": "https://canva.link/286l40m7bqh7djr"
-      },
-      {
-        "title": {
           "en": "Theoretical Media Buyer",
           "ar": "الميديا باير: الإطار النظري"
         },
@@ -338,36 +331,36 @@
         "ar": "عقارات للأطباء"
       },
       "headline": {
-        "en": "A full strategy, a new identity and four live Facebook ads for a real-estate brand built for doctors.",
-        "ar": "استراتيجية كاملة وهوية جديدة وأربع حملات إعلانية على فيسبوك لبراند عقاري متخصص لخدمة الأطباء."
+        "en": "A full strategy, 8 content pillars and a 12-post calendar for a real-estate brand built for doctors.",
+        "ar": "استراتيجية كاملة و8 محاور محتوى وجدول 12 بوست لبراند عقاري متخصص لخدمة الأطباء."
       },
       "summary": {
-        "en": "Real estate & medical clinics for doctors · logo, strategy, 4 Facebook ads and 2 reels.",
-        "ar": "عقارات وعيادات طبية للأطباء · لوجو واستراتيجية و4 إعلانات فيسبوك وريلّان."
+        "en": "Real estate & medical clinics for doctors · 5 buyer personas, 8 content pillars, a 12-post calendar, logo, 4 published Facebook posts and 2 reels.",
+        "ar": "عقارات وعيادات طبية للأطباء · 5 شخصيات مشترين، 8 محاور محتوى، جدول 12 بوست، لوجو، 4 بوستات منشورة على فيسبوك وريلّان."
       },
       "overview": {
-        "en": "Egyptian real estate brand specializing in housing and medical clinics exclusively for doctors, with an office inside the Doctors Syndicate. Delivered full social media strategy, logo design (stethoscope + building emblem), social designs, and 4 Facebook Ad campaigns.",
-        "ar": "براند عقاري مصري متخصص في الإسكان والعيادات الطبية للأطباء فقط، وله مكتب داخل نقابة الأطباء. قدّمت له استراتيجية سوشيال ميديا كاملة، وتصميم اللوجو (رمز السماعة والمبنى)، وتصاميم السوشيال ميديا، و4 حملات إعلانية على فيسبوك."
+        "en": "Egyptian real estate brand specializing in housing and medical clinics exclusively for doctors, with an office inside the Doctors Syndicate. Delivered a full social media strategy with 5 buyer personas, 8 content pillars and a 12-post calendar, plus logo design (stethoscope + building emblem), social designs, 4 published Facebook posts and 2 reels.",
+        "ar": "براند عقاري مصري متخصص في الإسكان والعيادات الطبية للأطباء فقط، وله مكتب داخل نقابة الأطباء. قدّمت له استراتيجية سوشيال ميديا كاملة بـ 5 شخصيات مشترين و8 محاور محتوى وجدول 12 بوست، مع تصميم اللوجو (رمز السماعة والمبنى)، وتصاميم السوشيال، و4 بوستات منشورة على فيسبوك، وريلّان."
       },
       "problem": {
         "en": "Doctors are careful, time-poor investors who respond to clear numbers and privacy — not to a loud real-estate sales pitch.",
         "ar": "الأطباء مستثمرون حذرون ووقتهم ضيق، ويستجيبون للأرقام الواضحة والخصوصية — لا لأسلوب البيع العقاري الصاخب."
       },
       "role": {
-        "en": "Social strategy, identity and ad creative",
-        "ar": "استراتيجية السوشيال والهوية وتصميم الإعلانات"
+        "en": "Social strategy, identity and post creative",
+        "ar": "استراتيجية السوشيال والهوية وتصميم البوستات"
       },
       "deliverables": {
-        "en": "Strategy deck, logo, cover banner, social post, 4 Facebook ads, 2 reels",
-        "ar": "عرض استراتيجية، لوجو، غلاف، بوست سوشيال، 4 إعلانات فيسبوك، ريلّان"
+        "en": "Strategy deck, logo, cover banner, social post, 4 published Facebook posts, 2 reels",
+        "ar": "عرض استراتيجية، لوجو، غلاف، بوست سوشيال، 4 بوستات منشورة على فيسبوك، ريلّان"
       },
       "audience": {
         "en": "Doctors and medical professionals in Egypt and the Gulf.",
         "ar": "الأطباء وأصحاب المهن الطبية في مصر والخليج."
       },
       "approach": {
-        "en": "Open on the buyer’s own question, answer it with three criteria, then carry the locations through the ad set.",
-        "ar": "ابدأ بسؤال المشتري نفسه، وأجب عنه بثلاثة معايير، ثم انقل المواقع عبر المجموعة الإعلانية."
+        "en": "Open on the buyer’s own question, answer it with three criteria, then carry the locations through the Facebook posts.",
+        "ar": "ابدأ بسؤال المشتري نفسه، وأجب عنه بثلاثة معايير، ثم انقل المواقع عبر بوستات فيسبوك."
       },
       "results": [],
       "testimonial": null,
@@ -460,48 +453,48 @@
           {
             "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_01_handover_tour.webp",
             "caption": {
-              "en": "Facebook ad: handover tour.",
-              "ar": "إعلان فيسبوك: جولة التسليم."
+              "en": "Published Facebook post: handover tour.",
+              "ar": "بوست منشور على فيسبوك: جولة التسليم."
             },
             "alt": {
-              "en": "Sakan Facebook ad: handover tour of a finished building",
-              "ar": "إعلان فيسبوك — سكن: جولة تسليم مبنى مُسلَّم"
+              "en": "Sakan Facebook post: handover tour of a finished building",
+              "ar": "بوست فيسبوك — سكن: جولة تسليم مبنى مُسلَّم"
             },
             "wide": false
           },
           {
             "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_02_north_coast_sidi_heneish.webp",
             "caption": {
-              "en": "Facebook ad: North Coast, Sidi Heneish.",
-              "ar": "إعلان فيسبوك: الساحل الشمالي، سيدي حنيش."
+              "en": "Published Facebook post: North Coast, Sidi Heneish.",
+              "ar": "بوست منشور على فيسبوك: الساحل الشمالي، سيدي حنيش."
             },
             "alt": {
-              "en": "Sakan Facebook ad: North Coast, Sidi Heneish",
-              "ar": "إعلان فيسبوك — سكن: الساحل الشمالي، سيدي حنيش"
+              "en": "Sakan Facebook post: North Coast, Sidi Heneish",
+              "ar": "بوست فيسبوك — سكن: الساحل الشمالي، سيدي حنيش"
             },
             "wide": false
           },
           {
             "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_03_north_coast_chalet.webp",
             "caption": {
-              "en": "Facebook ad: Sea-View chalet.",
-              "ar": "إعلان فيسبوك: شاليه بإطلالة بحرية."
+              "en": "Published Facebook post: Sea-View chalet.",
+              "ar": "بوست منشور على فيسبوك: شاليه بإطلالة بحرية."
             },
             "alt": {
-              "en": "Sakan Facebook ad: Sea-View chalet",
-              "ar": "إعلان فيسبوك — سكن: شاليه بإطلالة بحرية"
+              "en": "Sakan Facebook post: Sea-View chalet",
+              "ar": "بوست فيسبوك — سكن: شاليه بإطلالة بحرية"
             },
             "wide": false
           },
           {
             "src": "assets/images/clients/sakan-al-mehan/sakan_al_mehan_al_tebya_fb_ad_04_fifth_settlement_clinics.webp",
             "caption": {
-              "en": "Facebook ad: Fifth Settlement clinics.",
-              "ar": "إعلان فيسبوك: عيادات التجمع الخامس."
+              "en": "Published Facebook post: Fifth Settlement clinics.",
+              "ar": "بوست منشور على فيسبوك: عيادات التجمع الخامس."
             },
             "alt": {
-              "en": "Sakan Facebook ad: Fifth Settlement clinics",
-              "ar": "إعلان فيسبوك — سكن: عيادات التجمع الخامس"
+              "en": "Sakan Facebook post: Fifth Settlement clinics",
+              "ar": "بوست فيسبوك — سكن: عيادات التجمع الخامس"
             },
             "wide": false
           }
@@ -556,12 +549,12 @@
         "ar": "استراتيجية سوشيال لثلاثة فروع وعرض واحد واضح بخصم 50% على Skin Booster."
       },
       "summary": {
-        "en": "Aesthetic clinic · social strategy and 50% Skin Booster ad.",
-        "ar": "عيادة تجميل · استراتيجية سوشيال وإعلان خصم 50% على Skin Booster."
+        "en": "Aesthetic clinic · 10 competing clinics analyzed, 6 content pillars, a 20-post calendar and a Skin Booster ad design.",
+        "ar": "عيادة تجميل · تحليل 10 عيادات منافسة، 6 محاور محتوى، جدول 20 بوست، وتصميم إعلان Skin Booster."
       },
       "overview": {
-        "en": "Aesthetic clinic with branches in Mohandessin, Sheikh Zayed, and New Cairo. Built the complete social media strategy (market research, personas, content plan, ad plan) and promotional campaign design for Alleger Skin Booster.",
-        "ar": "عيادة تجميل بفروع في المهندسين والشيخ زايد والقاهرة الجديدة. أعددت لها استراتيجية السوشيال ميديا الكاملة (بحوث السوق، شخصيات المشترين، خطة المحتوى، الخطة الإعلانية) وتصميم الحملة الترويجية لـ Alleger Skin Booster."
+        "en": "Aesthetic clinic with branches in Mohandessin, Sheikh Zayed, and New Cairo. Audited 10 competing clinics, built a content strategy with 6 content pillars and a 20-post calendar, and designed the Skin Booster ad.",
+        "ar": "عيادة تجميل بفروع في المهندسين والشيخ زايد والقاهرة الجديدة. حلّلت 10 عيادات منافسة، وبنيت استراتيجية محتوى بـ 6 محاور محتوى وجدول 20 بوست، وصمّمت إعلان Skin Booster."
       },
       "problem": {
         "en": "Three branches, one clinic brand: the offer needed to feel like one clear reason to book across Mohandessin, Sheikh Zayed and New Cairo.",
@@ -572,8 +565,8 @@
         "ar": "استراتيجية السوشيال وتصميم الإعلانات"
       },
       "deliverables": {
-        "en": "Strategy deck, promotional ad design",
-        "ar": "عرض استراتيجية، تصميم إعلان ترويجي"
+        "en": "Strategy deck, 20-post calendar, Skin Booster ad design",
+        "ar": "عرض استراتيجية، جدول 20 بوست، تصميم إعلان Skin Booster"
       },
       "audience": {
         "en": "Aesthetic-clinic clients across Mohandessin, Sheikh Zayed and New Cairo.",
@@ -630,8 +623,8 @@
         "ar": "عيادة تجميل · المهندسين، الشيخ زايد، القاهرة الجديدة"
       },
       "description": {
-        "en": "Social strategy and Skin Booster offer ad design for Be Happy Aesthetic Clinic, with branches in Mohandessin, Sheikh Zayed and New Cairo.",
-        "ar": "استراتيجية السوشيال وتصميم إعلان عرض Skin Booster لعيادة Be Happy للطب التجميلي، بفروع في المهندسين والشيخ زايد والقاهرة الجديدة."
+        "en": "Competitor analysis of 10 clinics, 6 content pillars, a 20-post calendar and Skin Booster ad design for Be Happy Aesthetic Clinic, with branches in Mohandessin, Sheikh Zayed and New Cairo.",
+        "ar": "تحليل 10 عيادات منافسة، و6 محاور محتوى، وجدول 20 بوست، وتصميم إعلان Skin Booster لعيادة Be Happy للطب التجميلي، بفروع في المهندسين والشيخ زايد والقاهرة الجديدة."
       }
     },
     {
@@ -651,33 +644,33 @@
         "ar": "ديكور منزلي / ستائر سورية"
       },
       "headline": {
-        "en": "A social strategy, content direction and paid plan for Syrian curtains in Egypt.",
-        "ar": "استراتيجية سوشيال وتوجه محتوى وخطة إعلانية للستائر السورية في مصر."
+        "en": "A social strategy, content direction and 7 Arabic reel scripts for Syrian curtains in Egypt.",
+        "ar": "استراتيجية سوشيال وتوجه محتوى و7 سكريبتات ريلز بالعربي للستائر السورية في مصر."
       },
       "summary": {
-        "en": "Syrian curtains · social strategy and ad plan.",
-        "ar": "ستائر سورية · استراتيجية سوشيال وخطة إعلانية."
+        "en": "Syrian curtains · social strategy, 6 buyer personas, 5 content pillars and 7 Arabic reel scripts.",
+        "ar": "ستائر سورية · استراتيجية سوشيال، 6 شخصيات مشترين، 5 محاور محتوى و7 سكريبتات ريلز بالعربي."
       },
       "overview": {
-        "en": "Curtains and home textiles brand. Developed a tailored social media strategy covering content pillars, visual direction, and paid advertising approach.",
-        "ar": "براند ستائر ومفروشات منزلية. طوّرت له استراتيجية سوشيال ميديا مخصّصة تشمل محاور المحتوى، والتوجه البصري، ونهج الإعلانات المدفوعة."
+        "en": "Curtains and home textiles brand. Built a tailored social media strategy with 6 buyer personas and 5 content pillars, and wrote 7 Arabic reel scripts.",
+        "ar": "براند ستائر ومفروشات منزلية. طوّرت له استراتيجية سوشيال ميديا مخصّصة بـ 6 شخصيات مشترين و5 محاور محتوى، وكتبت 7 سكريبتات ريلز بالعربي."
       },
       "problem": null,
       "role": {
-        "en": "Social strategy and ad plan",
-        "ar": "استراتيجية السوشيال والخطة الإعلانية"
+        "en": "Social strategy and reel scriptwriting",
+        "ar": "استراتيجية السوشيال وكتابة سكريبتات الريلز"
       },
       "deliverables": {
-        "en": "Social strategy, content pillars, visual direction, paid advertising approach",
-        "ar": "استراتيجية سوشيال، محاور محتوى، توجه بصري، نهج إعلانات مدفوعة"
+        "en": "Social strategy, 6 buyer personas, 5 content pillars, 7 Arabic reel scripts",
+        "ar": "استراتيجية سوشيال، 6 شخصيات مشترين، 5 محاور محتوى، 7 سكريبتات ريلز بالعربي"
       },
       "audience": {
         "en": "Syrian-curtain customers in the Egyptian market.",
         "ar": "عملاء الستائر السورية في السوق المصري."
       },
       "approach": {
-        "en": "Audience and competitor positioning first, then a content calendar structure and a Meta Ads funnel.",
-        "ar": "تحديد الجمهور والتمركز التنافسي أولًا، ثم هيكل جدول المحتوى ومسار إعلانات Meta."
+        "en": "Audience and competitor positioning first, then 5 content pillars and 7 Arabic reel scripts that answer real buying questions.",
+        "ar": "تحديد الجمهور والتمركز التنافسي أولًا، ثم 5 محاور محتوى و7 سكريبتات ريلز بالعربي ترد على أسئلة الشراء الحقيقية."
       },
       "results": [],
       "testimonial": null,
@@ -686,11 +679,11 @@
       "highlights": {
         "en": [
           "Audience & competitor positioning for Syrian curtains in the Egyptian market.",
-          "Content calendar structure and Meta Ads funnel recommendations."
+          "5 content pillars and 7 Arabic reel scripts with shot directions."
         ],
         "ar": [
           "تحديد الجمهور والتمركز التنافسي للستائر السورية في السوق المصري.",
-          "هيكل جدول المحتوى وتوصيات مسار التحويل على إعلانات Meta."
+          "5 محاور محتوى و7 سكريبتات ريلز بالعربي مع توجيهات التصوير."
         ]
       },
       "media": {
@@ -713,8 +706,8 @@
         "ar": "ديكور منزلي · ستائر سورية"
       },
       "description": {
-        "en": "Social media strategy and paid advertising plan for Perde Tex, a Syrian curtains and home textiles brand in the Egyptian market.",
-        "ar": "استراتيجية سوشيال ميديا وخطة إعلانية لبراند Perde Tex للستائر السورية والمفروشات المنزلية في السوق المصري."
+        "en": "Social media strategy with 6 buyer personas, 5 content pillars and 7 Arabic reel scripts for Perde Tex, a Syrian curtains and home textiles brand in the Egyptian market.",
+        "ar": "استراتيجية سوشيال ميديا بـ 6 شخصيات مشترين و5 محاور محتوى و7 سكريبتات ريلز بالعربي لبراند Perde Tex للستائر السورية والمفروشات المنزلية في السوق المصري."
       }
     },
     {
@@ -730,8 +723,8 @@
         "copy"
       ],
       "industry": {
-        "en": "Food & Beverage · Gardenia City Mall",
-        "ar": "أغذية ومشروبات · جاردينيا سيتي مول"
+        "en": "Food & Beverage · Gardenia City Mall · Practice project",
+        "ar": "أغذية ومشروبات · جاردينيا سيتي مول · مشروع تدريبي"
       },
       "headline": {
         "en": "Two bakery reels and a three-stage funnel that moves from fresh bread to a time-limited offer.",
@@ -869,8 +862,8 @@
         "links": []
       },
       "meta": {
-        "en": "Sourdough bakery & café · Gardenia City Mall",
-        "ar": "مخبز ساوردو وكافيه · جاردينيا سيتي مول"
+        "en": "Sourdough bakery & café · Gardenia City Mall · Practice project",
+        "ar": "مخبز ساوردو وكافيه · جاردينيا سيتي مول · مشروع تدريبي"
       },
       "description": {
         "en": "Reels and funnel copywriting for Nepit Restaurant & Bakery, a sourdough bakery and café at Gardenia City Mall.",
@@ -889,8 +882,8 @@
         "reels"
       ],
       "industry": {
-        "en": "Hospitality · Est. 2011",
-        "ar": "ضيافة · تأسس 2011"
+        "en": "Hospitality · Est. 2011 · Practice project",
+        "ar": "ضيافة · تأسس 2011 · مشروع تدريبي"
       },
       "headline": {
         "en": "Two vertical reels built for fast-moving Instagram and TikTok feeds.",
@@ -985,8 +978,8 @@
         "links": []
       },
       "meta": {
-        "en": "Hospitality · Est. 2011",
-        "ar": "ضيافة · تأسس 2011"
+        "en": "Hospitality · Est. 2011 · Practice project",
+        "ar": "ضيافة · تأسس 2011 · مشروع تدريبي"
       },
       "description": {
         "en": "Vertical reels for Stereo Restaurant & Café, highlighting the Tanta Club branch and Jumbo Grill dishes.",
@@ -1006,8 +999,8 @@
         "copy"
       ],
       "industry": {
-        "en": "Furniture Manufacturing · 6th of October",
-        "ar": "تصنيع أثاث · 6 أكتوبر"
+        "en": "Furniture Manufacturing · 6th of October · Practice project",
+        "ar": "تصنيع أثاث · 6 أكتوبر · مشروع تدريبي"
       },
       "headline": {
         "en": "Two customer-feedback reels and objection-handling copy for buying furniture online.",
@@ -1139,8 +1132,8 @@
         "links": []
       },
       "meta": {
-        "en": "Furniture manufacturing · 6th of October",
-        "ar": "تصنيع أثاث · 6 أكتوبر"
+        "en": "Furniture manufacturing · 6th of October · Practice project",
+        "ar": "تصنيع أثاث · 6 أكتوبر · مشروع تدريبي"
       },
       "description": {
         "en": "Reels production and three-stage funnel copywriting for Cataloug Home Furniture, addressing objections around buying bedrooms and kitchens online.",
@@ -1159,8 +1152,8 @@
         "copy"
       ],
       "industry": {
-        "en": "Modest Fashion / Abayas",
-        "ar": "أزياء محتشمة / عبايات"
+        "en": "Modest Fashion / Abayas · Practice project",
+        "ar": "أزياء محتشمة / عبايات · مشروع تدريبي"
       },
       "headline": {
         "en": "Six full-funnel posts that move from an abaya’s versatility to a direct order.",
@@ -1249,8 +1242,8 @@
         "links": []
       },
       "meta": {
-        "en": "Modest fashion · Abayas",
-        "ar": "أزياء محتشمة · عبايات"
+        "en": "Modest fashion · Abayas · Practice project",
+        "ar": "أزياء محتشمة · عبايات · مشروع تدريبي"
       },
       "description": {
         "en": "Full-funnel social media copywriting for Shutny Modest Fashion: six posts across awareness, engagement and sales.",
@@ -1269,8 +1262,8 @@
         "ads"
       ],
       "industry": {
-        "en": "Fast Food / QSR · Ad Design",
-        "ar": "وجبات سريعة / QSR · تصميم إعلانات"
+        "en": "Fast Food / QSR · Ad Design · Practice project",
+        "ar": "وجبات سريعة / QSR · تصميم إعلانات · مشروع تدريبي"
       },
       "headline": {
         "en": "A bold breakfast campaign built around a direct hotline call to 19914.",
@@ -1334,8 +1327,8 @@
         "links": []
       },
       "meta": {
-        "en": "Fast food / QSR · Ad design",
-        "ar": "وجبات سريعة / QSR · تصميم إعلانات"
+        "en": "Fast food / QSR · Ad design · Practice project",
+        "ar": "وجبات سريعة / QSR · تصميم إعلانات · مشروع تدريبي"
       },
       "description": {
         "en": "Social media promotional ad design for Buffalo Burger’s breakfast sandwich campaign, built around bold morning typography, product-forward food photography and a clear hotline CTA (19914).",
@@ -1354,8 +1347,8 @@
         "ads"
       ],
       "industry": {
-        "en": "Café & Coffeehouse · Ad Design",
-        "ar": "كافيه وقهوة · تصميم إعلانات"
+        "en": "Café & Coffeehouse · Ad Design · Practice project",
+        "ar": "كافيه وقهوة · تصميم إعلانات · مشروع تدريبي"
       },
       "headline": {
         "en": "A 25% off morning promo, boxed into the 7–11 AM window.",
@@ -1419,8 +1412,8 @@
         "links": []
       },
       "meta": {
-        "en": "Café & coffeehouse · Ad design",
-        "ar": "كافيه وقهوة · تصميم إعلانات"
+        "en": "Café & coffeehouse · Ad design · Practice project",
+        "ar": "كافيه وقهوة · تصميم إعلانات · مشروع تدريبي"
       },
       "description": {
         "en": "Promotional social media ad design for Cilantro’s morning discount campaign, highlighting iced coffee, frappes and refreshers from 7 AM to 11 AM.",
@@ -1439,8 +1432,8 @@
         "copy"
       ],
       "industry": {
-        "en": "Elina Fashion & General Cafés",
-        "ar": "Elina Fashion والكافيهات العامة"
+        "en": "Elina Fashion & General Cafés · Practice project",
+        "ar": "Elina Fashion والكافيهات العامة · مشروع تدريبي"
       },
       "headline": {
         "en": "Hook / Body / CTA reel scripts and shot-by-shot production plans.",
@@ -1552,8 +1545,8 @@
         "links": []
       },
       "meta": {
-        "en": "Elina Fashion & general cafés",
-        "ar": "Elina Fashion والكافيهات العامة"
+        "en": "Elina Fashion & general cafés · Practice project",
+        "ar": "Elina Fashion والكافيهات العامة · مشروع تدريبي"
       },
       "description": {
         "en": "Structured Hook / Body / CTA reel scripts with shot-by-shot camera and visual direction for Elina Fashion and general cafés.",
