@@ -32,7 +32,7 @@
   <link rel="preload" href="assets/fonts/8143a9d7a457.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/alexandria.css">
-  <link rel="stylesheet" href="assets/css/v2.css?v=7">
+  <link rel="stylesheet" href="assets/css/v2.css?v=8">
   <link rel="preload" href="data/portfolio.json" as="fetch" type="application/json" crossorigin="anonymous">
 </head>
 <body data-page="skills">
@@ -75,17 +75,14 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
-      <div class="container">
-        <h1 data-i18n="skillsTitle">Skills &amp; Experience</h1>
-        <p data-i18n="skillsLede">Social plans, ad copy, and reels from brief to delivery.</p>
-      </div>
-    </section>
-
-    <section class="section section--tight" style="padding-top: 0">
+    <section class="section skills-hero" aria-labelledby="skills-title">
       <div class="container skills-layout">
-        <p class="story-text" id="skills-story"></p>
-        <div class="story-portrait reveal">
+        <div class="text-col">
+          <h1 id="skills-title" data-i18n="skillsTitle">Skills &amp; Experience</h1>
+          <p class="skills-sub" data-i18n="skillsLede">Social plans, ad copy, and reels from brief to delivery.</p>
+          <p class="story-text" id="skills-story"></p>
+        </div>
+        <div class="media-col">
           <img id="skills-portrait" src="assets/images/portraits/mahmoud-hero.webp" alt="Portrait of Mahmoud Ahmed Hassaan" width="480" height="560" loading="lazy" decoding="async">
         </div>
       </div>
