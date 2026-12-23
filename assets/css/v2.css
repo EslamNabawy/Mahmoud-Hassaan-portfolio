@@ -537,6 +537,17 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--f
 }
 @media (min-width: 480px) and (max-width: 767px) {
   .hero { --pw: 220px; }
-  .hero-sub { max-width: var(--text-w); }
+  .hero-sub { max-width: none; }
+  [dir="rtl"] .hero-sub { margin-top: 61px; }
   [dir="rtl"] .hero-actions { margin-top: 38px; }
+}
+/* Below the portrait the paragraph can use the full width; push it clear of the portrait when the heading wraps shorter. */
+@media (min-width: 484px) and (max-width: 551px) {
+  .hero-sub { margin-top: 56px; }
+}
+@media (min-width: 552px) and (max-width: 767px) {
+  .hero-sub { margin-top: 95px; }
+}
+@media (min-width: 530px) and (max-width: 767px) {
+  [dir="rtl"] .hero-sub { margin-top: 99px; }
 }
