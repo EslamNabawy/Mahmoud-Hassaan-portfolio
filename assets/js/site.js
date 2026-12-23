@@ -426,8 +426,6 @@
     const d = state.data;
     const story = $('#skills-story');
     if (story) story.innerHTML = rich(loc(d.site.story));
-    const portrait = $('#skills-portrait');
-    if (portrait) { portrait.src = d.site.portraitHero; portrait.alt = loc(d.site.name); }
     const groups = $('#skill-groups');
     if (groups) {
       groups.innerHTML = d.skills.groups.map((g) => `

@@ -281,13 +281,11 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--f
 
 /* ---------- Skills page ---------- */
 .skills-hero { padding-block: var(--section-y) var(--section-y-tight); }
-.skills-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); align-items: start; gap: clamp(2rem, 5vw, 4.5rem); }
-.text-col { min-width: 0; margin-top: 0; }
-.media-col { min-width: 0; margin-top: 0; display: flex; justify-content: flex-end; }
+.skills-layout { display: block; }
+.text-col { min-width: 0; max-width: 760px; }
 .text-col h1 { font-family: var(--font-display); font-weight: 800; font-size: var(--fs-3xl); line-height: 1.05; letter-spacing: -.045em; color: var(--ink); text-wrap: balance; }
 .skills-sub { margin-top: var(--sp-4); max-width: 660px; color: var(--muted); font-size: var(--fs-md); line-height: 1.7; }
-.story-text { margin-top: clamp(1.5rem, 2.4vw, 2rem); font-size: var(--fs-lg); line-height: 1.75; color: var(--ink); max-width: 600px; }
-.media-col img { display: block; width: 100%; height: auto; max-width: 420px; aspect-ratio: 4 / 5; object-fit: cover; object-position: top center; border-radius: 20px; margin: 0; background: var(--surface-alt); box-shadow: var(--shadow-sm); }
+.story-text { margin-top: clamp(1.5rem, 2.4vw, 2rem); font-size: var(--fs-lg); line-height: 1.75; color: var(--ink); max-width: 640px; }
 .skill-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 40px); }
 .skill-group { padding-top: 24px; border-top: 2px solid var(--navy); }
 .skill-group h3 { font-family: var(--font-display); font-weight: 800; font-size: 18px; letter-spacing: -.02em; margin-bottom: 16px; }
@@ -459,8 +457,6 @@ h2, .h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--f
 }
 @media (max-width: 767px) {
   :root { --header-h: 64px; --gutter: 20px; --section-y: 48px; --section-y-tight: 32px; }
-  .skills-layout { grid-template-columns: 1fr; }
-  .media-col { justify-content: flex-start; }
   body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   .brand-role { display: none; }
   .brand img { width: 36px; height: 36px; }
